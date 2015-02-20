@@ -16,7 +16,6 @@ The following types are supported and can be accessed with
 ### CPP
 
 ``` cpp
- #!cpp
  #include <BALL/CONCEPT/property.h>
  
  Atom* atom;
