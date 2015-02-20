@@ -2,7 +2,6 @@
 ## How to get the 1 letter code AS sequence out of a .pdb file?
 
 ``` cpp
-#!cpp
 #include <BALL/KERNEL/chain.h>
 #include <BALL/KERNEL/protein.h>
 #include <BALL/KERNEL/system.h>
