@@ -4,9 +4,7 @@ The following example shows how to add hydrogens *if* bond orders are *valid*.
 
 ## C++
 
-{{{
-#!cpp
-
+```cpp
 #include <BALL/KERNEL/system.h>
 #include <BALL/KERNEL/atom.h>
 
@@ -31,11 +29,4 @@ rings = rpp.getAllSmallRings();
 AddHydrogenProcessor ahp;
 ahp.setRings(rings);
 system->apply(ahp);
-
-}}}
-
-
-## python
-{{{
-#!python
-}}}
+```
