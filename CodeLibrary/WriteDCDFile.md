@@ -4,8 +4,6 @@ Open the DCD trajectory file and append your protein as a snapshot.
 
 ```cpp
 
-#!cpp
-
 # include <BALL/FORMAT/PDBFile.h>
 # include <BALL/KERNEL/system.h>
 # include <BALL/STRUCTURE/fragmentDB.h>
