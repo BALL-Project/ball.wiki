@@ -4,16 +4,17 @@ BALL offers a class NamedProperty for assigning properties to objects (atoms, bo
 
 The following types are supported and can be accessed with 
 
-|| BOOL	 || getProperty(property_name).getBool()       || 
-|| INT	 || getProperty(property_name).getInt()        ||
-|| UNSIGNED_INT	|| getProperty(property_name).getUnsignedInt () ||
-|| FLOAT    || getProperty(property_name).getFloat()   || 
-|| DOUBLE   || getProperty(property_name).getDouble()  ||
-|| STRING   || getProperty(property_name).getString () ||
+| BOOL	 | getProperty(property_name).getBool()       | 
+| ------ | ------------------------------------------ |
+| INT	 | getProperty(property_name).getInt()        |
+| UNSIGNED_INT	| getProperty(property_name).getUnsignedInt () |
+| FLOAT    | getProperty(property_name).getFloat()   | 
+| DOUBLE   | getProperty(property_name).getDouble()  |
+| STRING   | getProperty(property_name).getString () |
 
 == C++ == 
 
-{{{
+``` cpp
 #!cpp
  #include <BALL/CONCEPT/property.h>
  
@@ -29,11 +30,11 @@ The following types are supported and can be accessed with
    cout << atom->getProperty("myProperty").getFloat()) << endl;
  }
 
-}}}
+```
 
 == python == 
 
-{{{
+``` python
 #!python
 
 from BALL import *
@@ -45,4 +46,4 @@ a.setProperty("myProperty", 3.25)
 # query your property
 if (a.hasProperty("myProperty")):
   print a.getProperty("myProperty").getFloat()
-}}}
+```
