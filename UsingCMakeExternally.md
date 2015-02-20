@@ -4,7 +4,7 @@ Recent versions of BALL (> 1.3.2) use the CMake build system. When BALL is compi
 If you also want your external programs to use CMake this guide is for you.
 
 1.First of all you need to create a file CMakeLists.txt with the following content:
-```
+``` cmake
 #The name of the project to build
 PROJECT(BALL_EXAMPLE)
 
