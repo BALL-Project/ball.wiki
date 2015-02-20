@@ -1,4 +1,5 @@
-= BALL on MacOS X 10.6 (Snow Leopard) =  
+BALL on MacOS X 10.6 (Snow Leopard)
+===================================
 Since we are having some issues with the the libraries shipped as contrib-package, here is a tutorial on how to use MacPorts to install the required libraries.
 
 ## General Information
