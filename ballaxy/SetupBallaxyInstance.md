@@ -3,19 +3,19 @@
 
 If you want to set up your own instance of [[ballaxy]], you just have to follow these steps: 
 
-1.) Create a new folder called "ballaxy" in your home directory (or somewhere else) and enter it. \\ \\
-2.) Clone the ball repository with the command "git clone https://bitbucket.org/ball/ball" in this new folder. Optionally you can also use SSH to do so. \\ \\
-3.) Clone the galaxy repository with the command "hg clone https://bitbucket.org/galaxy/galaxy-dist/" \\ \\
-4.) Enter the galaxy repository with "cd galaxy-dist" and update it with "hg update stable" \\ \\
-5.) Enter the ball repository with "cd ball" from the ballaxy folder and create a new folder called "build" with "mkdir build" \\ \\
-6.) Enter the new folder with "cd build" and configure ball by typing "cmake .. -DBALL_BUILD_BALLAXY=true" \\ \\
-7.) Compile ballaxy by typing "make ballaxy" in the same folder \\ \\
-8.) Enter the folder "tools" in the galaxy repository and create a symlink called "BALL" to the folder "/home/username/ball/build/ballaxy/default/config" by typing 
-"ln -s /home/username/ballaxy/ball/build/ballaxy/default/config/ BALL" \\ \\
-9.) After doing this, you have to copy the configuration of the ballaxy build located in the file "tool_conf.xml.section" in the folder 
-"/~/ballaxy/ball/build/ballaxy/default" to the right destination. You can do this by opening the file "tool_conf.xml.section" in 
-"/~/ballaxy/galaxy-dist", removing all sections parts, entering the content of the file mentioned before and saving the result as "tool_conf.xml". The result should look similar to the following: 
-{{{
+1.) Create a new folder called "ballaxy" in your home directory (or somewhere else) and enter it.    
+2.) Clone the ball repository with the command "git clone https://bitbucket.org/ball/ball" in this new folder. Optionally you can also use SSH to do so.     
+3.) Clone the galaxy repository with the command "hg clone `https://bitbucket.org/galaxy/galaxy-dist/"`     
+4.) Enter the galaxy repository with "cd galaxy-dist" and update it with `hg update stable`     
+5.) Enter the ball repository with "cd ball" from the ballaxy folder and create a new folder called `build` with `mkdir build`     
+6.) Enter the new folder with `cd build` and configure ball by typing `cmake .. -DBALL_BUILD_BALLAXY=true `    
+7.) Compile ballaxy by typing `make ballaxy` in the same folder     
+8.) Enter the folder "tools" in the galaxy repository and create a symlink called "BALL" to the folder `/home/username/ball/build/ballaxy/default/config` by typing 
+"ln -s /home/username/ballaxy/ball/build/ballaxy/default/config/ BALL"     
+9.) After doing this, you have to copy the configuration of the ballaxy build located in the file `tool_conf.xml.section` in the folder 
+`/~/ballaxy/ball/build/ballaxy/default` to the right destination. You can do this by opening the file `tool_conf.xml.section` in 
+`/~/ballaxy/galaxy-dist`, removing all sections parts, entering the content of the file mentioned before and saving the result as "tool_conf.xml". The result should look similar to the following: 
+``` xml
 <?xml version="1.0"?>
 <toolbox>
  	<section name="Preparation" id="Preparation">
@@ -109,15 +109,15 @@ If you want to set up your own instance of [[ballaxy]], you just have to follow 
 	</section>
 
 </toolbox> 
-}}} 
-\\
+```     
+
 10.) Make sure that all necessary libraries have been included correctly by doing the following: (either in a terminal, which will work temporarily or in the file .bashrc in your home folder, which will work permanently)
-{{{
+``` bash
 export PYTHONPATH=~/ballaxy/ball/build/lib/
 export LD_LIBRARY_PATH=~/ballaxy/ball/build/lib/
 export BALL_DATA_PATH=~/ballaxy/ball/data/
 export PATH=$PATH:~/ballaxy/ball/build/bin/
 export PATH=$PATH:~/ballaxy/ball/build/bin/TOOLS/
-}}} 
-11.) To start the ballaxy server, just enter "sh run.sh" in the root folder of the galaxy repository. \\ \\
-12.) If you enter "http://127.0.0.1:8080/" in your browser, you should now be able to use ballaxy. Enjoy! :-) \\
+```
+11.) To start the ballaxy server, just enter "sh run.sh" in the root folder of the galaxy repository.     
+12.) If you enter "http://127.0.0.1:8080/" in your browser, you should now be able to use ballaxy. Enjoy! :-)     
