@@ -13,7 +13,7 @@ Useful tutorials for everyone planning to work on the BALL library itself
  * [Writing BALL Plugins](WritingPlugins)
 
 
-## [=#BALLView Working with BALLView]
+## Working with BALLView
  * [Functionality for handling proteins](BV_ToolsForProteins)
  * [Functionality for handling ligands](BV_ToolsForLigands)
  * [Download from PDB](BV_DownloadFromPDB)
@@ -33,7 +33,7 @@ Useful tutorials for everyone planning to work on the BALL library itself
  * [Create Clipping planes in BALLView](BV_ClippingPlanes)
  * [Usage of bvp files (BALLView projects)](BV_UsingBVProjects)
 
-## [=#BALLViewschool BALLView @ school]
+## BALLView @ school
  * [Einführungstutorial für Lehrer](BV_Einfuehrungstutorial_fuer_Lehrer) 
 
 ## Small tutorials for getting started with *BALL* programming
