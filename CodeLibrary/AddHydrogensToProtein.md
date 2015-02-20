@@ -29,4 +29,4 @@ S.apply(frag_db.add_hydrogens);
 ```
 
 Note: The positions of the added hydrogens still have to be optimized. 
-Please have a look at  [Energetically minimize a Protein's conformation](CodeLibrary/MinimizeAProtein)
+Please have a look at  [Energetically minimize a Protein's conformation](MinimizeAProtein)
