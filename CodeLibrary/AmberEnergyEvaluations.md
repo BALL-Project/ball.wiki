@@ -1,9 +1,10 @@
-= How can I compute the Amber energy of a system?=
+How can I compute the Amber energy of a system?
+===============================================
 
 BALL offers an implementation of the Amber forcefield.
 
 ## C++
-{{{
+```cpp
 #!cpp
 #include <BALL/FORMAT/PDBFile.h>
 #include <BALL/MOLMEC/AMBER/amber.h>
@@ -72,13 +73,12 @@ int main(int argc, char** argv)
   // done.
   return 0;
 }
-}}}
+```
 
 
 *Note*: The forcefield evaluations can be restricted by a selection, e.g. hydrogen atoms by adding the following lines after the instantiation of the forcefield:
-{{{
-#!cpp
- 
+
+```cpp 
 S.deselect();
 // add all atoms to the field
 amber.setup(S);
@@ -86,5 +86,5 @@ amber.setup(S);
 Selector selector("element(H)");
 S.apply(selector);
 // compute energy of selection in the field of all atoms in S
-new_energy = amber.getEnergy();
-}}}
+float new_energy = amber.getEnergy();
+```
