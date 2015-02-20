@@ -1,38 +1,37 @@
-= BALL in Lucid Lynx (Ubuntu 10.04) =  
+BALL in Lucid Lynx (Ubuntu 10.04)
+=================================
 
 Version 1.3.2 of the BALL projects is included in Lucid Lynx, the lateset LTS version of Unbuntu (10.04), and will be included in the upcoming debian release (squeeze). 
 
 ## BALLView
 In order to use BALLView, install the *ballview* package. 
-{{{
-sudo apt-get install ballview
-}}}
+```sudo apt-get install ballview```
 BALLView should then be available under "Programs->Education->Science".
 
 ## BALL library
 The packages *libball1.3-dev* and *libballview1.3-dev* provide everything that is needed to develop programs that use the BALL and VIEW libraries.
-{{{
+```
 sudo apt-get install libball1.3-dev libballview1.3-dev
-}}}
+```
 
 To use these libraries, it should be sufficient to add *-lBALL* and, if required, *-lVIEW* to the call of your linker, so, e.g.,
-{{{
- g++ test.C -o test -lBALL
-}}}
+```
+g++ test.C -o test -lBALL
+```
 should do the trick.
 
 If you want to build your own version of BALL, 
-{{{
+```
 sudo apt-get build-dep ball
-}}}
+```
 will install all necessary dependencies. Learn how to get the latest source code and how to compile it [look here](DevelopmentEnvironment#CMake).
 
 ## BALL python
 Python bindings will be installed together with BALLView, but can also be installed seperately through the packages 
 *python-ball* and *python-ballview*.
-{{{
+```
 sudo apt-get install python-ball python-ballview
-}}}
+```
 
 To use them, an `"import BALL"` and `"import VIEW"` should suffice. 
 For more information to using BALL python see [here](BALLPythonScripting).
