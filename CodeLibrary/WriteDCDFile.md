@@ -2,9 +2,8 @@
 
 Open the DCD trajectory file and append your protein as a snapshot.
 
-## C++
+'''CPP
 
-{{{
 #!cpp
 
 # include <BALL/FORMAT/PDBFile.h>
@@ -52,4 +51,4 @@ dcdout.append(snapshot);
 // finally we have to close the output-stream
 dcdout.close();
 
-}}}
+'''
