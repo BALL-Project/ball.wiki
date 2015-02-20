@@ -1,5 +1,6 @@
 You can create a new ballaxy instance by running the following Python script on the computer you would like to install ballaxy on:
-{{{
+
+``` python
 #!/usr/bin/python
 # -*- coding: latin-1 -*-
 """
@@ -244,4 +245,4 @@ if __name__ == '__main__':
         print str(e)
         traceback.print_exc()
         os._exit(1)
-}}}
+```
