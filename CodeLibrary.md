@@ -130,9 +130,6 @@ If you have code snippets, that should be useful for others, post them here.
 
 *Please make sure that your code compiles prior to posting! *
 
-You can get syntax highlighting by enclosing your code in the following tags:
-``` ````
-//Your code goes here
-``` ```
+You can get syntax highlighting by enclosing your code in ticks ``` ` ``` in markdown followed by the language (either cpp or python)
 
 For further information on how to post, just look at some examples found on this page.
