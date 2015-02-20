@@ -24,7 +24,6 @@ Furthermore developers can discuss and collect their ideas as well as look up in
  * View [already reported bugs](http://ball-trac.bioinf.uni-sb.de/report) or [add a new bug](http://ball-trac.bioinf.uni-sb.de/newticket)
  * [Coding Style](CodingStyle)
  * [The current state of the Python bindings](PythonBindingState)
- * [Classes that need to be checked for sufficient documentation](AdoptAClass)
  * The new [ballaxy web server](https://ballaxy.bioinf.uni-sb.de/)
 
 ## Mailing Lists
