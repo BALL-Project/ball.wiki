@@ -12,7 +12,7 @@ The following types are supported and can be accessed with
 | DOUBLE   | getProperty(property_name).getDouble()  |
 | STRING   | getProperty(property_name).getString () |
 
-== C++ == 
+### CPP
 
 ``` cpp
 #!cpp
@@ -32,7 +32,7 @@ The following types are supported and can be accessed with
 
 ```
 
-== python == 
+### Python
 
 ``` python
 #!python
