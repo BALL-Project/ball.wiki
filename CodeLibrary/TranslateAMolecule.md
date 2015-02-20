@@ -6,7 +6,6 @@ Rotating an entire molecule, single atom or any other AtomContainer can be done 
 Specify a rotation-matrix:
 
 ``` cpp
-#!cpp
 #include <BALL/MATHS/angle.h>
 #include <BALL/COMMON/constants.h>
 #include <BALL/MATHS/vector3.h>
@@ -24,7 +23,6 @@ mat.setRotation(angle, rotationaxis);
 
 Then create a transformation using the rotation-matrix and apply
 ``` cpp
-#!cpp
 #include <BALL/STRUCTURE/geometricTransformations.h>
 
 // create
@@ -43,7 +41,6 @@ Single atoms can be also be transformed by
 Since objects are not necessarily located in the origin, move your object under consideration into the origin, then rotate, and move back. Otherwise your object will be shifted around. 
 
 ``` cpp
-#!cpp
 #include <BALL/STRUCTURE/geometricTransformations.h>
 #include <BALL/STRUCTURE/geometricProperties.h>
 
