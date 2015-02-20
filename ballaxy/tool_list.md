@@ -4,6 +4,7 @@ A relatively updated list can be found on our preinstalled server at [https://ba
 If you have feature requests or even created tools that you want to make available for others please don't hesitate to contact our developer team. 
 
 | topic | tool | aim | 
+| ----- | ---- | --- |
 |     Get Data    |  Upload File from your computer | The system will attempt to detect mol, mol2, pdb, sdf, ac, hin, and xyz formats. If your file is not detected properly as one of the known formats, it most likely means that it has some format problems. You can still coerce the system to set your data to the format you think it should be. |
 | | PDBDownload | Download a PDB entry from the Protein Data Bank (http://www.pdb.org/) using the specified ID of the desired database entry. | 
 | | MolecularFileConverter | This tool can be used to convert between different molecular file-formats. | 
