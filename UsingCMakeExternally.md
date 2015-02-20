@@ -4,7 +4,7 @@ Recent versions of BALL (> 1.3.2) use the CMake build system. When BALL is compi
 If you also want your external programs to use CMake this guide is for you.
 
 1.First of all you need to create a file CMakeLists.txt with the following content:
-{{{
+```
 #The name of the project to build
 PROJECT(BALL_EXAMPLE)
 
@@ -28,12 +28,12 @@ ADD_EXECUTABLE(example example.cpp)
 
 # Link example against BALL
 TARGET_LINK_LIBRARIES(example BALL)
-}}} 
+```
  and place it in the directory where your project sources (e.g. example.cpp) are located.
 
 1.Create a directory named _build_
 1.Change to this directory and type
-{{{
+```
 cmake .. && make
-}}}
+```
 1.You are done ;-)
