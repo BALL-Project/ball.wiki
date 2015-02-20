@@ -1,5 +1,5 @@
 ## How to get the 1 letter code AS sequence out of a .pdb file?
-
+```cpp
 	#include <BALL/KERNEL/chain.h>
 	#include <BALL/KERNEL/protein.h>
 	#include <BALL/KERNEL/system.h>
@@ -32,9 +32,11 @@
 	  }
 	}
 	cout << "One letter code: " << ball_seq << endl;
+```
 
 A possible alternative would look like this:
 
+```cpp
 	#include <BALL/FORMAT/PDBFile.h>
 	#include <BALL/KERNEL/system.h>
 	#include <BALL/STRUCTURE/peptides.h>
@@ -62,3 +64,4 @@ A possible alternative would look like this:
 
 	  return 0;
 	}
+```
