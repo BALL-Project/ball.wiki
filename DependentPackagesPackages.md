@@ -1,0 +1,15 @@
+The list of debian packages BALL depends on encompasses:
+
+ * boost: e.g. libboost-dev libboost-system-dev libboost-thread-dev libboost-iostream1.40-dev libboost-regex1.40-dev 
+ * glew : e.g. libglew1.5 libglew1.5-dev 
+ * gsl  : e.g. libgsl0-dev 
+ * qt: e.g. libqt4-core libqt4-dev libqt4-gui libqt4-network libqt4-openGL libqt4-xml libqt4-designer
+
+Please note: for some packages the versions might have changed.
+
+For kubuntu >10.04 BALL debian packages are available. Thus, it is also possible to download all necessary packages via:
+
+{{{
+sudo apt-get build-dep ball
+}}}
+
