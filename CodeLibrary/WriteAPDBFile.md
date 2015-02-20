@@ -4,8 +4,6 @@ Open a PDB-file in openmode out and stream a system of molecules into that file.
 Don't forget to close your file.
 
 ``` cpp
-
-#!cpp
 #include <BALL/FORMAT/PDBFile.h>
 #include <BALL/KERNEL/system.h>
  
