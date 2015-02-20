@@ -1,6 +1,4 @@
-{{{#!comment
-Note to Editors: Note, this page belongs to the ballaxy server, do not remove!
-}}}
+_Note to Editors: Note, this page belongs to the ballaxy server, do not remove!_
 
 # Frequently asked questions about ballaxy
 
@@ -18,8 +16,6 @@ Note to Editors: Note, this page belongs to the ballaxy server, do not remove!
 
 * *How to register for ballaxy web server?*
      Click on the _User menu_ of the top menu bar.
-
-     [[Image(ballaxy_login_short.png)]]
 
 * *Are there Tutorials?*
      Our collection of tutorials is listed [here](ballaxy#point_tutorials). 
