@@ -113,15 +113,15 @@ If you do not use the [CMake buildsystem](UsingCMakeExternally) to make your own
 ### via pure BALL python
 
 All function and type definitions needed to use the BALL API are included in your code by the following line:
-{{{
+``` python
 #!python
 import BALL
-}}} 
+```
 or
-{{{
+``` python
 #!python
 from BALL import *
-}}}
+```
  
 
 ## How to Post
