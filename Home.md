@@ -28,7 +28,7 @@ Furthermore developers can discuss and collect their ideas as well as look up in
 
 ## Mailing Lists
 Do you have questions about BALL? Have you written patches that fix bugs or add new features? Then the right place for
-you are the [mailing lists](http://http://www.ball-project.org/Support/mailinglists):
+you are the [mailing lists](http://www.ball-project.org/Support/mailinglists):
 
  * *BALL Discussion*:
    A general purpose mailing list for discussions and general questions. Register [here](http://www.ball-project.org/Support/mailinglists).
