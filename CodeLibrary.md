@@ -132,9 +132,9 @@ If you have code snippets, that should be useful for others, post them here.
 
 You can get syntax highlighting by enclosing your code in the following tags:
 ``` markdown
-\```
+ ```
 //Your code goes here
-\```
+ ```
 ```
 
 For further information on how to post, just look at some examples found on this page.
