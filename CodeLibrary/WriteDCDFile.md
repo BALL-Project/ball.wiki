@@ -2,7 +2,7 @@
 
 Open the DCD trajectory file and append your protein as a snapshot.
 
-'''CPP
+```cpp
 
 #!cpp
 
@@ -51,4 +51,4 @@ dcdout.append(snapshot);
 // finally we have to close the output-stream
 dcdout.close();
 
-'''
+```
