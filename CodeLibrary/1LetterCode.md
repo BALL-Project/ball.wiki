@@ -3,7 +3,7 @@
 	#include <BALL/KERNEL/chain.h>
 	#include <BALL/KERNEL/protein.h>
 	#include <BALL/KERNEL/system.h>
-	#include <BALL/STRUCTURE/peptides.h>	//for change of 3 letter code to 1 letter code
+	#include <BALL/STRUCTURE/peptides.h>
 	#include <BALL/FORMAT/PDBFile.h>
 
 	using namespace BALL;
@@ -56,7 +56,8 @@ A possible alternative would look like this:
 
 	  for(ProteinIterator it = sys.beginProtein(); +it; ++it) {
 	    String seq = Peptides::GetSequence(*it);
-	    std::cout << "Sequence of protein " << it->getName() << ": " << seq << std::endl;
+	    std::cout << "Sequence of protein "
+	              << it->getName() << ": " << seq << std::endl;
 	  }
 
 	  return 0;
