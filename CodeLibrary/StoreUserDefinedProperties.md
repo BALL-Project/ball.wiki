@@ -4,6 +4,7 @@ BALL offers a class NamedProperty for assigning properties to objects (atoms, bo
 
 The following types are supported and can be accessed with 
 
+| Type   | access |
 | ------ | ------------------------------------------ |
 | BOOL	 | getProperty(property_name).getBool()       | 
 | INT	 | getProperty(property_name).getInt()        |
