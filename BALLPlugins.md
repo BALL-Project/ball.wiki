@@ -10,11 +10,13 @@ A description of the general BALLPlugin interface can be found [here](BALLPlugin
  * Docking algorithms
 
 ## BALLTools
- * *Implement common workflows*[[BR]]
-   Normalizing names -> adding/optimizing hydrogens -> delete water -> ...
+ * *Implement common workflows*, e.g.:
+```
+Normalizing names -> adding/optimizing hydrogens -> delete water -> ...
+```
  * *Energy evaluation*
  * *Structure comparison* 
    perhaps alignment
- * *Quality checks*[[BR]]
+ * *Quality checks*
    Structure against Electron density/NMR shifts
- * *Structure Generator/Modifier*[[BR]]
+ * *Structure Generator/Modifier*
