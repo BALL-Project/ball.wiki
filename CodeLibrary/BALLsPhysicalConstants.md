@@ -35,8 +35,7 @@ BALL offers
 
 ## C++
 
-{{{
-#!cpp
+```cpp
 #include <BALL/COMMON/constants.h>
 using namespace BALL;
 
@@ -48,12 +47,10 @@ double av =  Constants::NA;
 
 // PI
 Angle angle = Angle(Constants::PI,true));
-}}}
+```
 
 ## python
-
-{{{
-#!python
+```python
 from BALL import *
 
 b = Constant.BOLTZMANN                                                                      
@@ -64,5 +61,4 @@ print av
 
 angle = Angle(Constant.PI,True)
 print angle
-
-}}}
+```
