@@ -1,23 +1,20 @@
-{{{#!comment
-Note to Editors: Note, this page belongs to the ballaxy server, do not remove!
-}}}
+_Note to Editors: Note, this page belongs to the ballaxy server, do not remove!_
 
-## Input examples for BOA Constructor
+# Input examples for BOA Constructor
 
 The following input examples deliberately contain only single bonds, so that the effect of bond order assignment can be easily seen.
 Each molecule can be either copied and pasted into the URL/Text - Box in BALLaxy's "Get Data => Upload File" - tool, or downloaded from 
 here and then uploaded in "Get Data => Upload File". It is then entered into your Galaxy history (seen on the right hand side). If you are logged
 in, this history will be preserved, otherwise, it will be only kept for the current session.
 
-After you uploaded the file, you can then use it as input for the BOA Constructor workflow, as described in wiki:"ballaxy/BOAConstructor_Tutorial".
+After you uploaded the file, you can then use it as input for the BOA Constructor workflow, as described in [[BOAConstructor_Tutorial]].
  
-* Benzene:
-   
-   ||Input with incorrect bond orders: ||Correct solution: ||
-   ||[[Image(wiki:ballaxy/BOAConstructor_Examples:benzene_input.png)]]||[[Image(wiki:ballaxy/BOAConstructor_Examples:benzene.png)]]||
-   
-   The corresponding input file:
-   {{{
+## Benzene
+* Input with incorrect bond orders: [[Image(wiki:ballaxy/BOAConstructor_Examples:benzene_input.png)]]  
+* Correct solution: [[Image(wiki:ballaxy/BOAConstructor_Examples:benzene.png)]]
+
+The corresponding input file:
+```
 @<TRIPOS>MOLECULE
 benzene 
 12 12 1  0       0
@@ -53,16 +50,18 @@ NO_CHARGES
 12      6       12      1
 @<TRIPOS>SUBSTRUCTURE
 1       BENZENE 1       PERM    0       ****    ****    0       ROOT
-    }}}
+```
 
- 
- *  2-amino-2,3-dihydroquinazolin-4(1H)-iminium: has 7 equally possible solutions
+### 2-amino-2,3-dihydroquinazolin-4(1H)-iminium
+This molecule has 7 equally possible solutions.
 
-   ||Input with incorrect bond orders: || Correct solution: 1 (4 and 6 are symmetry equivalent wrt to the ring system) || Correct solution: 2 (equivalent to 5) || Correct solution: 3 (equivalent to 7) ||
-   ||[[Image(wiki:ballaxy/BOAConstructor_Examples:nontrivial_input_1.png)]]||[[Image(wiki:ballaxy/BOAConstructor_Examples:nontrivial_1.png)]]||[[Image(wiki:ballaxy/BOAConstructor_Examples:BOA_nontrivial_1_sol_2.png)]]||[[Image(wiki:ballaxy/BOAConstructor_Examples:BOA_nontrivial_1_sol_3.png)]]||
+* Input with incorrect bond orders: [[Image(wiki:ballaxy/BOAConstructor_Examples:nontrivial_input_1.png)]]
+* Correct solution: 1 (4 and 6 are symmetry equivalent wrt to the ring system) [[Image(wiki:ballaxy/BOAConstructor_Examples:nontrivial_1.png)]]
+* Correct solution: 2 (equivalent to 5)  [[Image(wiki:ballaxy/BOAConstructor_Examples:BOA_nontrivial_1_sol_2.png)]]
+* Correct solution: 3 (equivalent to 7 [[Image(wiki:ballaxy/BOAConstructor_Examples:BOA_nontrivial_1_sol_3.png)]]
    
-   The corresponding input file:
-   {{{
+The corresponding input file:
+```
 @<TRIPOS>MOLECULE
 ****
 21 22 0
@@ -115,17 +114,18 @@ USER_CHARGES
 20 12 13 1
 21 13 21 1
 22 13 14 1
-}}}
+```
 
+### 4-azido-1,2,5-thiadiazol-3-amine
 
- 
- * 4-azido-1,2,5-thiadiazol-3-amine
+* Input with incorrect bond orders: [[Image(wiki:ballaxy/BOAConstructor_Examples:nontrivial_input_2.png)]]
+* Correct solution: [[Image(wiki:ballaxy/BOAConstructor_Examples:nontrivial_2.png)]]
+* sub-optimal solution 1: [[Image(wiki:ballaxy/BOAConstructor_Examples:BOA_nontrivial_2_sol_2.png)]]
+* sub-optimal solution 2: [[Image(wiki:ballaxy/BOAConstructor_Examples:BOA_nontrivial_2_sol_3.png)]]
+* sub-optimal solution 3: [[Image(wiki:ballaxy/BOAConstructor_Examples:BOA_nontrivial_2_sol_4.png)]]
 
-   ||Input with incorrect bond orders: ||Correct solution: || sub-optimal solution 1: || sub-optimal solution 2: || sub-optimal solution 3: ||
-   ||[[Image(wiki:ballaxy/BOAConstructor_Examples:nontrivial_input_2.png)]]||[[Image(wiki:ballaxy/BOAConstructor_Examples:nontrivial_2.png)]]||[[Image(wiki:ballaxy/BOAConstructor_Examples:BOA_nontrivial_2_sol_2.png)]]||[[Image(wiki:ballaxy/BOAConstructor_Examples:BOA_nontrivial_2_sol_3.png)]]||[[Image(wiki:ballaxy/BOAConstructor_Examples:BOA_nontrivial_2_sol_4.png)]]||
-
-   The corresponding input file:
-   {{{
+The corresponding input file:
+```
 @<TRIPOS>MOLECULE
 ****
 11 11 0
@@ -157,4 +157,4 @@ USER_CHARGES
 9 6 10 1
 10 7 8 1
 11 8 9 1
-   }}}
+```
