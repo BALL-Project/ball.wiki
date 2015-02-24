@@ -30,11 +30,11 @@ In addition, ballaxy is supplemented with a visualization tool “Structure Diag
   Input Examples" (see https://ballaxy.bioinf.uni-sb.de/library). 
   To access the “Shared Data Library” click “Shared Data” in the top menu and select “Data Library”.
   Then select the set "BOA Constructor Input Examples" and import them to your history.
-  The corresponding results are discussed [here](BOAConstructor_Examples).
+  The corresponding results are discussed [[BOAConstructor_Examples]].
        
 * *Is there a tutorial?* 
   A tutorial describing how to use BOA Constructor in a step by step manner using the provided example test
-  data can be found here (http://ball-trac.bioinf.uni-sb.de/wiki/ballaxy/BOAConstructor_Tutorial).
+  data can be found here [[BOAConstructor_Tutorial]].
 
 * *How can I upload a file?*
   A molecular file can be uploaded via the “Upload File" - tool which you can find in the “Get Data” tool box
