@@ -42,24 +42,24 @@ of the required dependencies. The detection of the latter however proves to be m
     * libsvm _(optional)_
     * tbb _(optional, for VIEW and Real-time ray tracing)_
 
-2. Additionally you will need the following development tools:
+1. Additionally you will need the following development tools:
     * !Lex/Flex
     * !Yacc/Bison
     * >= sip-4.12 _(optional)_
  (e.g. necessary packages for Kubuntu can be found  [[here|PackagesBALL1_3_2Kubuntu9_10]]).
 
-3. Enter the toplevel directory of BALL (the one containing the CMakeLists.txt file and the source and include folders)
+1. Enter the toplevel directory of BALL (the one containing the CMakeLists.txt file and the source and include folders)
 
-4. Create a folder _build_ and change into it
+1. Create a folder _build_ and change into it
 
-5. Call `cmake ..`
+1. Call `cmake ..`
     * If you want to install BALL locally add the following switch 
     ```
     -DCMAKE_PREFIX_PATH=/your/prefix
     ```
-6. Type `make`
+1. Type `make`
 
-7. If you want to install BALL type `make install`
+1. If you want to install BALL type `make install`
 
 If you chose to install BALL via `make install` into the default path you should be able to compile programs without needing to make any changes.
 If you just compiled BALL you will need to specify the library lookup path as well as *two* include paths when compiling a BALL application. This is because of the out of source build done by CMake. Here are the options you would have to set for g++, for example:
@@ -75,10 +75,13 @@ If you just want to use BALLView, you can continue at [[BALLView|Tutorials#worki
 This will automatically download and compile all external dependencies. Note that on Linux Systems we strongly
 recommend to use your distributions package manager
 
-1.Change into the "source" folder of BALL
-1.Type `./autobuild` If you already have successfully built the package answer "yes" and enter the path to the compiled package. Else you are unlucky and answer "no". The script will download the contrib package and compile it. Go and grab some drinks.
-1.If there are no errors BALL should be built automatically. Grab some more drinks.
-1.Type `make install` to move the built libraries to the "lib" directory that resides next to the BALL directory.
+1. Change into the "source" folder of BALL
+
+1. Type `./autobuild` If you already have successfully built the package answer "yes" and enter the path to the compiled package. Else you are unlucky and answer "no". The script will download the contrib package and compile it. Go and grab some drinks.
+
+1. If there are no errors BALL should be built automatically. Grab some more drinks.
+
+1. Type `make install` to move the built libraries to the "lib" directory that resides next to the BALL directory.
 
 ## Windows
 
@@ -105,7 +108,7 @@ TBB_ARCH_PLATFORM=intel64\vc10
 * Install pre-build Qt 4.X.X version. If you plan building 64-bit BALL, you have to compile Qt yourself. Do not forget to set QTDIR system variable pointing to your QT installation folder.
 * If you plan on using the Python interface, you will need to install Python. Currently, BALL does not support Python >= 3.0, so make sure to use a recent 2.x version. Also, if you plan on building Debug version of BALL, you have to modify <python_dir>/include/pyconfig.h, you have to comment out the following lines:
 
-```
+```cpp
 #ifdef _DEBUG
   #define Py_DEBUG
 #endif
@@ -113,12 +116,12 @@ TBB_ARCH_PLATFORM=intel64\vc10
 
 and replace this line
 
-```
+```cpp
 #pragma comment(lib,"python27_d.lib")
 ```
 
 with this line
-```
+```cpp
 #pragma comment(lib,"python27.lib")
 ```
 
