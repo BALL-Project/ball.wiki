@@ -1,6 +1,6 @@
 ### Reporting Bugs
 
-The incredible happend: You found a defect in BALL.
+The impossible happend: You found a defect in BALL.
 As you want to help the BALL developers or simply want to get this damn thing fixed you decide to report this issue.
 
 For this you need to [[file a new ticket at our bug tracker|https://github.com/BALL-Project/ball/issues]].
