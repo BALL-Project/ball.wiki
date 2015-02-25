@@ -8,7 +8,7 @@ BALLView wurde ursprünglich für die wissenschaftliche Arbeit an der Universit�
 
 [[Image(ballview_uebersicht.jpg)]]
 
-Der graphische Oberfläche von Ballview lässt sich in 5 Gebiete einteilen, die später im Detail erklärt werden. [[br]] Oben befindet sich eine Leiste mit Menüeinträgen und Buttons. Auf der linken Seite darunter befinden sich 2 kleine Fenster. Einmal das Strukturfenster, das alle Atome des Moleküls beinhaltet und darunter das Repräsentationsfenster, das den Inhalt der Darstellung wiedergibt. Rechts davon befindet sich die 3D Ansicht des Moleküls und am unteren Rand finden wir das Protokollfenster, das Fehlermeldungen und Hinweise gibt.
+Der graphische Oberfläche von Ballview lässt sich in 5 Gebiete einteilen, die später im Detail erklärt werden. Oben befindet sich eine Leiste mit Menüeinträgen und Buttons. Auf der linken Seite darunter befinden sich 2 kleine Fenster. Einmal das Strukturfenster, das alle Atome des Moleküls beinhaltet und darunter das Repräsentationsfenster, das den Inhalt der Darstellung wiedergibt. Rechts davon befindet sich die 3D Ansicht des Moleküls und am unteren Rand finden wir das Protokollfenster, das Fehlermeldungen und Hinweise gibt.
 
 [[Image(ballview_menueleiste.jpg)]]
 
@@ -16,12 +16,13 @@ Der graphische Oberfläche von Ballview lässt sich in 5 Gebiete einteilen, die 
 Bevor wir richtig loslegen können müssen wir dem Programm sagen, dass wir ein neues Molekül bauen möchten. Hierzu klicken wir unter *Generiere -> Erzeugen eines neuen Moleküls*. Im Strukturfenster sehen wir nun, dass wir ein System erzeugt haben, das ein noch leeres Molekül besitzt. Das Programm geht normalerweise automatisch in den Editiermodus. Falls dies nicht geschehen ist, klicken Sie bitte auf den [[Image(mode-edit.png)]] -Button.
 
 ## 3. Wir bauen Ethan
-Sobald wir im Editiermodus sind, befindet sich am Ende des Mauszeigers ein kleines c für Kohlenstoff. Möchte man das Element ändern so kann man dies unter dem Menüeintrag [[Image(molecule-set-element.png)]]-Button tun. [[BR]]
+Sobald wir im Editiermodus sind, befindet sich am Ende des Mauszeigers ein kleines c für Kohlenstoff. Möchte man das Element ändern so kann man dies unter dem Menüeintrag [[Image(molecule-set-element.png)]]-Button tun. 
+
 Um ein Kohlenstoff-Atom zu bauen, klicken wir einfach auf eine leere Stelle im 3D-Fenster. Es erscheint eine graue Kugel, die ein einzelnes Kohlenstoffatom darstellt. Um ein zweites Kohlenstoffatom mit dem ersten zu verbinden gibt es nun zwei Möglichkeiten:
 * Entweder geht man mit dem Mauszeiger auf eine leere Stelle im 3D-Fenster, hält die linke Maustaste gedrückt und zieht den Mauszeiger rüber zum ersten Kohlenstoffatom. Automatisch erzeugt Ballview ein weiteres C-Atom und eine Bindung.
-* Oder man klickt auf eine leere Stelle im 3D-Fenster und erhält ein zweites Kohlenstoffatom. Um beide Atome zu verbinden, markiert man nun im Strukturfenster beide C's mit einem Häkchen und klickt anschließend auf [[Image(create-bond.png)]]-Button.[[BR]]
-Als nächstes müssen die fehlenden Wasserstoffe aufgefüllt werden. Auch hier gibt es zwei Möglichkeiten.[[BR]]
-* Entweder man lässt Ballview automatisch alle Wasserstoffe an den richtigen Stellen auffüllen mittels [[Image(molecule-add-hydrogens.png)]]-Button [[BR]]
+* Oder man klickt auf eine leere Stelle im 3D-Fenster und erhält ein zweites Kohlenstoffatom. Um beide Atome zu verbinden, markiert man nun im Strukturfenster beide C's mit einem Häkchen und klickt anschließend auf [[Image(create-bond.png)]]-Button.
+Als nächstes müssen die fehlenden Wasserstoffe aufgefüllt werden. Auch hier gibt es zwei Möglichkeiten.
+* Entweder man lässt Ballview automatisch alle Wasserstoffe an den richtigen Stellen auffüllen mittels [[Image(molecule-add-hydrogens.png)]]-Button
  (Falls der Button grau (inaktiv) sein soll, muss man im Strukturfenster das komplette Molekül markieren.)
 * Oder man wechselt das Element, so dass ein H am Mauszeiger erscheint und fügt manuell jedes Wasserstoffatom einzeln ein.
 
@@ -68,17 +69,17 @@ Um ein fertiges Molekül zu laden, klickt man auf eines der obigen Symbole, zum 
 Damit Lehrer und Schüler ihre in der Schule oder zu Hause erstellte Arbeit weiter verarbeiten können, bietet Ballview drei Möglichkeiten der Speicherung: 
 * ein einzelnes System als Datei speichern [[Image(document-save.png)]] (Atom- und Molekülnamen gehen verloren)
 * das komplette Projekt als Datei speichern *Datei->Projekt speichern* (empfohlen)
-* das 3D-Fenster mit dem [[Image(screenshot.png)]]-Button als *Bilddatei* (.png) speichern [[BR]][[BR]][[BR]]
-
-
-
+* das 3D-Fenster mit dem [[Image(screenshot.png)]]-Button als *Bilddatei* (.png) speichern
 
 ## FAQ
-* *In BALLView ist ein Fenster verschwunden?* [[BR]] Unter dem Menüeintrag *Fenster* können jederzeit verschiedene Fenster ein- und ausgeblendet werden.[[BR]]
+* *In BALLView ist ein Fenster verschwunden?*
+  Unter dem Menüeintrag *Fenster* können jederzeit verschiedene Fenster ein- und ausgeblendet werden.
 
-* *Einige Buttons sind grau (inaktiv)?* [[BR]] Wenn im Strukturfenser kein Molekül ausgewählt ist, werden bestimmte Buttons (z.Bsp.: Energieminimierung) deaktiviert. Damit Sie diese benutzen können, müssen Sie im Strukturfenster das entsprechende Molekül markieren.[[BR]]
+* *Einige Buttons sind grau (inaktiv)?*
+  Wenn im Strukturfenser kein Molekül ausgewählt ist, werden bestimmte Buttons (z.Bsp.: Energieminimierung) deaktiviert. Damit Sie diese benutzen können, müssen Sie im Strukturfenster das entsprechende Molekül markieren.
 
-* *Wie kann man Peptide erstellen?*[[BR]] Unter dem Menüeintrag *Generiere->Build Petide* gibt es die Möglichkeit mit dem Peptid-Generator eigene Peptide zu erstellen.[[BR]]
+* *Wie kann man Peptide erstellen?*
+  Unter dem Menüeintrag *Generiere->Build Petide* gibt es die Möglichkeit mit dem Peptid-Generator eigene Peptide zu erstellen.
 
 
 [zurück](Tutorials)
