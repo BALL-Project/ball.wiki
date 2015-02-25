@@ -1,9 +1,7 @@
 # Tutorials
 
 ## General tutorials
- * [Working with git](GitIntroduction), BALL's version control system
- * A guide that tries to teach you HowToCommit
- * Download the BallCheatSheet
+ * A guide that tries to teach you [[HowToCommit]]
  * [How to build an external application using BALL with CMake](UsingCMakeExternally)
  * Scripting BALL with [python](BALLPythonScripting)    
    
