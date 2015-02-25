@@ -10,29 +10,31 @@ the numerous tutorials on the internet.
 
 ## 1. Set up your environment
 Well, actually there are only two important settings which need to be made by *every* git user:
+
  * Her/His name
  * Her/His email address
+
 This can be achieved by issuing the following commands within the BALL source tree:
-{{{
+```
 git config user.name "My Name"
 git config user.email "email@address.com"
-}}}
+```
+
 As petty as it might sound, doing this is crucial. Without proper and consistent naming it is nearly impossible
 to figure out whom to praise or blame for a certain changes and screws up almost every statistics git can create.
 
 ## 2. Stay up to date
 This has two implications:
-1.When working on your private repository make sure to fetch changes made by others on a regular (I recommend daily) basis.
-    This can (for example) be done by:
-{{{
-git pull --rebase my_remote my_remote_branch
-}}}
-    Note that when working with your private repository rebasing is recommended.
-    However when you share your repository with others you should use merging, as otherwise your colleagues histories will be screwed up.
+ 1. When working on your private repository make sure to fetch changes made by others on a regular (I 
+    recommend daily) basis. This can (for example) be done by:
 
-1.Try to keep your public branches small and topic specific. Creating branches is a very cheap operation in git.
-    Try to merge include them back into master regularly. Merging is quite easy to do in git, however merging 2 years of diverging histories
-    *will* still cause major pain. Techniques how to facilitate sticking to these advices can be found in the next few sections
+        git pull --rebase my_remote my_remote_branch
+
+    Note that when working with your private repository rebasing is recommended.
+    However when you share your repository with others you should use merging, as otherwise your
+    colleagues histories will be screwed up.
+
+ 2. Try to keep your public branches small and topic specific. Creating branches is a very cheap operation in git. Try to merge include them back into master regularly. Merging is quite easy to do in git, however merging 2 years of diverging histories *will* still cause major pain. Techniques how to facilitate sticking to these advices can be found in the next few sections
 
 ## 3. Use branches
 Branches are really a great way to organize one's work. However they need to be maintained properly because one tends to forget what
@@ -81,8 +83,8 @@ When obeying these simple rules it becomes much easier to reorganize your commit
 It is sad, that this has to be said again and again: *Write commit messages.*
 At least write a short title that helps to identify what your commit did.
 ("Some bugfixes" does not. _Where_ have _which_ bugs been fixed?)
-Hoping that it will help (and knowing that it will not) let me employ the words of Linus Torvalds, the father of Linux and Git:[[BR]]
-Everyone who does not write useful commit messages "is by definition stupid and ugly" [[BR]]
+Hoping that it will help (and knowing that it will not) let me employ the words of Linus Torvalds, the father of Linux and Git:
+Everyone who does not write useful commit messages "is by definition stupid and ugly"
 (Source: http://www.youtube.com/watch?v=4XpnKHJAok8)
 
 ## 8. Communicate
@@ -102,11 +104,11 @@ This is no problem as long as you do it privately. Having _other_ people work wi
 undocumented code is simply an impertinence.
 Forunately Git offers many tools which can be used to completely rewrite you commit history.
 Undoubtedly one of the most useful tools are
-{{{
+```
 git rebase -i
 git gui
 gitk
-}}}
+```
 It is strongly advised to look at your history and see if your commits can be tweaked. But you should also note, that editing a long and
-messy history again *will* cause major pain ;-)[[BR]]
+messy history again *will* cause major pain.
 The general rule is: _The sloppier you are, the better you have to know your tools._
