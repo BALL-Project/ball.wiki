@@ -1,22 +1,27 @@
-## BALL 1.3
+## BALL 1.4
+The current version of BALL uses the CMake build system. We highly recommend that you also use CMake for projects depending on BALL 1.4. For this we provide configure files that can simply be added to you project. (See [[UsingCMakeExternally]]). If you already have chosen a different build system, you are unfortunately on your own.
+
+## Legacy Versions
+
+# BALL 1.3
 
 If you use BALL version 1.3, the following much simpler Makefile suffices: 
 
-{{{
+```make
 include /home/myhome/BALL/source/common.mak
 
 ADD_CXXFLAGS+=-g
 
 .C:
-        $(CXX) $(CXXFLAGS) $(LDFLAGS) $(ADD_CXXFLAGS) $(CPP_MODE_FLAGS) $(LIB_CXXFLAGS) $(BALL_INCLUDES) $(ADD_INCLUDES) $@.C -o $@ $(LIBS) 
-}}}
+  $(CXX) $(CXXFLAGS) $(LDFLAGS) $(ADD_CXXFLAGS) $(CPP_MODE_FLAGS) $(LIB_CXXFLAGS) $(BALL_INCLUDES) $(ADD_INCLUDES) $@.C -o $@ $(LIBS) 
+```
 
-## Legacy Version (BALL 1.2)
+# BALL 1.2
 
 The code here is a very basic and dumb Makefile you can use to get your BALL programs to build.
 If your project is somewhat larger, you should consider to use a smarter build system.
 
-{{{
+```make
 #Replace the source files below with your own
 SOURCES=source1.C source2.C
 
@@ -48,5 +53,5 @@ ${PROGRAM}: ${OBJECTS}
 
 %.o: %.C
 	${CXX} ${CXXFLAGS} ${INCDIRS} -c $<
-}}}
+```
 
