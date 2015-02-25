@@ -1,1 +1,0 @@
-This page serves the sole purpose to store images used within the wiki
