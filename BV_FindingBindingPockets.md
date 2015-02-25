@@ -11,9 +11,9 @@ In BALLView each molecular unit of a opened molecular file is shown in the hiera
 entities leads to a highlighting in the molecular scene. BALLView also offers a method to focus onto certain parts via the right mouse button context menu.
 
 BALLView offers automatization for screening the _Structures_ hierarchy via menu 
-{{{
-  User -> highlightLigand()
-}}}
+```
+User -> highlightLigand()
+```
 
 Furthermore, simple python scripts to select atoms or residues within a distance of a pre selected atom or residue can be found in
 `BALL/source/EXAMPLES/PYTHON/BALLView/` namely _selectNeighbourAtoms()_ or _selectNeighbourResidues()_.
@@ -24,9 +24,9 @@ If data is taken from the PDB, the ligand information is often incomplete. You c
 * creating a visualization
 
 BALLView offers a predefined script to create a Ball-and-Stick model of the ligand, while the remainder of the molecule is shown as Cartoon model.
-{{{
-  User -> showCartoonAndLigand()
-}}}
+```
+User -> showCartoonAndLigand()
+```
 
 BALLView in general offers multiple representations. The user can easily create individual binding site views.
 A typical example would be  ball-and-stick for ligand, semi transparent ligand VdW surface, SES surface of binding pocket, 
