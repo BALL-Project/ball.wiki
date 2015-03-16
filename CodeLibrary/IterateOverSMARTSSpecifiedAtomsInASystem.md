@@ -4,8 +4,7 @@ Iterate over specific atoms in a System using the `Selector`:
 
 ## C++
 
-{{{
-#!cpp
+```cpp
 #include <BALL/KERNEL/selector.h>
 
 ...
@@ -21,13 +20,12 @@ for ( ; it != selected_atoms.end(); ++it)
    std::cout << (*it)->getElement().getAtomicNumber() << std::endl;
 }
 system.deselect();
-}}}
+```
 
 *Note*: Never try to add or remove atoms from the System while using the Iterator! Your programm will crash!
 
 == python == 
-{{{
-#!python
+```!python
 
 import BALL
 s = getSystem(0)
@@ -41,4 +39,4 @@ for atom in select.getSelectedAtoms():
 	
 #update BALLView
 getMainControl().update(s)
-}}}
+```
