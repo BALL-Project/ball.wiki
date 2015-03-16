@@ -1,4 +1,4 @@
-= How to compute the Solvent Accessible Surface? = 
+# How to compute the Solvent Accessible Surface?
 
 BALL offers a class NumericalSAS() to compute a numerical surface.
 
