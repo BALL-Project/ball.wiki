@@ -7,11 +7,9 @@ The following example first creates a small peptide (reading a protein from a pd
 Please note :
   * To apply the FragmentDB, the program deletes all side chain atoms.
   * The call to setName() expects ThreeLetterCode, otherwise it fails.
-  * This example does not change the atom positions, the side chain atoms are added on reasonable positions, but the backbone remains. Any positioning should be done afterwards (see http://ball-trac.bioinf.uni-sb.de/wiki/CodeLibrary/TranslateAMolecule).
+  * This example does not change the atom positions, the side chain atoms are added on reasonable positions, but the backbone remains. Any positioning should be done afterwards (see [[TranslateAMolecule]]).
 
-
-{{{
-#!cpp
+```cpp
 #include <BALL/FORMAT/PDBFile.h>
 #include <BALL/STRUCTURE/fragmentDB.h>
 #include <BALL/STRUCTURE/residueChecker.h>
@@ -141,7 +139,5 @@ int main(int argc, char** argv)
 	cout << " done." <<  endl;
 
 }
-
-
-}}}
+```
  
