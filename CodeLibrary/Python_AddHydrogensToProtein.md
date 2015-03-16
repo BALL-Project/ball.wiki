@@ -3,8 +3,7 @@
 BALL offers a fragment database `BALL::FragmentDatabase` to add missing information like hydrogens and bonds to a protein and to normalize the atom names.
 
 In addition BALL offers a `Minimizer` class, that can be restricted  by a selection, e.g. all hydrogens, and optimizes atom positions with respect to a ForceField.
-{{{
-#!python
+```python
 
 import sys
 from  BALL import *
@@ -79,5 +78,4 @@ print "energy before/after minimization: ", initial_energy , "/", terminal_energ
 getMainControl().update(system)
 
 # done
-
-}}}
+```
