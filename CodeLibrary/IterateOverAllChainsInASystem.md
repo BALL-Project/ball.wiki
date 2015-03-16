@@ -3,8 +3,7 @@
 Iterate over all Chains in a System using BALL's ChainIterator:
 
 ## C++
-{{{
-#!cpp
+```cpp
 #include <BALL/KERNEL/chainIterator.h>
 ...
 BALL::System S;
@@ -14,7 +13,7 @@ for (; +ch_it; ++ch_it)
 {
    std::cout << ch_it->countResidues() << std::endl;
 }
-}}}
+```
 
 
 *Note*, that `+ch_it` equals  `ch_it != S.endAtom()` !
