@@ -4,8 +4,7 @@ Identifying atoms in a certain spatial proximity can be done with the help of BA
 
 ## C++
 
-{{{
-#!cpp
+```cpp
 #include <BALL/DATATYPE/hashGrid.h>
 #include <BALL/STRUCTURE/geometricProperties.h>
 
@@ -51,15 +50,13 @@ for(HashGridBox3<Atom*>::BoxIterator bit = box->beginBox(); +bit; ++bit)
         }
     }
 }
+```
 
-}}}
-
-== python == 
+## Python
 
 Please note that this interface is available in version 1.4! 
 
-{{{
-#!python
+```python
 from BALL import *
 
 # define the HashGrid spacing
@@ -93,21 +90,17 @@ for neighbor_box in box.iterboxes():
     for a2 in neighbor_box.iterdata():
        # now do something interesting
        print a2.getPosition()
-
-
-}}}
+```
 
 If you want to run the script without BALLView replace
-{{{
-#!python
+```python
 S = getSystems()[0]
-}}}
+```
 with
-{{{
-#!python
+```python
 path = Path()
 pdbfile = PDBFile(path.find("structures/bpti.pdb"))
 
 S = System()
 pdbfile.read(S)
-}}}
+```
