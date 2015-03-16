@@ -6,8 +6,7 @@ For each amino acid we define the torsion angles in an amino acid descriptor, pu
 
 ## C++
 
-{{{
-#!cpp
+```cpp
 #include <BALL/FORMAT/PDBFile.h>
 
 #include <BALL/MATHS/angle.h>
@@ -60,14 +59,13 @@ int main(int argc, char** argv)
 
   return 0;
 }
-}}}
+```
 
 Please note that BALL offers a special class handling [angles](CodeLibrary/ComputeAngle) and [physical constants](CodeLibrary/BALLsPhysicalConstants).
 
 For more convenient handling try:
 
-{{{
-#!cpp
+```cpp
    BALL::Peptides::PeptideBuilder* pb2 = new BALL::Peptides::PeptideBuilder; 
    FragmentDB fdb("");
    pb->setFragmentDB(&fdb);
@@ -77,12 +75,11 @@ For more convenient handling try:
    pb2->setProteinName("my_new_protein");
   
    Protein* prot2 = pb->construct();
-}}}
+```
 
-## python
+## Python
 
-{{{
-#!python
+```python
 from BALL import *
 import math
 
@@ -96,4 +93,4 @@ PB.setFragmentDB(fdb)
 protein = PB.construct()
 
 print protein.countAtoms()
-}}}
+```
