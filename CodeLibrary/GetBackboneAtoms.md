@@ -3,10 +3,8 @@
 
 Backbone atoms can be identified by their names, after being assigned unified names by BALLs FragmentDB.
 
-{{{
-#!cpp
-
-#include <BALL/STRUCTURE/fragmentDB.h> 
+```cpp
+  #include <BALL/STRUCTURE/fragmentDB.h> 
 
   // read a file into a system
   System system = ...
@@ -38,5 +36,4 @@ Backbone atoms can be identified by their names, after being assigned unified na
        }
      }
   }
-
-}}}
+```
