@@ -4,8 +4,7 @@ Iterate over all chains in a protein using BALL's ChainIterator:
 
 ## C++
 
-{{{
-#!cpp
+```cpp
 
 #include <BALL/FORMAT/PDBFile.h>
 #include <BALL/KERNEL/system.h>
@@ -40,16 +39,14 @@ if (RTTI::isKindOf<Protein>(*(S.getMolecule(0))))
       Chain* chain = &*ch_it;
    }
 }
-
-}}}
+```
 
 *Note* that `+ch_it`  equals `ch_it != protein->endChain()`!
 
 *Note also*: Never try to add or remove chains from the protein while iterating its elements! Your program will crash! 
 
 ## python
-{{{
-#!python
+```python
 import sys
 from BALL import *
 
@@ -68,4 +65,4 @@ print "Number of chains in the protein: " , len(chains(protein))
 for chain in chains(protein):
 	# get the number of residues per chain
 	print "Number of residues: ", chain.countResidues()
-}}}
+```
