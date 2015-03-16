@@ -2,8 +2,7 @@
 
 As shown in our utility protein_mapper.C (source/APPLICATIONS/UTILITIES/) a transformation between the c-alpha atoms of two proteins can be computed via
 
-{{{
-#!cpp
+```cpp
 #include <BALL/STRUCTURE/structureMapper.h>
 #include <BALL/MATHS/matrix44.h>
 
@@ -44,8 +43,7 @@ T = mapper.mapProteins(protein1, protein2, type_map, no_ca, rmsd, upper, lower, 
 // apply
 mapper.setTransformation(T);
 protein1.apply(mapper);
-
-}}}
+```
 
 For small (ligand) molecules, the mapping becomes more difficult as you may have to solve a graph similarity problem.
-If you know the correspondig atoms, you can create an AtomBijection and pass it to the mapper (see [here](CodeLibrary/RMSD)).
+If you know the correspondig atoms, you can create an AtomBijection and pass it to the mapper (see [here](RMSD)).
