@@ -3,14 +3,12 @@
 Use the BALL's `AromaticityProcessor` and set its option `OVERWRITE_BOND_ORDERS` to false.
 
 
-{{{
-#!cpp
+```cpp
 #include <BALL/QSAR/ringPerceptionProcessor.h>
 #include <BALL/QSAR/aromaticityProcessor.h>
 #include <BALL/FORMAT/MOL2File.h>
 #include <BALL/KERNEL/system.h>
 #include <BALL/KERNEL/atom.h>
-
 
 using namespace BALL;
 
@@ -45,6 +43,4 @@ for ( ; at_it != sys.endAtom(); ++at_it)
       }
    }
 }
-
-
-}}}
+```
