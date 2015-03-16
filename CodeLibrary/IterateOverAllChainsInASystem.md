@@ -22,8 +22,7 @@ for (; +ch_it; ++ch_it)
 
 ## python
 
-{{{ 
-#!python 
+```python 
 import sys
 from BALL import *
 
@@ -37,5 +36,4 @@ print "Number of chains :" , len(chains(S))
 
 for chain in chains(S):
   print "Number of residues: ", chain.countResidues()
-
-}}}
+```
