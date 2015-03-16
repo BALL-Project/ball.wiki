@@ -2,8 +2,7 @@
 If you just want to open a molecule regardless of the file type, (meaning you do not need to work around filesystem specific quirks.) you can 
 use the MolFileFactory class in order to open arbitrary filetypes:
 ## C++
-{{{
-#!cpp
+```cpp
 #include <BALL/KERNEL/system.h>
 #include <BALL/FORMAT/molFileFactory.h>
 #include <BALL/FORMAT/genericMolFile.h>
@@ -92,4 +91,4 @@ outfile.write(system)
 
 # Important: Cleanup
 outfile.close()
-}}}
+```
