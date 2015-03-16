@@ -3,8 +3,7 @@
 
 Iterate over all bonds of an AtomContainer using the _BALL_FOREACH_BOND_-macro:
 
-{{{
-#!cpp
+```cpp
 #include <BALL/KERNEL/forEach.h>
 #include <BALL/KERNEL/bond.h> 
 #include <BALL/COMMON/logStream.h> 
@@ -28,9 +27,7 @@ BALL_FOREACH_BOND(ac, ait, bit)
     Log.info() << bit->getFirstAtom()->getFullName() << " " <<  bit->getSecondAtom()->getFullName() << " "  << length << std::endl;
   }
 }
-
-}}}
-
+```
 
 *Note*: Using a simple nested AtomIterator-BondIterator-construction will consider each bond twice!
 
