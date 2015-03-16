@@ -3,8 +3,7 @@
 Load the PDB-file into a BALL::System and get the sequence of the first protein
 
 ## C++
-{{{
-#!cpp
+```cpp
 #include <BALL/FORMAT/PDBFile.h>
 #include <BALL/STRUCTURE/peptides.h>
 #include <BALL/STRUCTURE/fragmentDB.h>
@@ -60,13 +59,11 @@ if (S.getProtein(0))
       std::cout << "Number of residues: " << ch_it->countResidues()  << std::endl;   
    }
 }
-
-}}}
+```
 
 ## Python
 
-{{{
-#!python
+```python
 import sys
 from BALL import *
 
@@ -106,5 +103,4 @@ if (protein != None):
     for chain in chains(protein):
     # get the number of residues per chain
      print "Number of residues: " , chain.countResidues()   
-
-}}}
+```
