@@ -1,4 +1,4 @@
-= How can I energetically optimize the atoms of a protein?=
+# How can I energetically optimize the atoms of a protein?
 
 BALL offers a class `Minimizer` to optimizes atom positions with respect to a ForceField.
 
