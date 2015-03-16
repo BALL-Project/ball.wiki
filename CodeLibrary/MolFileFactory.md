@@ -54,14 +54,12 @@ if (!*outfile)
 // Important: Cleanup
 outfile->close();
 delete outfile;
-}}}
+```
 
 ## Python
 
 _Remark: This code only works for BALL 1.4 or later_
-
-{{{
-#!python
+```python
 from BALL import *
 
 infile = MolFileFactory.open(filename);
