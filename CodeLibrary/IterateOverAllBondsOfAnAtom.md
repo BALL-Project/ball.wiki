@@ -4,8 +4,7 @@ Iterate over all bonds of an atom using the BondIterator:
 
 ## C++
 
-{{{
-#!cpp
+```cpp
 #include <BALL/KERNEL/atom.h>
 
 
@@ -43,7 +42,7 @@ for (bi = atom->beginBond(); +bi; ++bi)
   // Get the other bond partner atom
   partner = bi->getPartner(*atom);
 }
-}}}
+```
 
 
 *Note*, that _+bi _ equals  _bi != atom->endAtom()_ !
@@ -51,9 +50,8 @@ for (bi = atom->beginBond(); +bi; ++bi)
 *Note also*: Never try to add or remove atoms/bonds from the AtomContainer while iterating over it! Your programm will crash!
 
 
-## python
-{{{
-#!python
+## Python
+```python
 
 import sys
 from BALL import *
@@ -97,5 +95,4 @@ if (chain != None):
             # Get the other bond partner atom
             partner = bond.getPartner(atom)
             print "Atom ", atom.getName(), " bonded to ", partner.getName(), ": ", bond.getLength()
-
-}}}
+```
