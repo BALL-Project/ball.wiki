@@ -1,8 +1,7 @@
 # Disable Warnings in BALL
  
 ## C++
-{{{
-#!cpp
+```cpp
 
 // Disable
 Log.warn().disableOutput();
@@ -11,5 +10,4 @@ S.apply(chp);
 
 // Enable
 Log.warn().enableOutput();
-
-}}}
+```
