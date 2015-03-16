@@ -2,14 +2,9 @@
 
 BALL offers an _PeptidCapProcessor_ that adds caps (ACE front, back NME) to a peptide.
 
-== C++ == 
- 
+## Python
 
-== python == 
-
-{{{
-#!python
-
+```python
 import BALL
 
 pb = BALL.PeptideBuilder("ARNDHPKLR")
@@ -21,4 +16,4 @@ pep = BALL.PeptidCapProcessor()
 prot= pb.construct()
 prot.apply(pep)
 prot.countAtoms()
-}}}
+```
