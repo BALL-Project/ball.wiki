@@ -2,8 +2,7 @@
 
 The following example creates a simple box with given color:
 
-{{{
-#!python
+```python
 
 # specify dimensions of the new box
 size = 3
@@ -25,13 +24,10 @@ getMainControl().insert(r)
 
 # update the representation
 getMainControl().update(r)
-}}}
-
+```
 
 Here a sphere is created:
-
-{{{
-#!python
+```python
 
 # specify radius and position (center) of the sphere
 r = 4
@@ -50,8 +46,7 @@ r = Representation()
 r.insert(s)
 getMainControl().insert(r)
 getMainControl().update(r)
-}}}
-
+```
 
 ## NOTE:
 The examples are intended for usage within BALLView. 
