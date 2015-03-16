@@ -4,8 +4,7 @@ Iterate over all atoms in a residue using BALL's AtomIterator:
 
 ## C++
 
-{{{
-#!cpp
+```cpp
 
 #include <BALL/FORMAT/PDBFile.h>
 #include <BALL/KERNEL/system.h>
@@ -51,16 +50,14 @@ if (RTTI::isKindOf<Protein>(*(S.getMolecule(0))))
       }
    }
 }
-
-}}}
+```
 
 *Note* that `+a_it` equals `a_it!=residue->endAtom()` !
 
 *Note also*: Never try to add or remove atoms from the residue while iterating over it! Your program will crash! 
 
 ## python
-{{{
-#!python
+```python
 import sys
 from BALL import *
 
@@ -81,5 +78,4 @@ if (chain != None):
 		# iterate over all atoms
 		for atom in atoms(residue):
                       print "atom: ", atom.getElement().getSymbol()
-
-}}}
+```
