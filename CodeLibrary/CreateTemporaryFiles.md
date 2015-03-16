@@ -2,10 +2,9 @@
 
 BALL offers a method !File::createTemporaryFilename(). 
 
-== C++ == 
+## C++
 
-{{{
-#!cpp
+```cpp
 #include <BALL/SYSTEM/file.h>
 
 ...
@@ -30,17 +29,15 @@ BALL offers a method !File::createTemporaryFilename().
   // finally remove the files
   File::remove(filename1);
   File::remove(filename2);
-}}}
+```
 
 Note: All files have to be handled separately since otherwise the temporary filenames cannot be computed correctly.
 
-== python == 
+## Python
 
 Python already offers a module *tempfile* to generate temporary files and directories. So lets use this :-)
 
-{{{
-#!python
-
+```python
 import tempfile
 import os
 from BALL import *
@@ -57,4 +54,4 @@ file.close()
 # don't forget to close and delete the file
 file.close()
 os.unlink(fname)
-}}}
+```
