@@ -4,8 +4,7 @@ Use the peptide-related methods:
 
 ## C++
 
-{{{
-#!cpp
+```cpp
 #include <BALL/STRUCTURE/peptides.h>
 
 #include <iostream>
@@ -30,16 +29,14 @@ if (RTTI::isKindOf<Protein>(*(S.getMolecule(0))))
    std::copy(tlc_seq.begin(), tlc_seq.end(), ostream_iterator<String>(cout, " "));
    cout << std::endl;
 }
-
-}}}
-
+```
 
 In many cases, a PDB-File contains not only the protein itself, but also crystallized water, ligands, hetero atoms....
 Those will result in a '?' in the sequence. This is not a bug, but rather the correct answer, since the corresponding
 residue is no amino acid. If this is not desired, you can instead iterate over the sequence and use isAminoAcid() to
 check, if the residue under consideration is an aminoacid or not.
 
-{{{ 
+```cpp
 #include <BALL/KERNEL/residueIterator.h>
 #include <BALL/STRUCTURE/peptides.h>
 
@@ -55,18 +52,12 @@ for (; +resit ; ++resit)
    }
 }     
 std::cout << std::endl;
- 
-
-}}}
+```
 
 
-## python
+## Python
 
-The above code snippets can be easily translated to python:
-
-
-{{{
-#!py
+```python
 # get the protein, e.g. from BALLView
 sys = getSystems()[0]
 prot = sys.getProtein(0)
@@ -77,15 +68,11 @@ print "One-letter-code: " + seq
 
 # convert it to three letter code
 print "Three-letter-code: " + Peptides.OneLetterToThreeLetter(seq)
-}}}
-
+```
 and
-
-{{{
-#!py
+```python
 
 for res in residues(prot):
   if res.isAminoAcid():
     print Peptides.OneLetterCode(res.getName()) 
-
-}}}
+```
