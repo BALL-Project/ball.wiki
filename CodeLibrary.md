@@ -51,7 +51,6 @@ If you do not use the [CMake buildsystem](UsingCMakeExternally) to make your own
  * [Locate atoms in a spatial proximity (HashGrid)](LocateAtomsInSpatialProximity) ([C++](LocateAtomsInSpatialProximity#C) , [Python](LocateAtomsInSpatialProximity#python))
  * [Compute Hydrogen bonds of a molecule](ComputeHydrogenBondsOfMolecule_old)
  * [Compute Secondary Structures of a molecule](ComputeSecondaryStruture)
- * [Aromatize a molecule's bonds](AromatizeMolecule_old)
  * [Check whether a bond is aromatic without actually setting aromaticity](CheckIfAromaticWithoutAssigningAromaticity)
  * [Change the rotamer of a residue](Rotamer)
  * [Add caps to a peptide](PeptideCaps)
