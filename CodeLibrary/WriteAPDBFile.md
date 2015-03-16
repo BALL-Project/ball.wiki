@@ -20,12 +20,11 @@ System system;
 PDBFile outfile("test.pdb", ios::out);
 outfile << system;
 outfile.close();
-}}}
+```
 
-## python
+## Python
 
-{{{
-#!python
+```python
 import sys
 from BALL import *
 
