@@ -5,8 +5,7 @@ The class `Peptides::NameConverter` supports the conversion of atom names betwee
 BALL currently offers  a default ini file for *hydrogen naming conversion* between BMRB, SC, UCSF, XPLOR, MSI, PDB, SYBYL, and MIDAS.
 The ini file can be changed by setting the option Peptides::NameConverter::INIFile to a different file.
 
-{{{
-#!cpp	
+```cpp	
 #include <BALL/STRUCTURE/peptides.h>
 
   NameConverter converter();
@@ -17,16 +16,12 @@ The ini file can be changed by setting the option Peptides::NameConverter::INIFi
     String pdb_name  = converter.convertName("ALA", atom_name, "BMRB", "PDB");
     cout << atom_name << " : " << pdb_name << endl;
   }	
-
-}}}
-
+```
 
 In addition BALL can match *pseudo atom names* between BMRB, UCSF, XPLOR, NMRSTAR, and PDB.
 The pseudo atom data file can be changed by setting the option PSEUDO_ATOMS_INIFile to a different file.
 
-
-{{{
-#!cpp	
+```cpp	
 #include <BALL/STRUCTURE/peptides.h>
 
   NameConverter converter();
@@ -44,6 +39,6 @@ The pseudo atom data file can be changed by setting the option PSEUDO_ATOMS_INIF
        cout << "atom " << atom->getName() << " is a HG2 pseudo atom." << endl;
     }
   }
-}}}
+```
 
-*NOTE*: To normalize the atom names of a protein, BALL offers a [fragment database](CodeLibrary/AddHydrogensToProtein) 
+*NOTE*: To normalize the atom names of a protein, BALL offers a [fragment database](AddHydrogensToProtein) 
