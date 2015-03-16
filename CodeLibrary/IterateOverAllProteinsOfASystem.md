@@ -4,8 +4,7 @@ Iterate over all Proteins in a System using BALL's MoleculeIterator:
 
 ## C++
 
-{{{
-#!cpp
+```cpp
 
 #include <BALL/FORMAT/PDBFile.h>
 #include <BALL/KERNEL/system.h>
@@ -32,17 +31,15 @@ for (MoleculeIterator m_it = S.beginMolecule(); +m_it; ++m_it)
       cout << Peptides::GetSequence(*protein) << endl;
    }
 }
-
-}}}
+```
 
 
 *Note* that _+m_it _ equals  _m_it != S.endMolecule()_ !
 
 *Note also*: Never try to add or remove Molecules from the System while iterating over it! Your program will crash!
 
-== python == 
-{{{
-#!python
+## Python
+```python
 import sys
 from BALL import *
   
@@ -54,5 +51,4 @@ f.read(S)
 for protein in proteins(S):
   # get the protein's sequence
   print Peptides.GetSequence(protein)
-
-}}}
+```
