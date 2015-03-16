@@ -3,8 +3,7 @@
 BALL offers a class `Minimizer` to optimizes atom positions with respect to a ForceField.
 
 ## C++
-{{{
-#!cpp
+```cpp
 #include <BALL/FORMAT/PDBFile.h>
 #include <BALL/MOLMEC/AMBER/amber.h>
 #include <BALL/MOLMEC/MINIMIZATION/conjugateGradient.h>
@@ -72,23 +71,20 @@ int main(int argc, char** argv)
   // done.
   return 0;
 }
-}}}
+```
 
 
 *Note*: The minimizer can be restricted by a selection, e.g. hydrogen atoms by adding the following lines after the instantiation of the forcefield:
-{{{
-#!cpp
+```cpp
  
 S.deselect();
 FF.setup(S);
 Selector selector("element(H)");
 S.apply(selector);
+```
 
-}}}
-
-## python
-{{{
-#!python
+## Python
+```python
 #S = System()
 #pdbfile.read(S)
 
@@ -140,4 +136,4 @@ outfile.close()
 
 # initiate an update of the BALLView scene 
 getMainControl().update(S)
-}}}
+```
