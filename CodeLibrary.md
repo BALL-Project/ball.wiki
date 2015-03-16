@@ -42,7 +42,6 @@ If you do not use the [CMake buildsystem](UsingCMakeExternally) to make your own
  * [Create a peptide from its amino acid sequence](CreateAPeptide) ([C++](CreateAPeptide#C) , [Python](CreateAPeptide#python))
  * [Determining the Protein's amino acid sequence in one/three-letter-code](DetermineResidueSequence)  ([C++](DetermineResidueSequence#C) , [Python](DetermineResidueSequence#python))
  * [Get the one letter code amino acid sequence out of a .pdb file](1LetterCode)
- * [Identify atoms during a complex algorithm](IdentifyAtoms)
  * [Get a single chain out of a system](GetChain)
  * [Get backbone atoms of a protein](GetBackboneAtoms)([C++](GetBackboneAtoms#C) , [Python](GetBackboneAtoms#python))
  * [Map two Molecules](Mapping2Proteins)
