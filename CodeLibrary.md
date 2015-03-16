@@ -46,16 +46,10 @@ If you do not use the [CMake buildsystem](UsingCMakeExternally) to make your own
  * [Get a single chain out of a system](GetChain)
  * [Get backbone atoms of a protein](GetBackboneAtoms)([C++](GetBackboneAtoms#C) , [Python](GetBackboneAtoms#python))
  * [Map two Molecules](Mapping2Proteins)
-
  * [Remove water in a System](RemoveWaterInSystem)([C++](RemoveWaterInSystem#C) , [Python](RemoveWaterInSystem#python))
  * [Computing angles in BALL](ComputeAngle) ([C++](ComputeAngle#C) , [Python](ComputeAngle#python))
  * [Translate an entire Molecule](TranslateAMolecule)
  * [Locate atoms in a spatial proximity (HashGrid)](LocateAtomsInSpatialProximity) ([C++](LocateAtomsInSpatialProximity#C) , [Python](LocateAtomsInSpatialProximity#python))
-{{{
-#!comment
-* [Compute bond orders of a ligand](ComputeBondOrders)([C++](ComputeBondOrders#C) , [Python](ComputeBondOrders#python))
-}}}
- 
  * [Compute Hydrogen bonds of a molecule](ComputeHydrogenBondsOfMolecule_old)
  * [Compute Secondary Structures of a molecule](ComputeSecondaryStruture)
  * [Aromatize a molecule's bonds](AromatizeMolecule_old)
