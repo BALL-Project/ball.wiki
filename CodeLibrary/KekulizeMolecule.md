@@ -4,8 +4,7 @@ BALL offers a `Kekuliser` class to transform bonds with type "aromatic" to conju
 
 *Please note*: This class needs some cleanup!
 
-{{{
-#!cpp
+```cpp
 #include<BALL/KERNEL/molecule.h>
 #include <BALL/KERNEL/atom.h>
 #include<BALL/STRUCTURE/kekulizer.h>
@@ -31,5 +30,4 @@ BALL offers a `Kekuliser` class to transform bonds with type "aromatic" to conju
  keku.setup(&molecule);
  std::cout << "Number of unassigned bonds:" <<  keku.getUnassignedBonds().size() << std::endl;
  keku.clear();
-
-}}}
+```
