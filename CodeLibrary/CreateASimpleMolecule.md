@@ -5,8 +5,7 @@ Create a molecule with two atoms and a connecting bond:
 
 ## C++
 
-{{{
-#!cpp
+```cpp
 #include<BALL/KERNEL/molecule.h>
 #include<BALL/KERNEL/atom.h>
 #include<BALL/KERNEL/bond.h>
@@ -21,15 +20,13 @@ BALL::Bond* b = A.createBond(C);
 // now insert all atoms into the molecule m
 m.insert(A);
 m.insert(C);
-
-}}}
+```
 
 *Note* that it is *not* necessary to add the bond to the molecule!
 *Note*: there is a difference between class Atom and PDBAtom!
 
-## python
-{{{
-#!python
+## Python
+```python
 
 import sys
 from BALL import *
@@ -63,8 +60,7 @@ print "Number of atoms in the molecule: ", m.countAtoms()
 print "Group of hydrogen: ", hydrogen.getGroup(), ", ...and oxygen: ", oxygen.getGroup() 
 print "Period of atom A (hydrogen): ", A.getElement().getPeriod(), ", ... and atom C (oxygen): ", C.getElement().getPeriod()
 print "Atomic number of A: ", A.getElement().getAtomicNumber(), ", ... and atom C: ", C.getElement().getAtomicNumber() 
-
-}}}
+```
 
 *Note* that it is *not* necessary to add the bond to the molecule!
 
