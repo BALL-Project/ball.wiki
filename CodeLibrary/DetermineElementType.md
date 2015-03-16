@@ -3,9 +3,7 @@
 
 Determining an atom's type is trivial with the help of the class PTE:
 
-
-{{{
-#!cpp
+```cpp
 #include <BALL/KERNEL/PTE.h>
 
 if (atom.getElement() == PTE[Element::C])
@@ -16,5 +14,4 @@ if (atom.getElement() == PTE[Element::C])
   // Element symbol: C
   std::cout << "Element symbol: " << atom.getElement().getSymbol() << std::endl;
 }
-
-}}}
+```
