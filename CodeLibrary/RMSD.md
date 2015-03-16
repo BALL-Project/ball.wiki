@@ -7,9 +7,7 @@ In the following we assume, that the two structures, e.g. proteins, are already 
 
 ## C++
 
-{{{
-#!cpp
- 
+```cpp
 #include <BALL/FORMAT/PDBFile.h>
 #include <BALL/KERNEL/system.h>
 #include <BALL/STRUCTURE/structureMapper.h>
@@ -40,13 +38,12 @@ using namespace std;
   
   pdbfile1.close();
   pdbfile2.close();
-}}}
+```
 
 If you want to *limit the number of atoms*, for which you want to compute the rmsd, you can 
 create a AtomBijection and pass it to the StructureMapper.
 
-{{{
-#!cpp
+```cpp
   AtomBijection atom_bijection;
 
   // create an AtomBijection for all backbone C alpha atoms
@@ -56,7 +53,7 @@ create a AtomBijection and pass it to the StructureMapper.
  
   // pass the bijection to the StructureMapper
   rmsd = mapper.calculateRMSD(atom_bijection);
-}}}
+```
 
 
 For cases where the atom set limitations are more elaborate, e.g. a binding pocket, 
@@ -65,8 +62,7 @@ at least one atoms is marked with a property "ATOMBIJECTION_RMSD_SELECTION".
 
 An elegant way to create such a limitation is BALL's selector mechanism:
 
-{{{
-#!cpp
+```cpp
   System sys;
   PDBFile pdb("mypdb.pdb"));
   pdb.read(sys);
@@ -89,15 +85,13 @@ An elegant way to create such a limitation is BALL's selector mechanism:
   // one atom has the property "ATOMBIJECTION_RMSD_SELECTION"
   atom_bijection.assignAtomsByProperty(sys, S2);
   rmsd = mapper.calculateRMSD(atom_bijection);
-}}}
-
+```
 
 In the context of *docking*, computing each pairwise AtomBijection becomes far to laborius.
 Fortunately, the properties can be passed forward to our class ConformationSet, that is e.g.
 used by our class PoseClustering.
 
-{{{
-#!cpp
+```cpp
   // read a "reference" structure
   System sys;
   PDBFile pdb("mypdb.pdb"));
@@ -130,16 +124,15 @@ used by our class PoseClustering.
 
   // get all conformations of cluster 6 
   boost::shared_ptr<ConformationSet> cs3 = pc.getClusterConformationSet(6);
-}}}
+```
 
 *Note* that the PoseClustering assumes, that all necessary transformations have been performed previously!
 
 You may want to have a look onto our tool APPLICATIONS/TOOLS/DockPoseClustering.C.
 
 
-## python
-{{{
-#!python
+## Python
+```python
  
 from BALL import *
 
@@ -169,4 +162,4 @@ print " The RMSD of the given structures is: ", rmsd
 #done
 pdbfile1.close()
 pdbfile2.close()
-}}}
+```
