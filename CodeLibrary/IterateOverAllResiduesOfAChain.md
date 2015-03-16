@@ -3,9 +3,7 @@
 ## C++
 
 Iterate over all Chains in a Protein using BALL's ResidueIterator:
-
-{{{
-#!cpp
+```cpp
 
 #include <BALL/FORMAT/PDBFile.h>
 #include <BALL/KERNEL/system.h>
@@ -48,17 +46,14 @@ if (RTTI::isKindOf<Protein>(*(S.getMolecule(0))))
       cout << "Number of alanines: " <<  num_ala << endl;
    }
 }
-
-}}}
+```
 
 *Note*, that `+res_it`  equals `res_it != chain->endResidue()`!
 
 *Note also*: Never try to add or remove residues from a chain while iterating over it! Your program will crash! 
 
 ## python
-
-{{{ 
-#!python
+```python
 import sys
 from BALL import *
 
@@ -82,4 +77,4 @@ if (protein.countChains() > 0):
 		if (residue.getName() == "ALA"):
 			num_ala = num_ala + 1		        
 	print "Number of alanines: " , num_ala
-}}}
+```
