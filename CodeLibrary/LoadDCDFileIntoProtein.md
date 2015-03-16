@@ -4,8 +4,7 @@ Load the DCD trajectory file and iterate over all snapshots.
 
 ## C++
 
-{{{
-#!cpp
+```cpp
 
 # include <BALL/FORMAT/PDBFile.h>
 # include <BALL/KERNEL/system.h>
@@ -60,6 +59,4 @@ for (unsigned int i = 0; i != dcdin.getNumberOfSnapShots(); ++i)
   // (eg. mapping, RMSD calculations, etc.)
   ...
 }
-
-
-}}}
+```
