@@ -4,9 +4,7 @@ When using explicit solvent periodic boundary conditions have to be used.
 
 *NOTE:*   Running the following script in BALLView creates a large number of representations (water molecules) as well. To reduce runnging time set the default representation to 'Line Model' *before*.
 
-{{{
-#!python
-
+```python
 # create an Amber forcefield
 af = AmberFF()
 # get the molecule
@@ -62,5 +60,4 @@ getMainControl().insert(r)
 getMainControl().update(r)
 
 getMainControl().updateRepresentationsOf(s)
-
-}}}
+```
