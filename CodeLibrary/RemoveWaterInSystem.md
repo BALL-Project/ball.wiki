@@ -3,8 +3,8 @@
 Water molecules within a System can be identified using the Selector.
 Selected AtomContainers can then be easily removed with the _removedSelected_ method of class System.
 
-==  C++ == 
-{{{
+## C++ 
+```
 #!cpp
 #include <BALL/KERNEL/selector.h>
 
@@ -23,15 +23,13 @@ system.removeSelected();
 ...
 // !!! or !!! deselect
 system.deselect();
-
-}}}
+```
 
 *Note*: This does not only remove all selected atoms, but also results in emtpy AtomContainers, e.g. residues.
 
 
-## python
-{{{
-#!python
+## Python
+```python
 
 from sys import *
 import os
@@ -72,5 +70,4 @@ for file in files:
   outfile.open(outname, OpenMode(File.MODE_OUT))
   outfile << S
   outfile.close()
-
-}}}
+```
