@@ -16,7 +16,7 @@ If you do not use the [CMake buildsystem](UsingCMakeExternally) to make your own
  * [Load a PDBFile into a Protein](LoadPDBFileIntoProtein) ([C++](LoadPDBFileIntoProtein#C) , [Python](LoadPDBFileIntoProtein#python))
  * [Write a system into a PDBFile](WriteAPDBFile) ([C++](WriteAPDBFile#C) , [Python](WriteAPDBFile#python))
  * [Load a DCDFile into a Protein](LoadDCDFileIntoProtein) ([C++](LoadDCDFileIntoProtein#C))
- * [Write a protein into a DCDFile](WriteDCDFile) ([C++](WriteDCDFile#C)))
+ * [Write a protein into a DCDFile](WriteDCDFile) ([C++](WriteDCDFile#C))
  * [Convert molecular files between different formats](ConvertFileFormats) ([C++](ConvertFileFormats#C), [Python](ConvertFileFormats#python))
 
 
