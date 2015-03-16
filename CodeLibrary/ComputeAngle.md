@@ -4,8 +4,7 @@ Use BALL's `Angle`-Class:
 
 ## C++
 
-{{{
-#!cpp
+```cpp
 #include <BALL/STRUCTURE/geometricProperties.h>
 #include <BALL/KERNEL/atom.h>
 #include <BALL/MATHS/angle.h>
@@ -28,25 +27,22 @@ std::cout << "radian: " << angle3.toRadian() << std::endl;
 Vector3 v1, v2;
 ...
 Angle angle4 = v1.getAngle(v2);
-}}}
+```
 
 *Note*: Using *true* as second parameter in the constructor regards the given value as radian, *false* as degree. Since BALL's internal setting is radianly, we strongly invite you to use radian as well :-)
 
 For the computation of backbone torsional angles BALL offers convenience functions:
-{{{
-#!cpp
+```cpp
 Residue* residue = ...
 
 Angle phi = residue->getTorsionPhi();
 Angle psi = residue->getTorsionPsi();
-
-}}}
+```
 
 
 
 ## python
-{{{
-#!python
+```python
 from BALL import *
 import math
 
@@ -68,4 +64,4 @@ v1 = Vector3(1, 0, 0)
 v2 = Vector3(0, 0, 1)
 angle4 = v1.getAngle(v2)
 print angle4.toRadian(), angle4.toDegree()
-}}}
+```
