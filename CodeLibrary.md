@@ -14,7 +14,6 @@ If you do not use the [CMake buildsystem](UsingCMakeExternally) to make your own
 
  * [Opening and writing any molecular file format known by BALL](MolFileFactory) ([C++](MolFileFactory#C) , [Python](MolFileFactory#Python))
  * [Load a PDBFile into a Protein](LoadPDBFileIntoProtein) ([C++](LoadPDBFileIntoProtein#C) , [Python](LoadPDBFileIntoProtein#python))
- * [Load a ligand file into a System](LoadLigandFileIntoSystem) ([C++](LoadLigandFileIntoSystem#C) , [Python](LoadLigandFileIntoSystem#python))
  * [Write a system into a PDBFile](WriteAPDBFile) ([C++](WriteAPDBFile#C) , [Python](WriteAPDBFile#python))
  * [Load a DCDFile into a Protein](LoadDCDFileIntoProtein) ([C++](LoadDCDFileIntoProtein#C))
  * [Write a protein into a DCDFile](WriteDCDFile) ([C++](WriteDCDFile#C)))
