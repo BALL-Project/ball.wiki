@@ -9,9 +9,7 @@ Finally, the method `assignShifts` assigns the chemical shifts to the atoms of t
 
 ## C++
 
-{{{
-#!cpp	
-
+```cpp
 #include <BALL/FORMAT/NMRStarFile.h>
 #include <BALL/STRUCTURE/peptides.h>
 #include <BALL/NMR/shiftModel.h>
@@ -49,11 +47,9 @@ Finally, the method `assignShifts` assigns the chemical shifts to the atoms of t
 	     << at_it->getProperty(ShiftModule::PROPERTY__EXPERIMENTAL__SHIFT).getFloat() << endl;
       }
    }
-	
-}}}
+```
 
 The mapper class provides inter alia the methods `getNumberOfMismatches()` and `getNumberOfGabs()` to gain more information of the atom matching.
-
 
 Apart from chemical shifts further information of an NMRStarFile like, e.g., can be accessed as well:
 
@@ -69,15 +65,8 @@ Apart from chemical shifts further information of an NMRStarFile like, e.g., can
  * hasNshifts()
  * ...
 
-{{{
-#!cpp
-}}}
-
-
-
 ## python
-{{{
-#!python
+```python
 
 import sys
 from BALL import * 
@@ -95,6 +84,4 @@ nmr_file = BALL.NMRStarFile("myBMRBfile.str", BALL.OpenMode(BALL.File.MODE_IN))
 pdb_alignment = Peptides.GetSequence(chain)
 nmr_alignment = nmr_file.getResidueSequence()
 ...
-
-
-}}}
+```
