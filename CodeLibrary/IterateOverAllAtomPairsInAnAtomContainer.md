@@ -3,8 +3,7 @@
 
 Iterating over all atom pairs of an AtomContainer using the _BALL_FOREACH_ATOM_PAIR_-macro:
 
-{{{
-#!cpp
+```cpp
 #include <BALL/KERNEL/forEach.h>
 
 using namespace BALL;
@@ -19,9 +18,7 @@ BALL_FOREACH_ATOM_PAIR(ac, ait1, ait2)
   // Print the distance
   std::cout << dist <<  " " << ait1->getFullName() << " " << ait2->getFullName()  << std::endl;
 }
-
-}}}
-
+```
 
 *Note*: Using a simple nested AtomIterator-BondIterator-construction will consider each atom-pair twice!
 
