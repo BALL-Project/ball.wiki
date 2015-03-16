@@ -4,11 +4,11 @@ BALL offers an _AssignBondOrderProcessor_ that computes optimal bond order assig
 
 This work was published in 
 
-{{{
+```
 Dehof, A.K., Rurainski, A., Bui, Q.B.A., Böcker, S., Lenhof, H.-P. & Hildebrandt, A. (2011). 
 Automated Bond Order Assignment as an Optimization Problem. 
 Bioinformatics, 2011
-}}}
+```
 
 The processor can be fine tuned via options, e.g. 
 
@@ -29,10 +29,9 @@ The FPT is best suited for larger molecules, yet currently does not support all 
 
 An exemplary utility application can be found in BALL/source/APPLICATIONS/UTILITIES/assign_bond_orders.C.
 
-== C++ == 
+## C++
 
-{{{
-#!cpp
+```cpp
 #include <BALL/STRUCTURE/assignBondOrderProcessor.h>
 
 ...
@@ -56,19 +55,16 @@ An exemplary utility application can be found in BALL/source/APPLICATIONS/UTILIT
   // apply the second solution to the original ligand
   abop.apply(1);
   
-  cout << "Score of second solution: " << abop.getTotalPenalty(1) << endl; 
+  cout << "Score of second solution: " << abop.getTotalPenalty(1) << endl;
+```
 
  
-}}}
 
- 
-
-== python == 
+## Python
 
 An exemplary python application can be found in BALL/source/EXAMPLES/PYTHON/UTILITIES/assignBondOrders.py.
 
-{{{
-#!python
+```python
 
 import sys
 from BALL import *
@@ -105,5 +101,4 @@ for i in range(abop.getNumberOfComputedSolutions()):
 
 # done
 print "Done."
-
-}}}
+```
