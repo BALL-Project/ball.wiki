@@ -3,8 +3,7 @@
 BALL offers a class NumericalSAS() to compute a numerical surface.
 
 ## C++
-{{{
-#!cpp
+```cpp
 #include <BALL/STRUCTURE/numericalSAS.h>
 #include <BALL/STRUCTURE/defaultProcessors.h>
 
@@ -41,11 +40,9 @@ for(AtomIterator it = protein->beginAtom(); +it; ++it)
 {   
   std::cout << "Area for atom " << it->getFullName() << ": " << atom_areas[&*it] << std::endl;
 }
-}}}
-
-== Python == 
-{{{
-#!python
+```
+## Python
+```python
 from BALL import *
 
 S = System()
@@ -80,4 +77,4 @@ protein_areas = sas.getAtomAreas()
 # print
 for a in atoms(S):
   print a.getName(), protein_areas[a]
-}}}
+```
