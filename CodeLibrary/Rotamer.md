@@ -3,8 +3,7 @@
 
 Replacing a residue by its rotamer can be done using the rotamer libraries included in BALL.
 
-{{{
-#!cpp
+```cpp
  
 #include <BALL/FORMAT/PDBFile.h>
 #include <BALL/STRUCTURE/rotamerLibrary.h>
@@ -60,6 +59,5 @@ using namespace std;
   }
 	
   infile.close();
-
-}}}
+```
 
