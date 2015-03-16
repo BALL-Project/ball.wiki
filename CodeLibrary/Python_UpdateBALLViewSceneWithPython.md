@@ -3,8 +3,7 @@
 BALLView needs to be informed that its scene has changed.
 This can be done by updating the MainControl, giving the changed system as argument.
 
-{{{
-#!python
+```python
 
 # get the first system of BALLViews structure window
 system = getSystems()[0]
@@ -14,5 +13,4 @@ system = getSystems()[0]
 
 # and trigger an update of the BALLView scene
 getMainControl().update(system)
-
-}}}
+```
