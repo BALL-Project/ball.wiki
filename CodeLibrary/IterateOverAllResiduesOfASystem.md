@@ -5,8 +5,7 @@ Iterate over all residues of a system using the ResidueIterator:
 
 ## C++
 
-{{{
-#!cpp
+```cpp
 #include <BALL/KERNEL/residueIterator.h>
 
 BALL::System S;
@@ -15,15 +14,13 @@ BALL::ResidueIterator resit = S.beginResidue();
 for (; +resit ; ++resit)
 {
   std::cout << "Current residue: " << resit->getFullName() << std::endl;
-}	
-
-}}}
+}
+```
 
 *Note* that `+resit`  equals  `resit != S.endAtom()` !
 
 ## python
-{{{
-#!python
+```python
 import sys
 from BALL import *
 
@@ -34,5 +31,4 @@ f.read(S)
 
 for residue in residues(S):
   print "Current residue: " , residue.getFullName()
-
-}}}
+```
