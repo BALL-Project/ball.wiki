@@ -5,8 +5,7 @@ Iterate over all atoms of a molecule or atomContainer using BALL's AtomIterator:
 
 ## C++
 
-{{{
-#!cpp
+```cpp
 #include <BALL/KERNEL/atom.h>
 #include <BALL/KERNEL/PTE.h>
 
@@ -22,7 +21,7 @@ for (; +ait; ++ait)
   // Get a pointer to the current atom by
   Atom* atom = &*ait;
 }
-}}}
+```
 
 *Note* that _+ait _ equals  _ait != mol.endAtom()_ !
 
@@ -30,8 +29,7 @@ for (; +ait; ++ait)
 
 A more elegant way to iterate over all atoms is to use the _FOREACH_-macro:
 
-{{{
-#!cpp
+```cpp
 #include <BALL/KERNEL/forEach.h>
 #include <BALL/KERNEL/PTE.h>
 
@@ -43,14 +41,13 @@ BALL_FOREACH_ATOM(*ac, ait)
 {
    std::cout << ait->getElement().getSymbol() << std::endl;
 }
-}}}
+```
 
 *Note*: the `FOREACH`-macro gets an AtomContainer. BALL-objects, that can be runtime-cast to an AtomContainer are for example
 a Chain, a Residue, a Molecule, a Protein, or a System.
 
 ## python
-{{{
-#!python
+```python
 import sys
 from BALL import *
 
@@ -64,5 +61,4 @@ mol = S.getMolecule(0)
 
 for atom in atoms(mol):
   print "Atom: ", atom.getElement().getSymbol()
-
-}}}
+```
