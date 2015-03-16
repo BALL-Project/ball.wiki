@@ -3,8 +3,7 @@
 
 Separate e.g. a docked structure into ligand and receptor or extract one chain of a multimere.
 
-{{{
-#!cpp
+```cpp
 #include <BALL/KERNEL/system.h>
 #include <BALL/KERNEL/protein.h>
 #include <BALL/KERNEL/chain.h>
@@ -35,5 +34,5 @@ for(chain_it = S.beginChain(); chain_it != S.endChain(); ++chain_it)
 PDBFile outfile("firstChain.pdb", File::MODE_OUT);
 outfile << first;
 outfile.close();  
-}}}
+```
 
