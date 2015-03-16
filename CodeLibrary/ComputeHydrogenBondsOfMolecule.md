@@ -4,17 +4,17 @@ BALL offers a class `HBondProcessor` to compute *hydrogen bonds* based on topolo
 Currently BALL support two criteria for hydrogen bonds:
 
  * an implementation of DSSP algorithm
-{{{
-   Kabsch W & Sander C (1983). Dictionary of protein secondary 
-   structure: pattern recognition of hydrogen-bonded and geometrical features. 
-   Biopolymers, 22, 2577-2637".
-}}}
+```
+    Kabsch W & Sander C (1983). Dictionary of protein secondary 
+    structure: pattern recognition of hydrogen-bonded and geometrical features. 
+    Biopolymers, 22, 2577-2637".
+```
  * an implementation of the criterion used in SHFITX
-{{{ 
-  Neal, S., Nip, A. M., Zhang, H., and Wishart, D. S. (2003). 
-  Rapid and accurate calculation of protein 1H, 13C and 15N chemical shifts. 
-  J Biomol NMR, 26(3):215-240.".
-}}} 
+``` 
+   Neal, S., Nip, A. M., Zhang, H., and Wishart, D. S. (2003). 
+   Rapid and accurate calculation of protein 1H, 13C and 15N chemical shifts. 
+   J Biomol NMR, 26(3):215-240.".
+```
 
 You can switch between both definitions by setting the option `PREDICTION_METHOD` to either
   * BALL::HBondProcessor::PredictionMethod::KABSCH_SANDER or
@@ -27,8 +27,7 @@ Default prediction method is BALL::HBondProcessor::PredictionMethod::KABSCH_SAND
 
 ## C++
 
-{{{
-#!cpp	
+```cpp	
 #include <BALL/STRUCTURE/HBondProcessor.h>
 
    Protein* protein = ..; 
@@ -47,13 +46,11 @@ Default prediction method is BALL::HBondProcessor::PredictionMethod::KABSCH_SAND
 	  << h_bonds[i].getAcceptor()->getFullName() << ":" 
      cout << h_bonds[i].getLength() << endl;
    }
+```
 
-}}}
+## Python
 
-## python
-
-{{{
-#!python
+```python
 import BALL
 
 # get the first system in BALLView
@@ -64,7 +61,4 @@ hbp.options.set(BALL.HBondProcessor.Option.PREDICTION_METHOD,
 print hbp.options.get(BALL.HBondProcessor.Option.PREDICTION_METHOD)
 
 s.apply(hbp)
-
-
-}}}
-
+```
