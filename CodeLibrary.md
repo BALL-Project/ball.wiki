@@ -40,7 +40,6 @@ If you do not use the [CMake buildsystem](UsingCMakeExternally) to make your own
  * [Create a simple Molecule](CreateASimpleMolecule) ([C++](CreateASimpleMolecule#C) , [Python](CreateASimpleMolecule#python))
  * [Determining the element type of an Atom](DetermineElementType)
  * [Create a peptide from its amino acid sequence](CreateAPeptide) ([C++](CreateAPeptide#C) , [Python](CreateAPeptide#python))
- * [Copy a Molecule](CopyAMolecule)
  * [Determining the Protein's amino acid sequence in one/three-letter-code](DetermineResidueSequence)  ([C++](DetermineResidueSequence#C) , [Python](DetermineResidueSequence#python))
  * [Get the one letter code amino acid sequence out of a .pdb file](1LetterCode)
  * [Identify atoms during a complex algorithm](IdentifyAtoms)
@@ -65,16 +64,13 @@ If you do not use the [CMake buildsystem](UsingCMakeExternally) to make your own
  * [Add caps to a peptide](PeptideCaps)
  * [Mutate amino acids of a protein or peptide](ProteinMutation)
  * [Translate a functional group](TranslateFunctionalGroup)
-
  * [Compute the Surface (Solvent Accessible Surface - SAS) areas of atoms](ComputeSAS) ([C++](ComputeSAS#C) , [Python](ComputeSAS#Python))
  * [Assign radii](AssignRadii) ([C++](AssignRadii#C) , [Python](AssignRadii#Python))
-
  * [Add missing hydrogens to a protein](AddHydrogensToProtein)
  * [Add missing hydrogens to a ligand](AddHydrogensToLigand) ([C++](AddHydrogensToLigand#C) , [Python](AddHydrogensToLigand#Python))
  * [Energetically minimize a protein's conformation](MinimizeAProtein)
  * [Compute Amber Energy of a system](AmberEnergyEvaluations)
  * [Map two structures onto each other and calculate their RMSD](RMSD) ([C++](RMSD#C) , [Python](RMSD#Python))
-
  * [Physical constants in BALL](BALLsPhysicalConstants) ([C++](BALLsPhysicalConstants#C) , [Python](BALLsPhysicalConstants#python))
  * [Store user defined properties of atoms](StoreUserDefinedProperties) ([C++](StoreUserDefinedProperties#C) , [Python](StoreUserDefinedProperties#python))
  * [Create temporary files](CreateTemporaryFiles) ([C++](CreateTemporaryFiles#C) , [Python](CreateTemporaryFiles#Python))
