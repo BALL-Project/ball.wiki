@@ -25,7 +25,7 @@ system.deselect();
 *Note*: Never try to add or remove atoms from the System while using the Iterator! Your programm will crash!
 
 == python == 
-```!python
+```python
 
 import BALL
 s = getSystem(0)
