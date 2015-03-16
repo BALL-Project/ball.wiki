@@ -7,90 +7,90 @@ If you want to post code yourself, great! Just read [#HowtoPost how to post] and
 
 If you do not use the [CMake buildsystem](UsingCMakeExternally) to make your own written BALL code, here you find an exemplary makefile:
 
- * [A simple BALL Makefile](CodeLibrary/Makefile)
- * [Disable BALL Warnings and Errors](CodeLibrary/DisableWarnings)
+ * [A simple BALL Makefile](Makefile)
+ * [Disable BALL Warnings and Errors](DisableWarnings)
 
 ### Input / Output
 
- * [Opening and writing any molecular file format known by BALL](CodeLibrary/MolFileFactory) ([C++](CodeLibrary/MolFileFactory#C) , [Python](CodeLibrary/MolFileFactory#Python))
- * [Load a PDBFile into a Protein](CodeLibrary/LoadPDBFileIntoProtein) ([C++](CodeLibrary/LoadPDBFileIntoProtein#C) , [Python](CodeLibrary/LoadPDBFileIntoProtein#python))
- * [Load a ligand file into a System](CodeLibrary/LoadLigandFileIntoSystem) ([C++](CodeLibrary/LoadLigandFileIntoSystem#C) , [Python](CodeLibrary/LoadLigandFileIntoSystem#python))
- * [Write a system into a PDBFile](CodeLibrary/WriteAPDBFile) ([C++](CodeLibrary/WriteAPDBFile#C) , [Python](CodeLibrary/WriteAPDBFile#python))
- * [Load a DCDFile into a Protein](CodeLibrary/LoadDCDFileIntoProtein) ([C++](CodeLibrary/LoadDCDFileIntoProtein#C))
- * [Write a protein into a DCDFile](CodeLibrary/WriteDCDFile) ([C++](CodeLibrary/WriteDCDFile#C)))
- * [Convert molecular files between different formats](CodeLibrary/ConvertFileFormats) ([C++](CodeLibrary/ConvertFileFormats#C), [Python](CodeLibrary/ConvertFileFormats#python))
+ * [Opening and writing any molecular file format known by BALL](MolFileFactory) ([C++](MolFileFactory#C) , [Python](MolFileFactory#Python))
+ * [Load a PDBFile into a Protein](LoadPDBFileIntoProtein) ([C++](LoadPDBFileIntoProtein#C) , [Python](LoadPDBFileIntoProtein#python))
+ * [Load a ligand file into a System](LoadLigandFileIntoSystem) ([C++](LoadLigandFileIntoSystem#C) , [Python](LoadLigandFileIntoSystem#python))
+ * [Write a system into a PDBFile](WriteAPDBFile) ([C++](WriteAPDBFile#C) , [Python](WriteAPDBFile#python))
+ * [Load a DCDFile into a Protein](LoadDCDFileIntoProtein) ([C++](LoadDCDFileIntoProtein#C))
+ * [Write a protein into a DCDFile](WriteDCDFile) ([C++](WriteDCDFile#C)))
+ * [Convert molecular files between different formats](ConvertFileFormats) ([C++](ConvertFileFormats#C), [Python](ConvertFileFormats#python))
 
 
 ### Iterate over atoms, bonds, residues, chains, molecules, ...
 
- * [Iterate over all Chains in a System](CodeLibrary/IterateOverAllChainsInASystem) ([C++](CodeLibrary/IterateOverAllChainsInASystem#C) , [Python](CodeLibrary/IterateOverAllChainsInASystem#python))
- * [Iterate over all Residues of a System](CodeLibrary/IterateOverAllResiduesOfASystem) ([C++](CodeLibrary/IterateOverAllResiduesOfASystem#C) , [Python](CodeLibrary/IterateOverAllResiduesOfASystem#python))
- * [Iterate over Atoms specified by SMARTS expression(s)](CodeLibrary/IterateOverSMARTSSpecifiedAtomsInASystem) ([C++](CodeLibrary/IterateOverSMARTSSpecifiedAtomsInASystem#C) , [Python](CodeLibrary/IterateOverSMARTSSpecifiedAtomsInASystem#python))
- * [Iterate over all Proteins of a System](CodeLibrary/IterateOverAllProteinsOfASystem) ([C++](CodeLibrary/IterateOverAllProteinsOfASystem#C) , [Python](CodeLibrary/IterateOverAllProteinsOfASystem#python))
- * [Iterate over all Chains of a Protein](CodeLibrary/IterateOverAllChainsOfAProtein) ([C++](CodeLibrary/IterateOverAllChainsOfAProtein#C) , [Python](CodeLibrary/IterateOverAllChainsOfAProtein#python))
- * [Iterate over all Residues of a Chain](CodeLibrary/IterateOverAllResiduesOfAChain) ([C++](CodeLibrary/IterateOverAllResiduesOfAChain#C) , [Python](CodeLibrary/IterateOverAllResiduesOfAChain#python))
- * [Iterate over all Atoms of a Residue](CodeLibrary/IterateOverAllAtomsOfAResidue) ([C++](CodeLibrary/IterateOverAllAtomsOfAResidue#C) , [Python](CodeLibrary/IterateOverAllAtomsOfAResidue#python))
- * [Iterate over all Atoms of a Molecule](CodeLibrary/IterateOverAllAtomsOfAMolecule) ([C++](CodeLibrary/IterateOverAllAtomsOfAMolecule#C) , [Python](CodeLibrary/IterateOverAllAtomsOfAMolecule#python))
- * [Iterate over all Bonds of an Atom](CodeLibrary/IterateOverAllBondsOfAnAtom) ([C++](CodeLibrary/IterateOverAllBondsOfAnAtom#C) , [Python](CodeLibrary/IterateOverAllBondsOfAnAtom#python))
- * [Iterate over all Atoms in an AtomContainer](CodeLibrary/IterateOverAllAtomsOfAMolecule) ([C++](CodeLibrary/IterateOverAllAtomsOfAMolecule#C) , [Python](CodeLibrary/IterateOverAllAtomsOfAMolecule#python))
- * [Iterate over all Atom pairs in an AtomContainer](CodeLibrary/IterateOverAllAtomPairsInAnAtomContainer)
- * [Iterate over all Bonds in an AtomContainer](CodeLibrary/IterateOverAllBondsInAnAtomContainer)
+ * [Iterate over all Chains in a System](IterateOverAllChainsInASystem) ([C++](IterateOverAllChainsInASystem#C) , [Python](IterateOverAllChainsInASystem#python))
+ * [Iterate over all Residues of a System](IterateOverAllResiduesOfASystem) ([C++](IterateOverAllResiduesOfASystem#C) , [Python](IterateOverAllResiduesOfASystem#python))
+ * [Iterate over Atoms specified by SMARTS expression(s)](IterateOverSMARTSSpecifiedAtomsInASystem) ([C++](IterateOverSMARTSSpecifiedAtomsInASystem#C) , [Python](IterateOverSMARTSSpecifiedAtomsInASystem#python))
+ * [Iterate over all Proteins of a System](IterateOverAllProteinsOfASystem) ([C++](IterateOverAllProteinsOfASystem#C) , [Python](IterateOverAllProteinsOfASystem#python))
+ * [Iterate over all Chains of a Protein](IterateOverAllChainsOfAProtein) ([C++](IterateOverAllChainsOfAProtein#C) , [Python](IterateOverAllChainsOfAProtein#python))
+ * [Iterate over all Residues of a Chain](IterateOverAllResiduesOfAChain) ([C++](IterateOverAllResiduesOfAChain#C) , [Python](IterateOverAllResiduesOfAChain#python))
+ * [Iterate over all Atoms of a Residue](IterateOverAllAtomsOfAResidue) ([C++](IterateOverAllAtomsOfAResidue#C) , [Python](IterateOverAllAtomsOfAResidue#python))
+ * [Iterate over all Atoms of a Molecule](IterateOverAllAtomsOfAMolecule) ([C++](IterateOverAllAtomsOfAMolecule#C) , [Python](IterateOverAllAtomsOfAMolecule#python))
+ * [Iterate over all Bonds of an Atom](IterateOverAllBondsOfAnAtom) ([C++](IterateOverAllBondsOfAnAtom#C) , [Python](IterateOverAllBondsOfAnAtom#python))
+ * [Iterate over all Atoms in an AtomContainer](IterateOverAllAtomsOfAMolecule) ([C++](IterateOverAllAtomsOfAMolecule#C) , [Python](IterateOverAllAtomsOfAMolecule#python))
+ * [Iterate over all Atom pairs in an AtomContainer](IterateOverAllAtomPairsInAnAtomContainer)
+ * [Iterate over all Bonds in an AtomContainer](IterateOverAllBondsInAnAtomContainer)
 
 ### Handling Molecules
 
- * [Create a simple Molecule](CodeLibrary/CreateASimpleMolecule) ([C++](CodeLibrary/CreateASimpleMolecule#C) , [Python](CodeLibrary/CreateASimpleMolecule#python))
- * [Determining the element type of an Atom](CodeLibrary/DetermineElementType)
- * [Create a peptide from its amino acid sequence](CodeLibrary/CreateAPeptide) ([C++](CodeLibrary/CreateAPeptide#C) , [Python](CodeLibrary/CreateAPeptide#python))
- * [Copy a Molecule](CodeLibrary/CopyAMolecule)
- * [Determining the Protein's amino acid sequence in one/three-letter-code](CodeLibrary/DetermineResidueSequence)  ([C++](CodeLibrary/DetermineResidueSequence#C) , [Python](CodeLibrary/DetermineResidueSequence#python))
- * [Get the one letter code amino acid sequence out of a .pdb file](CodeLibrary/1LetterCode)
- * [Identify atoms during a complex algorithm](CodeLibrary/IdentifyAtoms)
- * [Get a single chain out of a system](CodeLibrary/GetChain)
- * [Get backbone atoms of a protein](CodeLibrary/GetBackboneAtoms)([C++](CodeLibrary/GetBackboneAtoms#C) , [Python](CodeLibrary/GetBackboneAtoms#python))
- * [Map two Molecules](CodeLibrary/RMSD)([wiki:CodeLibrary/Mapping2Proteins])
+ * [Create a simple Molecule](CreateASimpleMolecule) ([C++](CreateASimpleMolecule#C) , [Python](CreateASimpleMolecule#python))
+ * [Determining the element type of an Atom](DetermineElementType)
+ * [Create a peptide from its amino acid sequence](CreateAPeptide) ([C++](CreateAPeptide#C) , [Python](CreateAPeptide#python))
+ * [Copy a Molecule](CopyAMolecule)
+ * [Determining the Protein's amino acid sequence in one/three-letter-code](DetermineResidueSequence)  ([C++](DetermineResidueSequence#C) , [Python](DetermineResidueSequence#python))
+ * [Get the one letter code amino acid sequence out of a .pdb file](1LetterCode)
+ * [Identify atoms during a complex algorithm](IdentifyAtoms)
+ * [Get a single chain out of a system](GetChain)
+ * [Get backbone atoms of a protein](GetBackboneAtoms)([C++](GetBackboneAtoms#C) , [Python](GetBackboneAtoms#python))
+ * [Map two Molecules](Mapping2Proteins)
 
- * [Remove water in a System](CodeLibrary/RemoveWaterInSystem)([C++](CodeLibrary/RemoveWaterInSystem#C) , [Python](CodeLibrary/RemoveWaterInSystem#python))
- * [Computing angles in BALL](CodeLibrary/ComputeAngle) ([C++](CodeLibrary/ComputeAngle#C) , [Python](CodeLibrary/ComputeAngle#python))
- * [Translate an entire Molecule](CodeLibrary/TranslateAMolecule)
- * [Locate atoms in a spatial proximity (HashGrid)](CodeLibrary/LocateAtomsInSpatialProximity) ([C++](CodeLibrary/LocateAtomsInSpatialProximity#C) , [Python](CodeLibrary/LocateAtomsInSpatialProximity#python))
+ * [Remove water in a System](RemoveWaterInSystem)([C++](RemoveWaterInSystem#C) , [Python](RemoveWaterInSystem#python))
+ * [Computing angles in BALL](ComputeAngle) ([C++](ComputeAngle#C) , [Python](ComputeAngle#python))
+ * [Translate an entire Molecule](TranslateAMolecule)
+ * [Locate atoms in a spatial proximity (HashGrid)](LocateAtomsInSpatialProximity) ([C++](LocateAtomsInSpatialProximity#C) , [Python](LocateAtomsInSpatialProximity#python))
 {{{
 #!comment
-* [Compute bond orders of a ligand](CodeLibrary/ComputeBondOrders)([C++](CodeLibrary/ComputeBondOrders#C) , [Python](CodeLibrary/ComputeBondOrders#python))
+* [Compute bond orders of a ligand](ComputeBondOrders)([C++](ComputeBondOrders#C) , [Python](ComputeBondOrders#python))
 }}}
  
- * [Compute Hydrogen bonds of a molecule](CodeLibrary/ComputeHydrogenBondsOfMolecule_old)
- * [Compute Secondary Structures of a molecule](CodeLibrary/ComputeSecondaryStruture)
- * [Aromatize a molecule's bonds](CodeLibrary/AromatizeMolecule_old)
- * [Check whether a bond is aromatic without actually setting aromaticity](CodeLibrary/CheckIfAromaticWithoutAssigningAromaticity)
- * [Change the rotamer of a residue](CodeLibrary/Rotamer)
- * [Add caps to a peptide](CodeLibrary/PeptideCaps)
- * [Mutate amino acids of a protein or peptide](CodeLibrary/ProteinMutation)
- * [Translate a functional group](CodeLibrary/TranslateFunctionalGroup)
+ * [Compute Hydrogen bonds of a molecule](ComputeHydrogenBondsOfMolecule_old)
+ * [Compute Secondary Structures of a molecule](ComputeSecondaryStruture)
+ * [Aromatize a molecule's bonds](AromatizeMolecule_old)
+ * [Check whether a bond is aromatic without actually setting aromaticity](CheckIfAromaticWithoutAssigningAromaticity)
+ * [Change the rotamer of a residue](Rotamer)
+ * [Add caps to a peptide](PeptideCaps)
+ * [Mutate amino acids of a protein or peptide](ProteinMutation)
+ * [Translate a functional group](TranslateFunctionalGroup)
 
- * [Compute the Surface (Solvent Accessible Surface - SAS) areas of atoms](CodeLibrary/ComputeSAS) ([C++](CodeLibrary/ComputeSAS#C) , [Python](CodeLibrary/ComputeSAS#Python))
- * [Assign radii](CodeLibrary/AssignRadii) ([C++](CodeLibrary/AssignRadii#C) , [Python](CodeLibrary/AssignRadii#Python))
+ * [Compute the Surface (Solvent Accessible Surface - SAS) areas of atoms](ComputeSAS) ([C++](ComputeSAS#C) , [Python](ComputeSAS#Python))
+ * [Assign radii](AssignRadii) ([C++](AssignRadii#C) , [Python](AssignRadii#Python))
 
- * [Add missing hydrogens to a protein](CodeLibrary/AddHydrogensToProtein)
- * [Add missing hydrogens to a ligand](CodeLibrary/AddHydrogensToLigand) ([C++](CodeLibrary/AddHydrogensToLigand#C) , [Python](CodeLibrary/AddHydrogensToLigand#Python))
- * [Energetically minimize a protein's conformation](CodeLibrary/MinimizeAProtein)
- * [Compute Amber Energy of a system](CodeLibrary/AmberEnergyEvaluations)
- * [Map two structures onto each other and calculate their RMSD](CodeLibrary/RMSD) ([C++](CodeLibrary/RMSD#C) , [Python](CodeLibrary/RMSD#Python))
+ * [Add missing hydrogens to a protein](AddHydrogensToProtein)
+ * [Add missing hydrogens to a ligand](AddHydrogensToLigand) ([C++](AddHydrogensToLigand#C) , [Python](AddHydrogensToLigand#Python))
+ * [Energetically minimize a protein's conformation](MinimizeAProtein)
+ * [Compute Amber Energy of a system](AmberEnergyEvaluations)
+ * [Map two structures onto each other and calculate their RMSD](RMSD) ([C++](RMSD#C) , [Python](RMSD#Python))
 
- * [Physical constants in BALL](CodeLibrary/BALLsPhysicalConstants) ([C++](CodeLibrary/BALLsPhysicalConstants#C) , [Python](CodeLibrary/BALLsPhysicalConstants#python))
- * [Store user defined properties of atoms](CodeLibrary/StoreUserDefinedProperties) ([C++](CodeLibrary/StoreUserDefinedProperties#C) , [Python](CodeLibrary/StoreUserDefinedProperties#python))
- * [Create temporary files](CodeLibrary/CreateTemporaryFiles) ([C++](CodeLibrary/CreateTemporaryFiles#C) , [Python](CodeLibrary/CreateTemporaryFiles#Python))
+ * [Physical constants in BALL](BALLsPhysicalConstants) ([C++](BALLsPhysicalConstants#C) , [Python](BALLsPhysicalConstants#python))
+ * [Store user defined properties of atoms](StoreUserDefinedProperties) ([C++](StoreUserDefinedProperties#C) , [Python](StoreUserDefinedProperties#python))
+ * [Create temporary files](CreateTemporaryFiles) ([C++](CreateTemporaryFiles#C) , [Python](CreateTemporaryFiles#Python))
 
 ### New version (1.4.0)
 
-* [Assign chemical shifts from an NMRStar file](CodeLibrary/NMRFile)
-* [Aromatize a Molecule's bonds](CodeLibrary/AromatizeMolecule)
-* [Convert atom names between naming schemata](CodeLibrary/ConvertAtomNames)
-* [Convert hydrogens from PDB to BMRB naming scheme](CodeLibrary/ConvertAtomNames)
-* [Compute Hydrogen bonds of a Molecule](CodeLibrary/ComputeHydrogenBondsOfMolecule) ([C++](CodeLibrary/ComputeHydrogenBondsOfMolecule#C) , [Python](CodeLibrary/ComputeHydrogenBondsOfMolecule#python))
-* [Kekulize a Molecule's bond orders](CodeLibrary/KekulizeMolecule)
+* [Assign chemical shifts from an NMRStar file](NMRFile)
+* [Aromatize a Molecule's bonds](AromatizeMolecule)
+* [Convert atom names between naming schemata](ConvertAtomNames)
+* [Convert hydrogens from PDB to BMRB naming scheme](ConvertAtomNames)
+* [Compute Hydrogen bonds of a Molecule](ComputeHydrogenBondsOfMolecule) ([C++](ComputeHydrogenBondsOfMolecule#C) , [Python](ComputeHydrogenBondsOfMolecule#python))
+* [Kekulize a Molecule's bond orders](KekulizeMolecule)
 
 ### Version (1.4.1)
- * [Compute bond orders of a ligand](CodeLibrary/ComputeBondOrders) ([C++](CodeLibrary/ComputeBondOrders#C) , [Python](CodeLibrary/ComputeBondOrders#python))
+ * [Compute bond orders of a ligand](ComputeBondOrders) ([C++](ComputeBondOrders#C) , [Python](ComputeBondOrders#python))
 
 
 ### Upcomming version (1.4.2)
@@ -101,13 +101,13 @@ If you do not use the [CMake buildsystem](UsingCMakeExternally) to make your own
 
 ### via BALLView
 
- * [Visualize the results of your python script in BALLView](CodeLibrary/Python_UpdateBALLViewSceneWithPython)
- * [Identify neighboring residues in BALLView given a selection](CodeLibrary/Python_IdentifyNeighborResidues)
- * [Minimize the RMSD of two systems](CodeLibrary/Python_MinimizeRMSD) 
- * [Remove Water](CodeLibrary/Python_RemoveWater)
- * [Add missing hydrogens to a system and optimize their positions](CodeLibrary/Python_AddHydrogensToProtein)
- * [Create simple geometric objects in BALLView](CodeLibrary/Python_CreateGeometricObjects)
- * [Setup an explicit solvent molecular dynamics (MD) simulation](CodeLibrary/Python_MDSetup)
+ * [Visualize the results of your python script in BALLView](Python_UpdateBALLViewSceneWithPython)
+ * [Identify neighboring residues in BALLView given a selection](Python_IdentifyNeighborResidues)
+ * [Minimize the RMSD of two systems](Python_MinimizeRMSD) 
+ * [Remove Water](Python_RemoveWater)
+ * [Add missing hydrogens to a system and optimize their positions](Python_AddHydrogensToProtein)
+ * [Create simple geometric objects in BALLView](Python_CreateGeometricObjects)
+ * [Setup an explicit solvent molecular dynamics (MD) simulation](Python_MDSetup)
 
 
 ### via pure BALL python
