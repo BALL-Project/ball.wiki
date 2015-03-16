@@ -1,7 +1,6 @@
 
 ## How can I remove water from a system?
-{{{
-#!python
+```python
 
 #!/usr/bin/python
 
@@ -10,7 +9,7 @@ sel = Selector("residue(HOH)")
 system.apply(sel)
 system.removeSelected()
 getMainControl().update(system)
-}}}
+```
 
 ## NOTE:
 The example is intended for usage within BALLView. It contains two lines that will only work within BALLView
