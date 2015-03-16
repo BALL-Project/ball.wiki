@@ -11,9 +11,7 @@ In BALLView identifying residues or atoms in a certain spatial proximity of spec
 
 *Please note:* For simplicity the following script only considers the *first* system of BALLView. However, this can be easily changed.
 
-{{{
-#!python
-
+```python
 #!/usr/bin/python
 
 maxdistance = 10
@@ -48,8 +46,7 @@ for residue in cl:
 
 # inform BALLView to update its scene
 getMainControl().update(system)
-
-}}}
+```
 
 To create a representation of the new selection 
 
@@ -64,12 +61,12 @@ To create a representation of the new selection
  * Take care, that you copy the two empty lines at the end of the given script, since python needs them to interpret the end of the script.
 
  * For running this script outside of BALLView you need to import the BALL library:
-{{{
+```
 #!python
 import BALL
-}}} 
+``` 
   or
-{{{
+```
 #!python
 from BALL import *
-}}}
+```
