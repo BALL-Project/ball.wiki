@@ -5,23 +5,21 @@ Furthermore developers can discuss and collect their ideas as well as look up in
 
 ## Get BALL
  * Download a [release](http://www.ball-project.org/Download)
- * Use the current [development code](GitClone)
+ * Use the current [development code](https://github.com/BALL-Project/ball)
  * Read the [Release Notes](ReleaseNotes_1_4) for the current version 1.4.2
 
 ## Documentation
- * Get help on how to [get started](GettingStarted)
+ * Get help on how to [get started](https://github.com/BALL-Project/ball/wiki/GettingStarted)
  * Seek advice in the [[Tutorials]] (BALL coding, BALLView, python coding)
  * Browse the [Code Library](CodeLibrary) (C++ and python)
- * Learn about the [python interface](BALLPythonScripting)
- * Learn more about [ballaxy](ballaxy): tools, installation, ...
-
- * Important GitBranches in the repository
+ * Learn about the [python interface](https://github.com/BALL-Project/ball/wiki/BALLPythonScripting)
+ * Learn more about [ballaxy](https://github.com/BALL-Project/ball/wiki/ballaxy)
  * Common issues and questions can be found in the [[FAQ]]
- * [BALL API documentation](http://ball-docs.bioinf.uni-sb.de/Current/)
+ * [BALL API documentation](https://ball-project.github.io/doc/nightly/)
 
 ## For Developers
  * [Discussion Pages](DiscussionPages)
- * View [already reported bugs](http://ball-trac.bioinf.uni-sb.de/report) or [add a new bug](http://ball-trac.bioinf.uni-sb.de/newticket)
+ * [Report an issue](https://github.com/BALL-Project/ball/issues)
  * [Coding Style](CodingStyle)
  * [The current state of the Python bindings](PythonBindingState)
  * The new [ballaxy web server](https://ballaxy.bioinf.uni-sb.de/)
@@ -31,6 +29,6 @@ Do you have questions about BALL? Have you written patches that fix bugs or add 
 you are the [mailing lists](http://www.ball-project.org/Support/mailinglists):
 
  * *BALL Discussion*:
-   A general purpose mailing list for discussions and general questions. Register [here](http://www.ball-project.org/Support/mailinglists).
+   A general purpose mailing list for discussions and general questions.
  * *BALL Developer*:
-   Use this list if you want to submit patches or plan to participate in the development of BALL. Register [here](http://www.ball-project.org/Support/mailinglists).
+   Use this list if you want to submit patches or plan to participate in the development of BALL.
