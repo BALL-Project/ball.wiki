@@ -5,7 +5,7 @@ If you want to post code yourself, great! Just read [#HowtoPost how to post] and
 
 ## Programming in C++
 
-If you do not use the [CMake buildsystem](UsingCMakeExternally) to make your own written BALL code, here you find an exemplary makefile:
+If you do not use the [CMake buildsystem](UsingCMakeExternally) to build your code depending on BALL, you can try the following Makefile:
 
  * [A simple BALL Makefile](Makefile)
  * [Disable BALL Warnings and Errors](DisableWarnings)
