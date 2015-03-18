@@ -17,17 +17,17 @@
   4. [The computation of hydrogen bonds seems not to work.](#36-newly-computed-hydrogen-bonds-not-shown)
   5. [What is the difference between the highlighting and the selection concept?](#37-highlighting-versus-selecting)
   6. [How can I add missing hydrogens in BALLView?](#38-adding-missing-hydrogens-in-ballview)
-  7. [Why do the added hydrogens have strange positions?]()
-  8. [What is the difference between "Saturate with Hydrogens" and "Add Hydrogens" in the Build menu?]()
-  9. [Which method is mapped to the Toolbar entry "+H"?]()
-  10. [Why does the edit mode not work?]()
-  11. [How can I change the representation type?]()
-  12. [How can I change the background color in BALLView?]()
-  13. [How can I improve my screenshots?]()
-  14. [Why does my offscreen rendering not work?]()
-  15. [Why does BALLView not show my loaded molecule?]()
-  16. [What is the difference between "Modify Model" and "Modify Representation"?]()
-  17. [Why does minimization via python not work"?]()
+  7. [Why do the added hydrogens have strange positions?](#37-set-hydrogen-positions)
+  8. [What is the difference between "Saturate with Hydrogens" and "Add Hydrogens" in the Build menu?](#38-saturate-with-hydrogens-versus-add-hydrogens)
+  9. [Which method is mapped to the Toolbar entry "+H"?](#39-toolbar-hydrogens-method)
+  10. [Why does the edit mode not work?](#310-edit-mode-does-not-work)
+  11. [How can I change the representation type?](#311-change-representation-type)
+  12. [How can I change the background color in BALLView?](#312-change-background-color)
+  13. [How can I improve my screenshots?](#313-screenshots)
+  14. [Why does my offscreen rendering not work?](#314-offscreen-rendering-does-not-work)
+  15. [Why does BALLView not show my loaded molecule?](#315-loaded-molecule-not-shown)
+  16. [What is the difference between "Modify Model" and "Modify Representation"?](#316-modify-model-versus-modify-representation)
+  17. [Why does minimization via python not work"?](#317-minimization-using-the-python-interpreter)
 
 ## Questions and Answers
 
@@ -88,8 +88,7 @@ the GNU Public License (GPL). BALL is available as source code and binary packag
 ```
 
 ### 2.2. Single atoms
-''When I write the contents of PDB files as HIN files, the resulting file contains loads of molecules each containing 
-just one atom. What's going on?''
+_When I write the contents of PDB files as HIN files, the resulting file contains loads of molecules each containing just one atom. What's going on?_
 
 You did not construct bonds. PDB files do (usually) not contain bonds. However, Hyperchem HIN files define "molecules" as sets of fully connected atoms (connected components). Therefore, if you do not have any bonds, each atom has to be 
 written as its own molecule in order to comply with the Hyperchem file format. In order to avoid this problem, you should
@@ -186,7 +185,7 @@ _Why can't I see / Where is my newly computed Secondary Structure?_
 The Secondary Structure can be shown in the Structures window by choosing "Show Secondary Structures" in the right-mouse-button menu of the desired molecule in the Structures window. The Secondary Structure can be visualised by choosing the representation mode "Cartoon by Secondary Structure".
 
 ### 3.3.1. Show Hydrogen Bonds
-_ How can I show hydrogen bonds in BALLView?_
+_How can I show hydrogen bonds in BALLView?_
 
 Hydrogen bonds can be computed using BALL's HydrogenBondProcessor. In BALLView this can be done by highlighting a protein's system and clicking "Tools" --> "Calculate HBonds". The resulting hydrogen bonds can be visualised by choosing the representation mode H-Bonds by e.g. element.
 
