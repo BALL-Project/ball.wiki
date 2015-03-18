@@ -20,7 +20,7 @@ If you do not use the [CMake buildsystem](UsingCMakeExternally) to make your own
  * [Convert molecular files between different formats](ConvertFileFormats) ([C++](ConvertFileFormats#C), [Python](ConvertFileFormats#python))
 
 
-### Iterate over atoms, bonds, residues, chains, molecules, ...
+### Iterating
 
  * [Iterate over all Chains in a System](IterateOverAllChainsInASystem) ([C++](IterateOverAllChainsInASystem#C) , [Python](IterateOverAllChainsInASystem#python))
  * [Iterate over all Residues of a System](IterateOverAllResiduesOfASystem) ([C++](IterateOverAllResiduesOfASystem#C) , [Python](IterateOverAllResiduesOfASystem#python))
@@ -79,16 +79,13 @@ If you do not use the [CMake buildsystem](UsingCMakeExternally) to make your own
 ### Version (1.4.1)
  * [Compute bond orders of a ligand](ComputeBondOrders) ([C++](ComputeBondOrders#C) , [Python](ComputeBondOrders#python))
 
+## Scripting with Python
 
-### Upcomming version (1.4.2)
-
-## Scripting with python
-
-  An introduction to our python interface can be found [here](BALLPythonScripting).
+  An introduction to our Python interface can be found [here](BALLPythonScripting).
 
 ### via BALLView
 
- * [Visualize the results of your python script in BALLView](Python_UpdateBALLViewSceneWithPython)
+ * [Visualize the results of your Python script in BALLView](Python_UpdateBALLViewSceneWithPython)
  * [Identify neighboring residues in BALLView given a selection](Python_IdentifyNeighborResidues)
  * [Minimize the RMSD of two systems](Python_MinimizeRMSD) 
  * [Remove Water](Python_RemoveWater)
@@ -96,8 +93,7 @@ If you do not use the [CMake buildsystem](UsingCMakeExternally) to make your own
  * [Create simple geometric objects in BALLView](Python_CreateGeometricObjects)
  * [Setup an explicit solvent molecular dynamics (MD) simulation](Python_MDSetup)
 
-
-### via pure BALL python
+### via pure Python
 
 All function and type definitions needed to use the BALL API are included in your code by the following line:
 ``` python
@@ -109,7 +105,6 @@ or
 #!python
 from BALL import *
 ```
- 
 
 ## How to Post
 
