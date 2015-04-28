@@ -5,8 +5,7 @@
 This is a short example on how to compute the secondary structure of all proteins in a system.
 It also shows how to iterate over the secondary structures:
 
-{{{
-#!cpp
+```cpp
 #include <BALL/KERNEL/system.h>
 #include <BALL/FORMAT/PDBFile.h>
 #include <BALL/STRUCTURE/secondaryStructureProcessor.h>
@@ -58,13 +57,12 @@ int main(int argc, char* argv[])
 
   return 0;
 }
-}}}
+```
 
 
-## python
+## Python
 
-{{{
-#!python
+```python
 
 # get a system
 s = getSystem(0)
@@ -77,16 +75,14 @@ for res in residues(s):
   ss = res.getSecondaryStructure()
   print ss.countResidues()
   print ss.getType()
-
-}}}
+```
 
 If the secondary structure is computed you can use following code to print the types:
 
-{{{
-#!python
+```python
 s = getSystem(0)
 smap = { 0:'H', 1:'C', 2:'S', 3:'T', 4:'?'}
 for r in residues(s.getProtein(0).getChain(0)):
     print smap[r.getSecondaryStructure().getType()]
-}}}
+```
 Please note, that for secondary structures compute by our DSSP implementation S=T! 
