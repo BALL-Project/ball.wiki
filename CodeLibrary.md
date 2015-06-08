@@ -79,6 +79,9 @@ If you do not use the [CMake buildsystem](UsingCMakeExternally) to build your co
 ### Version (1.4.1)
  * [Compute bond orders of a ligand](ComputeBondOrders) ([C++](ComputeBondOrders#C) , [Python](ComputeBondOrders#python))
 
+### Using BALL::VIEW
+ * [Create a minimal GUI](UsingVIEW)
+
 ## Scripting with Python
 
   An introduction to our Python interface can be found [here](BALLPythonScripting).
