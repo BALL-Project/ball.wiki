@@ -52,7 +52,7 @@ Now our application is ready to go and can be used to view molecules. For this p
   auto& repManager = control.getRepresentationManager();
 
   // Create a blank representation that we can fill.
-  auto rep = repManager.createRepresentation();
+  auto* rep = repManager.createRepresentation();
  
   // Hook up a composite with our representation-
   rep->setComposite(system);
