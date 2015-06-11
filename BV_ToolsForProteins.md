@@ -6,15 +6,15 @@ BALLView consist of a number of widgets, e.g. the _Structures_ , _Representation
 
 [[TODO: image]] 
 
-In the following we give a non-exhaustive overview of functionality aiming specifically at *proteins*. For general functionality like visulization/representation modes, the BALL-project file type, stereoscopic visualization, XML3D export, Shortcuts or the _Edit mode_ please have a look at the BALLView [[Tutorial page  wiki/Tutorials]].
+In the following we give a non-exhaustive overview of functionality aiming specifically at *proteins*. For general functionality like visualization/representation modes, the BALL-project file type, stereoscopic visualization, XML3D export, shortcuts or the _Edit mode_ please have a look at the BALLView [[Tutorial page  wiki/Tutorials]].
 
 * Download from PDB
 
-  Directly download protein structures by their PDB identifiers into BALLView. Depending on the current default representation, the protein directly appears the scene widget.
+  Directly download protein structures by their PDB identifiers into BALLView. Depending on the current default representation, the protein directly appears in the scene widget.
 
 * PeptideBuilder
 
-  Create a peptide by amino acid sequence. By entering the seq
+  Create a peptide by entering the amino acid sequence in BALLView
 
 * Add Peptide Endcaps
 
@@ -24,7 +24,7 @@ In the following we give a non-exhaustive overview of functionality aiming speci
 
 * Add missing atoms, e.g. hydrogens
 
-  Note: the hydrogens positions are not set automatically, sensible positions can be found using an energy minimization (Link TODO)
+  Note: the hydrogen positions are not set automatically. Sensible positions can be found using an energy minimization (Link TODO - the School/Teacher tutorial has it)
 
 * Secondary Structure Processor 
 
@@ -49,7 +49,7 @@ In the following we give a non-exhaustive overview of functionality aiming speci
 
 * ForceFields
 
-  AMBER CHARM, MMFF94
+  AMBER, CHARM, MMFF94
 
 * Electron desity maps from EDS or EMDB
 
