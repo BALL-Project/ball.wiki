@@ -4,9 +4,9 @@
 DevelopmentEnvironmentAutotools.**
 
 There are various ways to set up a Development Environment. BALL runs under Linux, MacOS and Windows. In general however developing under
-a Linux, Mac or another Unix derivate is recommended.
+a Linux, Mac or another Unix derivative is recommended.
 
-First of all the BALL source code is required. If you want to actively develop for BALL you will also need the current BALL development version. Even if you just want to use BALL the development sources are recommended as they usually contain important bugfixes and enhancements that are not present in the packages released on the website.
+First of all the BALL source code is required. If you want to actively develop for BALL you will also need the current BALL development version. Even if you just want to use BALL the development sources are recommended as they usually contain important bug fixes and enhancements that are not present in the packages released on the website.
 
 The source of BALL is managed using the [git](http://git-scm.com) source code management system. For Unix systems git packages are available in the repositories of your distribution. Windows packages are available on the [git website](http://git-scm.com). For a short introduction into git can be found [[here|GitIntroduction]].
 
@@ -23,7 +23,7 @@ For building under a Unix system there are essentially two possible ways of buil
 Both be described in the following. They mainly differ in the way how external dependencies are made ready.
 Starting with release 1.4, the older autobuild-based system will no longer be supported.
 
-### CMake aka "The nice, but different way"
+### CMake
  
 The CMake build system per default allows out of source builds. This means, that the build system will not touch the existing source folders,
 but rather store the files it generates into a dedicated folder. As with the old autotools build system you must still install the development packages
@@ -37,7 +37,6 @@ of the required dependencies. The detection of the latter however proves to be m
     * Glew _(optional, for VIEW)_
     * Python 2.7 _(optional)_
     * FFTW 3 _(optional)_
-    * GSL _(optional)_
     * lpsolve _(optional)_
     * libsvm _(optional)_
     * tbb _(optional, for VIEW and Real-time ray tracing)_
@@ -105,7 +104,7 @@ On Windows, you have to do several things first:
 TBB_INSTALL_DIR=<root_of_tbb_where_include_and_lib_directories_are>
 TBB_ARCH_PLATFORM=intel64\vc10
 ```
-* Install pre-build Qt 4.X.X version. If you plan building 64-bit BALL, you have to compile Qt yourself. Do not forget to set QTDIR system variable pointing to your QT installation folder.
+* Install pre-build Qt 4.8.X version. If you plan building 64-bit BALL, you have to compile Qt yourself. Do not forget to set QTDIR system variable pointing to your QT installation folder.
 * If you plan on using the Python interface, you will need to install Python. Currently, BALL does not support Python >= 3.0, so make sure to use a recent 2.x version. Also, if you plan on building Debug version of BALL, you have to modify <python_dir>/include/pyconfig.h, you have to comment out the following lines:
 
 ```cpp
