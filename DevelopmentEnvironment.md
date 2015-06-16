@@ -85,7 +85,7 @@ recommend to use your distributions package manager
 
 ## Windows
 
-First, make sure that you have installed CMake 2.6 or 2.8. Next, assume that you put the BALL sources in C:\BALL and extracted the contrib zip archive for Windows to C:\BALL\Windows\contrib.
+First, make sure that you have installed >= CMake 2.8.3 Next, assume that you put the BALL sources in C:\BALL and extracted the contrib zip archive for Windows to C:\BALL\Windows\contrib.
 Then, open a Visual Studio (>=2010) command shell and enter:
 
 ```
