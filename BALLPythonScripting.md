@@ -1,5 +1,10 @@
 # Scripting in Python
 
+## Important pages
+
+[Python Code examples in the Code Library](CodeLibrary#scripting-with-python)     
+[State of the Python Bindings](PythonBindingState)     
+[How to create a Python binding](CreatePythonBinding)     
 
 ## Introduction
 
@@ -62,7 +67,7 @@ For scripting please note the following:
  * Take care that you have to remain consistent in your use of either tabs or plain spaces for python indentation, since python relies on the relative indentation of nested blocks to determine the grouping of statements correctly.
  * Take care, that you have two empty lines at the end of the given script, since python needs them to interpret them as the end of the script.
   
-You can find some example python code snippets and scripts in the [CodeLibrary#scripting-with-python](CodeLibrary).
+You can find some example python code snippets and scripts in the [CodeLibrary](CodeLibrary#scripting-with-python).
 
 
 ## Documentation
@@ -72,7 +77,7 @@ As a rule of thumb all BALL classes are equally named in C++ and python. Thus be
 Another important point to keep in mind is the very special *python indentation*. Take care that you remain consistent in your use of either tabs or plain spaces for python indentation.
 Python relies on the relative indentation of nested blocks to determine the grouping of statements correctly.
 
-You also have to take care that your script ends with two empty lines. Python needs them to interprete the end of the script.
+You also have to take care that your script ends with two empty lines. Python needs them to interpret the end of the script.
 
 
 Example scripts can be found in 
