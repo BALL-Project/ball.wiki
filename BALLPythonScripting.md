@@ -18,14 +18,14 @@ Please note that theses methods are not available in pure BALL python.
 
 ## Installation
 
-1.Install BALL on your system (see DevelopmentEnvironment).
-1.If you used CMake to build BALL (highly recommended for versions >= 1.3.2), the python bindings will have been created automatically.
+### Install BALL on your system (see DevelopmentEnvironment).
+1. If you used CMake to build BALL (highly recommended for versions >= 1.3.2), the python bindings will have been created automatically.
     But if you used autoconf for building BALL, the python bindings need to be compiled manually.
 ```sh
  cd source/EXTENSIONS/
  make sip && make && make install
 ```
-1.Setting up the environment:
+2. Setting up the environment:
  
  In order to use BALL python support you need to set the following variables:
    PYTHONPATH
@@ -37,7 +37,7 @@ Please note that theses methods are not available in pure BALL python.
  export LD_LIBRARY_PATH=<PATH to BALL libs>:<PATH to QT libs>:<PATH to sip libs>
 ```
  
-1.After you have made these settings you are able to start your interactive python shell, e.g. type
+3. After you have made these settings you are able to start your interactive python shell, e.g. type
 ```sh
  python
 ```
@@ -62,7 +62,7 @@ For scripting please note the following:
  * Take care that you have to remain consistent in your use of either tabs or plain spaces for python indentation, since python relies on the relative indentation of nested blocks to determine the grouping of statements correctly.
  * Take care, that you have two empty lines at the end of the given script, since python needs them to interpret them as the end of the script.
   
-You can find some example python code snippets and scripts in the [Code library](CodeLibrary).
+You can find some example python code snippets and scripts in the [CodeLibrary#scripting-with-python](CodeLibrary).
 
 
 ## Documentation
