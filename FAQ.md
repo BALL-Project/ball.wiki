@@ -1,4 +1,3 @@
-# FAQ
 ## Content
 1. General
   1. [Does BALL compile on platform X/with compiler Y?](#11-platforms)
