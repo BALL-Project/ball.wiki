@@ -8,8 +8,8 @@ improve an existing draft, add your comments (possibly with your username attach
  * [Redesign the FragmentDB](FragmentDBRedesign)
  * [Bitrotting Code](Bitrot)
  * [Add a language](BALLView_translations)
- * ToDo
- * FurtherDevelopment
+ * [To Do List](ToDo)
+ * [Further Development](FurtherDevelopment)
  * [Machine Learning Module](MachineLearning)
  * [BALL Retreat 2015](BALLRetreat2015)
  * [BALL Doku Github](BALLDocGit)
