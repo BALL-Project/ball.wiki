@@ -18,7 +18,7 @@ TaGRes uses a three-dimensional regression model that models the binding free en
 
 A pipeline using TaGRes to rescore molecule might look like the following example:
 
-screenshot1
+![](https://github.com/BALL-Project/BALL-Project.github.io/blob/master/pictures/TaGRes.png)
 
 TaGRes-train is used to generated the aforementioned regression model.
 
