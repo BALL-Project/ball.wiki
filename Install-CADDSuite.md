@@ -70,7 +70,7 @@ make test
 # Don't forget to set the BALL_TEST_DATA_PATH before running make test!
 ```
 
-6) Run the CADDSuite tools
+5) Run the CADDSuite tools
 After this, you can directly start the tools which are located in the directory ball/build/bin/TOOLS/. 
 
 If no parameters are specified, each tool will display a documentation of its parameters and a descriptions of its function and use. You can try running the ProteinProtonater tool, for example by
