@@ -1,5 +1,3 @@
-# Tutorials
-
 ## General tutorials
  * A guide that tries to teach you [[HowToCommit]]
  * [How to build an external application using BALL with CMake](UsingCMakeExternally)
