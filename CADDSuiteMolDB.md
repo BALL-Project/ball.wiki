@@ -23,13 +23,13 @@ When starting DBImporter, only a molecule file and the data base information (da
 On the command line, running DBImporter could thus look like this:
 
 ```
-BALL/build/bin/DBImporter -i compounds.sdf -u mysqluser -d myDataBaseName -h localhost -p mysqlPassword
+BALL/build/bin/TOOLS/DBImporter -i compounds.sdf -u mysqluser -d myDataBaseName -h localhost -p mysqlPassword
 ```
 If you want to create a data base containing purchasable compounds (so that VendorFinder can later be used with this data base), then you have to specify, along with the molecule file provided by the respective vendor, the vendor's name, a description of the vendor's library version or date (for your own reference only), the URL from which the library was obtained (again, just for your own bookkeeping) and the name of the property tag which contains the vendor's own ID for each compound.
 
 An example for this:
 ```
-BALL/build/bin/DBImporter -i compounds.sdf -u mysqluser -d myDataBaseName -h localhost -p mysqlPassword -vn Asinex -vid ID -vd 2011-09 
+BALL/build/bin/TOOLS/DBImporter -i compounds.sdf -u mysqluser -d myDataBaseName -h localhost -p mysqlPassword -vn Asinex -vid ID -vd 2011-09 
     -vu "http://www.asinex.com/Download/Asinex_Gold_Collection1.zip"`
 ```
 
@@ -52,7 +52,7 @@ screenshot2
 
 On the command line, this example could look like this:
 ```
-BALL/build/bin/DBExporter -u mysqluser -d myDataBaseName -h localhost -p mysqlPassword -min_logP -2 -max_logP 2 -min_MW 100 
+BALL/build/bin/TOOLS/DBExporter -u mysqluser -d myDataBaseName -h localhost -p mysqlPassword -min_logP -2 -max_logP 2 -min_MW 100 
    -max_MW 500 -min_sim 0.75 -max_sim 0.95 -q hivpr-bindingdb.sdf -o db-export.sdf
 ```
 
