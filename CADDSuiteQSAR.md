@@ -1,6 +1,6 @@
 For a simple example, you might want to automatically generate the most appropriate type of QSAR model for a given training data set and then predict the binding free energy of different compounds to the same molecular target and filter those molecules with the highest predicted binding affinity.
 
-screenshot1
+![](https://github.com/BALL-Project/BALL-Project.github.io/blob/master/pictures/qsar.png)
 
 The example shown above (generated with the integration of CADDSuite into Galaxy) employs the following steps:
 
