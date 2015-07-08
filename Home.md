@@ -13,23 +13,23 @@ Furthermore developers can discuss and collect their ideas as well as look up in
  * Seek advice in the [[Tutorials]] (BALL coding, BALLView, python coding)
  * Browse the [Code Library](CodeLibrary) (C++ and python)
  * Learn about the [python interface](https://github.com/BALL-Project/ball/wiki/BALLPythonScripting)
- * Learn more about [ballaxy](https://github.com/BALL-Project/ball/wiki/ballaxy)
+ * Learn more about BALL tools [ballaxy](https://github.com/BALL-Project/ball/wiki/ballaxy) and [CADDSuite](https://github.com/BALL-Project/ball/wiki/CADDSuite)
  * Common issues and questions can be found in the [[FAQ]]
  * [BALL API documentation](https://ball-project.github.io/doc/nightly/)
- * Learn how to use the BALL tools [ballaxy](https://github.com/BALL-Project/ball/wiki/ballaxy) and [CADDSuite](https://github.com/BALL-Project/ball/wiki/CADDSuite)
 
 ## For Developers
  * [Discussion Pages](DiscussionPages)
  * [Report an issue](https://github.com/BALL-Project/ball/issues)
  * [Coding Style](CodingStyle)
  * [The current state of the Python bindings](PythonBindingState)
+ * [Developer Mailinglist](https://groups.google.com/forum/#!forum/ball-developer-list)
  * The new [ballaxy web server](https://ballaxy.bioinf.uni-sb.de/)
 
 ## Mailing Lists
 Do you have questions about BALL? Have you written patches that fix bugs or add new features? Then the right place for
 you are the [mailing lists](http://www.ball-project.org/Support/mailinglists):
 
- * *BALL Discussion*:
+ * [BALL Developer](https://groups.google.com/forum/#!forum/ball-user-list)
    A general purpose mailing list for discussions and general questions.
- * *BALL Developer*:
+ * [BALL Developer](https://groups.google.com/forum/#!forum/ball-developer-list)
    Use this list if you want to submit patches or plan to participate in the development of BALL.
