@@ -1,0 +1,64 @@
+There are tools for the following tasks:
+<pre><strong>Get Data:</strong></pre>
+<ul>
+	<li>CombiLibGenerator: generate R-group decorated ligands</li>
+	<li>DBExporter: fetch (filtered) molecules from DB</li>
+</ul>
+<pre><strong>Preparation of input data:</strong></pre>
+<ul>
+	<li>PDBCutter: separate ligand and receptor</li>
+	<li>ProteinProtonator: protonate protein structures</li>
+	<li>BindingDBCleaner: fix data from bindingdb.org</li>
+	<li>EvenSplit: generate splits w/ equal property range</li>
+	<li>PropertyModifier: modify property tags</li>
+	<li>LigandFileSplitter: split molecule files</li>
+	<li>Ligand3DGenerator: generate 3D coordinates for small molecules</li>
+</ul>
+<pre><strong>Structure checks and evaluations:</strong></pre>
+<ul>
+	<li>ProteinCheck: evaluate protein quality</li>
+	<li>LigCheck: chemical sanity check for ligands</li>
+</ul>
+<pre><strong>QuEasy (QSAR):</strong></pre>
+<ul>
+	<li>InputReader: read molecules and generate features</li>
+	<li>ModelCreator: create a QSAR model</li>
+	<li>FeatureSelector: automatically select features of a QSAR model</li>
+	<li>Validator: evaluate quality of a QSAR model</li>
+	<li>MolPredictor: predict molecule activities with QSAR model</li>
+	<li>AutoModel: automatically find best QSAR model</li>
+</ul>
+<pre><strong>Docking:</strong></pre>
+<ul>
+	<li>WaterFinder: find strongly bound water molecules</li>
+	<li>SpatialConstraintDefiner: define spatial constraint</li>
+	<li>InteractionConstraintDefiner: define interaction constraint</li>
+	<li>ConstraintsFinder: find strongly interacting residues</li>
+	<li>PocketDetector: detect ligand binding pocket</li>
+	<li>GridBuilder: precalculate grids for docking</li>
+	<li>IMGDock: run Iterative Multi-Greedy Docking</li>
+</ul>
+<pre><strong>Rescoring:</strong></pre>
+<ul>
+	<li>SimpleRescorer: rescore docking results</li>
+	<li>TaGRes-train: Target-specific Grid-Rescoring, training</li>
+	<li>TaGRes: Target-specific Grid-Rescoring</li>
+	<li>AntitargetRescoring: rescore w/ respect to antitarget</li>
+</ul>
+<pre><strong>Analysis:</strong></pre>
+<ul>
+	<li>ScoreAnalyzer: generate ROC or enrichment plots</li>
+	<li>SimilarityAnalyzer: analyze similarity between two molecule sets</li>
+	<li>PropertyPlotter: plot molecule properties</li>
+	<li>RMSDCalculator: calculate RMSD between conformations</li>
+	<li>VendorFinder: search vendors for compounds</li>
+</ul>
+<pre><strong>Convert, combine and store:</strong></pre>
+<ul>
+	<li>DockResultMerger: merge docking output files and/or filter them</li>
+	<li>MolCombine: combine molecular files</li>
+	<li>DBImporter: import molecules into DB</li>
+	<li>Converter: interconvert molecular file-formats</li>
+	<li>MolDepict: generate structure diagrams</li>
+	<li>VendorFinder: search vendors for compounds</li>
+</ul>
