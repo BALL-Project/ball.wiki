@@ -1,7 +1,7 @@
 Preparation steps for docking
 Before the actual docking can be run, several preparation steps are necessary. Input molecules must be preprocessed and checked for errors, sensible constraints for docking should be created and score grids for docking have to be precalculated. A useful preparation pipeline might thus look like the following example.
 
-screenshot1
+![](https://github.com/BALL-Project/BALL-Project.github.io/blob/master/pictures/docking1.png)
 
 In this example, the following steps are performed:
 
@@ -31,7 +31,7 @@ Docking
 
 After the aforementioned steps have been performed, compounds can be docked into the binding pocket of the receptor using the tool IMGDock and the score-grid file created as described above.
 
-screenshot2
+![](https://github.com/BALL-Project/BALL-Project.github.io/blob/master/pictures/docking2.png)
 
 * Ligand3DGenerator should be used first on the set of compounds that are to be docked. This tools protonates all molecules and generates 3D conformations for each of them. This is important since molecules obtained from many sources often contain only 2D conformations and are lacking hydrogens. If the input file contains a mix of ligands in 2D and 3D, the Ligand3DGenerator can be forced to check the 3D conformations and re-calculate them only if they don't meet certain requirements (such as reasonable bond lengths etc.) using the command line flag -k.
 * LigCheck then performs chemical sanity checks on the compounds. It checks for sensible bond-lengths, valid assigned elements and tests whether each 'molecule' in the input file contains only one actual molecule, i.e. it assess whether there are no unconnected atoms or fragments. Furthermore, each conformation (or, optionally, each topology) may appear only once within the given file. All molecules that pass these checks are written to the output file.
