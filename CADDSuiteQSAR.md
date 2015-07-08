@@ -14,14 +14,14 @@ Both the training data set and the set of compounds whose activity is to be pred
 On the command line, the equivalent of the above pipeline might look like this:
 
 ```
-BALL/build/bin/Ligand3DGenerator -i input.sdf -o input_3D.sdf
-BALL/build/bin/LigCheck -i input_3D.sdf -ri -o input_valid.sdf
-BALL/build/bin/InputReader -i input_valid.sdf -act Activity -o training_set.dat
-BALL/build/bin/AutoModel -i training_set.dat -o qsar_model.mod
-BALL/build/bin/Ligand3DGenerator -i new_compounds.sdf -o new_compounds_3D.sdf
-BALL/build/bin/LigCheck -i new_compounds_3D.sdf -ri -o new_compounds_valid.sdf
-BALL/build/bin/MolPredictor -i new_compounds_valid.sdf -mod qsar_model.mod -o predictions_new_compounds.sdf
-BALL/build/bin/DockResultMerger -i predictions_new_compounds.sdf -score predicted_activity -max -40 -o filtered_predictions.sdf
+BALL/build/bin/TOOLS/Ligand3DGenerator -i input.sdf -o input_3D.sdf
+BALL/build/bin/TOOLS/LigCheck -i input_3D.sdf -ri -o input_valid.sdf
+BALL/build/bin/TOOLS/InputReader -i input_valid.sdf -act Activity -o training_set.dat
+BALL/build/bin/TOOLS/AutoModel -i training_set.dat -o qsar_model.mod
+BALL/build/bin/TOOLS/Ligand3DGenerator -i new_compounds.sdf -o new_compounds_3D.sdf
+BALL/build/bin/TOOLS/LigCheck -i new_compounds_3D.sdf -ri -o new_compounds_valid.sdf
+BALL/build/bin/TOOLS/MolPredictor -i new_compounds_valid.sdf -mod qsar_model.mod -o predictions_new_compounds.sdf
+BALL/build/bin/TOOLS/DockResultMerger -i predictions_new_compounds.sdf -score predicted_activity -max -40 -o filtered_predictions.sdf
 ```
 
 If you however would like to create more individual pipelines, BALL and CADDSuite provide a lot of other QSAR tools to achieve this. Just have a look at the [list of tools](CADDSuiteTools).
