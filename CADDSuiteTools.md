@@ -1,3 +1,9 @@
+The CADDSuite tools can be found at
+```
+ball/build/bin/TOOLS/<tool name>
+```
+if you followed the build instructions.
+
 There are tools for the following tasks:
 ##Get Data:
   * CombiLibGenerator: generate R-group decorated ligands
