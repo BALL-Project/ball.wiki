@@ -16,6 +16,7 @@ Furthermore developers can discuss and collect their ideas as well as look up in
  * Learn more about [ballaxy](https://github.com/BALL-Project/ball/wiki/ballaxy)
  * Common issues and questions can be found in the [[FAQ]]
  * [BALL API documentation](https://ball-project.github.io/doc/nightly/)
+ * Learn how to use the BALL tools [ballaxy](https://github.com/BALL-Project/ball/wiki/ballaxy) and [CADDSuite](https://github.com/BALL-Project/ball/wiki/CADDSuite)
 
 ## For Developers
  * [Discussion Pages](DiscussionPages)
