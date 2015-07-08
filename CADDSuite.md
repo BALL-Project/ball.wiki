@@ -4,7 +4,7 @@ CADDSuite is a toolbox offering modular tools for most commonly used tasks in th
 ## Install CADDSuite tools
 CADDSuite can be installed by cloning the BALL repository and following the [a slightly modified build procedure](Install-CADDSuite)
 
-## Use cases
+## Tutorials
 * [Docking Workflows](CADDSuiteDocking)
 How to perform docking simulations using the CADDSuite
 * [Rescoring](CADDSuiteRescoring)
