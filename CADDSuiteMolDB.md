@@ -48,7 +48,7 @@ At least one of these criteria has be used. If more than one criterium is employ
 
 The following example shows the use of DBExporter with filtering for compound with: -2 < logP < 2, 100 g/mol < molecular weight < 500 g/mol, and minimal and maximal similarity to compounds in given query data set of 0.75 and 0.95, respectively.
 
-screenshot2
+![](https://github.com/BALL-Project/BALL-Project.github.io/blob/master/pictures/DBExporter.png)
 
 On the command line, this example could look like this:
 ```
