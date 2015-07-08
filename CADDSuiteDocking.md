@@ -1,7 +1,7 @@
 Preparation steps for docking
 Before the actual docking can be run, several preparation steps are necessary. Input molecules must be preprocessed and checked for errors, sensible constraints for docking should be created and score grids for docking have to be precalculated. A useful preparation pipeline might thus look like the following example.
 
-![](https://github.com/BALL-Project/BALL-Project.github.io/blob/master/pictures/docking1.png)
+![](https://github.com/BALL-Project/BALL-Project.github.io/blob/master/pictures/qsar.png)
 
 In this example, the following steps are performed:
 
