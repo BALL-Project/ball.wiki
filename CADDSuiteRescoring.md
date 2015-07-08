@@ -34,9 +34,9 @@ As ouput TaGRes writes a file containing all molecules found in the prediction d
 On the command line, the equivalent of this pipeline might look like this:
 
 ```
-BALL/build/bin/TaGRes-train -rec rec-prot-wat.pdb -rl xlig.mol2 -method Rescoring3D -exp binding_free_energy -i docked_training_set.sdf -o TaGRes-model.mod
-BALL/build/bin/SimilarityAnalyzer -i1 docked_training_set.sdf -i2 docked_prediction_set.sdf
-BALL/build/bin/TaGRes -rec rec-prot-wat.pdb -rl xlig.mol2 -method Rescoring3D -mod TaGRes-model.mod -i docked_prediction_set.sdf -o TaGRes_predictions.sdf
+BALL/build/bin/TOOLS/TaGRes-train -rec rec-prot-wat.pdb -rl xlig.mol2 -method Rescoring3D -exp binding_free_energy -i docked_training_set.sdf -o TaGRes-model.mod
+BALL/build/bin/TOOLS/SimilarityAnalyzer -i1 docked_training_set.sdf -i2 docked_prediction_set.sdf
+BALL/build/bin/TOOLS/TaGRes -rec rec-prot-wat.pdb -rl xlig.mol2 -method Rescoring3D -mod TaGRes-model.mod -i docked_prediction_set.sdf -o TaGRes_predictions.sdf
 ```
 
 ### AntitargetRescorer
@@ -50,5 +50,5 @@ Output of AntitargetRescorer is a file containing all compounds with scores obta
 On the command line, AntitargetRescorer would simply be started like this:
 
 ```
-BALL/build/bin/AntitargetRescorer -t dock_results_target.sdf -at dock_results_antitarget.sdf -o antitarget_rescored.sdf
+BALL/build/bin/TOOLS/AntitargetRescorer -t dock_results_target.sdf -at dock_results_antitarget.sdf -o antitarget_rescored.sdf
 ```
