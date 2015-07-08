@@ -2,7 +2,7 @@ You can use a combination of LigandFileSplitter and DockResultMerger to parallel
 
 An example for the parallelization of IMGDock by factor 15 is shown below.
 
-screenshot
+![](https://github.com/BALL-Project/BALL-Project.github.io/blob/master/pictures/parallelization.png)
 
 The factor of parallelization can be chosen as desired in the LigandFileSplitter. By default the output of the LigandFileSplitter extends the input file name by ascending numbers, but it is also possible to specify the filenames of the split file.
 
@@ -10,7 +10,6 @@ DockResultMerger merges the output of all docking jobs and sorts the molecules a
 
 The above shown parallelization can be run on the command line with something like:
 
- 
 ```
 BALL/build/bin/TOOLS/LigandFileSplitter -i valid_compounds.sdf -no 15
 ```
