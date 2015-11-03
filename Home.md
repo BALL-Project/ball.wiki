@@ -1,5 +1,3 @@
-# BALL Wiki
-
 Welcome to the BALL Wiki! This site offers tutorials and explanations centered all around being productive using [BALL and BALLView](http://www.ballview.org/).
 Furthermore developers can discuss and collect their ideas as well as look up information on coding practices and interfaces.
 
