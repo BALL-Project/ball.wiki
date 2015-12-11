@@ -25,7 +25,12 @@
    Die Änderung habe ich deshalb wieder Rückgängig gemacht.
    An dieser Stelle brauchen wir unbedingt Input von den Experten im Qt / OpenGL Feld!
 
-4. Plan / Ziele für einen 1.5 Release und Machbarkeit der Probleme für Freitag:
+4. BALL-Website
+   - Impressum [done]
+   - Bilder auf der Startseite überarbeiten  -- Text, Links?
+   - Docu/Installationshinweise aktualisieren
+
+5. Plan / Ziele für einen 1.5 Release und Machbarkeit der Probleme für Freitag:
    - Fixen der fehlschlagenden Tests (Machbarkeit: +)
    - BALL auf Ubuntu 15 zum bauen kriegen (Machbarkeit: +)
    - BALL auf Windows zum bauen kriegen.
