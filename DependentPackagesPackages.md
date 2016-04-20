@@ -1,3 +1,15 @@
+Master Branch
+-------------
+For building the current development version of BALL you need the following packages:
+
+### Debian / Ubuntu
+```
+apt-get install libboost-dev qtbase5-dev libqt5opengl5-dev libfftw3-dev \
+                python-sip-dev libtbb-dev bison flex libc6-dev libeigen3-dev
+```
+
+BALL 1.4
+--------
 The list of Debian packages BALL depends on encompasses:
 
  * boost:
