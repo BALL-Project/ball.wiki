@@ -1,18 +1,14 @@
 # BALL Coding Style
 
-There is an astyle (attachment:astyle.conf) configuration available, which is not perfect, but might help to reformat
-completely broken code.
-
 ## 1 General
 
 ### 1.1 Formatting
-All BALL files use a tab width of two. Use the command set tabstop=2 in vi or set-variable
-tab-width 2 if you are using emacs. The standard file header should automatically set these values
+All BALL files use a tab width of two. Use the command `set tabstop=2` in vi or `set-variable
+tab-width 2` if you are using emacs. The standard file header should automatically set these values
 for vi or emacs (see below).
 Curly braces should be put on their own line. Matching pairs of opening and closing curly braces should
 be set to the same column.
-{{{
-#!cpp
+```cpp
 while (continue == true)
 {
    for (int i = 0; i < 10; i++)
@@ -25,29 +21,26 @@ while (continue == true)
       ....
    }
 }
-}}}
+```
 
 Always use braces around a block. The main reason for this rule is to avoid constructions like:
-{{{
-#!cpp
+```cpp
 if (isValid(a))
    return 0;
-}}}
+```
 which might be changed to something like
-{{{
-#!cpp
+```cpp
 if (isValid(a))
    error = 0;
    return 0;
-}}}
+```
 The resulting errors are hard to find. There are two ways to avoid these problems: (a) always use braces
 around a block (b) write everything in a single line. We recommend method (a). However, this is mainly a
 question of personal style, so no explicit checking is performed to enforce this rule.
 
 ## 2 Class requirements
 Each BALL class has to provide the following minimal interface:
-{{{
-#!cpp
+```cpp
 /** Class documentation...
  */
 class Test
@@ -64,7 +57,7 @@ class Test
   // assignment operator
   Test& operator = (const Test& test);
 };
-}}}
+```
 
 ## 3 Naming conventions
 ### 3.1 Variable names
@@ -74,27 +67,25 @@ Private or protected member variables of classes are suffixed by an underscore.
 No prefixing or suffixing is allowed to identify the variable type - it leads to completely illegible documentation 
 and overly long variable names.
 
-*Example 1:*[[BR]]
-_String PDB atom name;_ (using an abbreviation)[[BR]]
-_int counter;_ (private class member)[[BR]]
-_bool is found;_ (ordinary variable)[[BR]]
+*Example 1:*
+* `String PDB_atom_name;` (using an abbreviation)
+* `int counter_;` (private class member)
+* `bool is_found;` (ordinary variable)
 
 ### 3.2 Class names/type names
 Class names and type names always start with a capital letter. Different parts of the name are separated
 by capital letters at the beginning of the word. No underscores are allowed in type names and class names,
 except for the names of protected types and nested classes which are suffixed by an underscore.
 
-*Example 2*[[BR]]
-_class PDBFile_[[BR]]
-_class ForwardIteratorTraits_ (private nested class definition)
+*Example 2:*
+* `class PDBFile`
+* `class ForwardIteratorTraits_` (private nested class definition)
 
 ### 3.3  File names
 Header and source files should be named after the class they contain. Each file should contain a single
-class only, although exceptions are possible for extreme light-weight classes. The file names start with
-
-a lower-case letter (for historical reasons). An exception to the rule are file names starting with common
-acronyms. Hence, the file containing the AtomContainer class would be named atomContainer.C.
-The file containing the PDBRecord class would be named PDBRecord.C.
+class only, although exceptions are possible for extreme light-weight classes. The file names start with a lower-case letter (for historical reasons). An exception to the rule are file names starting with common
+acronyms. Hence, the file containing the `AtomContainer` class would be named `atomContainer.C`.
+The file containing the `PDBRecord` class would be named `PDBRecord.C`.
 
 ### 3.4 Function names/method names
 Function names (including class method names) always start with a lower case letter. Parts of the
@@ -102,14 +93,15 @@ name are separated using capital letters (as are class and type names). The argu
 omitted in the declaration and the definition. If function arguments are pointers or references, the pointer
 or reference qualifier is appended to the variable type (without separating blanks). It should not prefix the
 variable name.
+
 The variable names used in the declaration have to be the same as in the definition. They should be as
 short as possible, but nevertheless comprehensible. If arguments are not used in the implementation of the
 function, they have to be commented out (to avoid compiler warnings).
 
-*Example 3:*[[BR]]
-_int countAtoms()_[[BR]]
-_bool isBondedTo(const Atom& atom)_[[BR]]
-_bool doSomething(int i, String& /* name */)_
+*Example 3:*
+* `int countAtoms()`
+* `bool isBondedTo(const Atom& atom)`
+* `bool doSomething(int i, String& /* name */)`
 
 ## 4 Documentation
 ### 4.1 Doxygen
@@ -130,8 +122,8 @@ Each class usually uses one or more of the following categories to group its met
    This group includes all constructors and the destructor as well as related methods such as clear or
    destroy.
  * Persistence:
-   This group is present in each class derived from PersistentObject and always contains the two
-   methods persistentWrite and persistentRead.
+   This group is present in each class derived from `PersistentObject` and always contains the two
+   methods `persistentWrite` and `persistentRead`.
  * Converters:
    If an object is convertible into another class an explicit converter should be defined inside this group.
  * Accessors:
@@ -153,7 +145,7 @@ should also appear in this order.
 
 ### 4.3 Commenting code
 The code for each .C file has to be commented. Each piece of code in BALL has to contain at least 5%
-of comments. The use of !// instead of C style comments (/* */) is recommended to avoid problems
+of comments. The use of `//` instead of C style comments (`/* */`) is recommended to avoid problems
 arising from nested comments. Comments should be written in plain English and describe the functionality
 of the next few lines.
 
@@ -179,19 +171,19 @@ when implementing object persistence for the BALL kernel classes, was the intern
 Object. This counter is incremented by one for each instance of Object created. It is used to uniquely
 identify objects and to define a linear order on these objects (this is the object’s handle). If this handle had
 been treated as other variables when reading/writing persistent objects, reading an object could have lead to
-object handles occuring twice. Persistent reading for objects of type Object was therefore implemented
+object handles occuring twice. Persistent reading for objects of type `Object` was therefore implemented
 to ignore the value. Objects that are read get handles according to the order in which they are read and
 created. This leads to a different order of the handles but prevents handles from occuring twice. Whether
 static variables have to be read/written or not has to be decided on a case-by-case basis.
 
 Multiple inheritance is the most serious problem. All persistent objects have to be derived from exactly
-one persistent object class - in this case Composite. The support classes like PropertyManager or
-Selectable are not derived from PersistentObject, but are a model of storable. A class which
+one persistent object class - in this case Composite. The support classes like `PropertyManager` or
+`Selectable` are not derived from `PersistentObject`, but are a model of storable. A class which
 is a model of storable cannot be read from a persistent stream if it is not part or base class of a persistent
 object. This is due to the fact that the persistence manager needs a well-defined interface to handle the
-objects it stores and retrieves. This interface is implemented in the class PersistentObject. Thus, in
+objects it stores and retrieves. This interface is implemented in the class `PersistentObject`. Thus, in
 order to provide for object persistence the definition of two methods in the storable class’ interface is required:
-read(PersistenceManager& pm) and write(PersistenceManager& pm). These methods are quite similar to persistentWrite and persistentRead.
+`read(PersistenceManager& pm)` and `write(PersistenceManager& pm)`. These methods are quite similar to `persistentWrite` and `persistentRead`.
 
 ## 5 Testing
 ### 5.1 General
@@ -212,7 +204,7 @@ contains syntactical errors but the compiler accepts the code happily – it sim
 This is quickly discovered in a complete test of all methods. The same is true for configuration dependend
 preprocessor directives that stem from platform dependencies. Often untested code also hides inside the
 const version of a method, when there is a non-const method with the same name and arguments (for
-example most of the getName methods in BALL). In most cases, the non-const version is preferred by
+example most of the `getName` methods in BALL). In most cases, the non-const version is preferred by
 the compiler and it is usually not clear to the user which version is taken. Again, explicit testing of each
 single method provides help for this problem. The ideal method to tackle the problem of untested code is
 the complete coverage analysis of a class. Unfortunately, this is only supported for very few compilers, so
@@ -226,54 +218,68 @@ coincidence?!) the best way to implement a test program, too!
 
 ### 5.2 Structure of a test program
 Each BALL class has to provide its own test program. This test program has to check each method of the
-class. The test programs reside in the directory BALL/source/TEST. To create a new test program, rename 
-a copy of the file Skeleton test.C to the new class test name (usually <classname>_test.C).
+class. The test programs reside in the directory `BALL/source/TEST`. To create a new test program, rename 
+a copy of the file Skeleton test.C to the new class test name (usually `<classname>_test.C`).
 The test program has to be coded using the class test macros as described in the BALL online reference.
-These macros are defined in CONCEPT/classTest.h. Special care should be taken to cover all special
+These macros are defined in `CONCEPT/classTest.h`. Special care should be taken to cover all special
 cases (e.g. what happens, if a method is called with empty strings, negative values, zero, null pointers etc.).
 
 ### 5.3 Macros to start, finish and evaluate tests
 
- * START TEST(class name, version)[[BR]]
-   END TEST[[BR]]
-   The START TEST macro starts the tests for class class name. This should occur just once in a
-   test program, as it contains the definition of the main function. Similarly, END TEST defines the
+ * `START_TEST(class name, version)`
+
+   `END_TEST`
+
+   The `START_TEST` macro starts the tests for class class name. This should occur just once in a
+   test program, as it contains the definition of the main function. Similarly, `END_TEST` defines the
    terminal section of the test program.
- * CHECK(name)[[BR]]
-   RESULT[[BR]]
-   The CHECK macro starts a subtest for a specific method of the class. The full signature of the class
+ * `CHECK(name)`
+
+   `RESULT`
+
+   The `CHECK` macro starts a subtest for a specific method of the class. The full signature of the class
    should be given as name. Variables defined after this macro are scoped and valid until the next
-   RESULT only. This RESULT also evaluates success or failure of the test.
- * ABORT IF(condition)[[BR]]
-   This macro aborts the subtest, i.e. it jumps forward to the next RESULT macro and marks the subtest
+   RESULT only. This `RESULT` also evaluates success or failure of the test.
+ * `ABORT_IF(condition)`
+
+   This macro aborts the subtest, i.e. it jumps forward to the next `RESULT` macro and marks the subtest
    as failed. This macro is usually employed to prevent the execution of certain tests if a necessary
    precondition was not met and the execution would hence result in a crash.
- * STATUS(...)[[BR]]
+ * `STATUS(...)`
+
    This macro can be used to print the current status from within a subtest and is useful for debugging
-   tests. The macro will print its argument to the console if the test is run with ”-V” as an argument and
-   stay silent otherwise. Example: STATUS("result: " << result).
+   tests. The macro will print its argument to the console if the test is run with `-V` as an argument and
+   stay silent otherwise. Example: `STATUS("result: " << result)`.
 
 ### 5.4 Comparison macros
- * TEST EQUAL(a, b)[[BR]]
-   Check that a and b are equal (using an appropriate operator ==).
- * TEST NOT EQUAL(a, b)[[BR]]
-   Check that a and b are not equal (again, using an appropriate operator ==, not the operator !=). 
+ * `TEST_EQUAL(a, b)`
+
+   Check that a and b are equal (using an appropriate `operator ==`).
+ * `TEST_NOT_EQUAL(a, b)`
+
+   Check that a and b are not equal (again, using an appropriate `operator ==`, not the `operator !=`). 
    This is helpful, if you know what a method returns upon unsuccessful execution, e.g., if you want to make
-   sure it did not return a NULL pointer.
- * TEST REAL EQUAL(a, b)[[BR]]
-   PRECISION(delta)[[BR]]
-   The TEST REAL EQUAL(a, b) macro checks if a and b are equal within a defined tolerance
-   delta. The tolerance is defined via the PRECISION macro. a and b have to be convertible to
+   sure it did not return a `NULL` pointer.
+ * `TEST_REAL_EQUAL(a, b)`
+
+   `PRECISION(delta)`
+
+   The `TEST_REAL_EQUAL(a, b)` macro checks if a and b are equal within a defined tolerance
+   delta. The tolerance is defined via the `PRECISION` macro. a and b have to be convertible to
    double.
- * NEW TMPFILE(filename)[[BR]]
-   TEST FILE()[[BR]]
-   TEST FILE REGEX()[[BR]]
-   The NEW TMPFILE macro creates a new temporary filename, which is then assigned to filename.
+ * `NEW_TMPFILE(filename)`
+
+   `TEST_FILE()`
+
+   `TEST_FILE_REGEX()`
+
+   The `NEW_TMPFILE` macro creates a new temporary filename, which is then assigned to filename.
    Using these temporary filenames is recommended, as they are deleted after running the test (except if run in verbose mode). 
    After having written something to a file (e.g. while testing output methods), the contents of this file can be compared
-   to a template file using the TEST FILE and
-   TEST FILE REGEX macros.
- * TEST EXCEPTION(exception type, expression)[[BR]]
+   to a template file using the `TEST_FILE` and
+   `TEST_FILE_REGEX` macros.
+ * `TEST_EXCEPTION(exception type, expression)`
+
    Tests whether an expression throws the exception it is supposed to throw.
 
 ## 6. Exception handling
@@ -285,21 +291,19 @@ result in a call to abort thereby terminating the program while still giving the
 handle them graciously.
 
 ### 6.2 Creating and Using Exceptions
-All exceptions used in BALL are derived from GeneralException defined in COMMON/exception.h.
+All exceptions used in BALL are derived from `GeneralException` defined in `COMMON/exception.h`.
 A default constructor should not be implemented for these exceptions. Instead, the constructor of all 
 derived exceptions should have the following signature:
-{{{
-#!cpp
+```cpp
 AnyException(const char* file, unsigned long line);
-}}}
-Additional arguments are possible but should provide default values (see IndexOverflow for an example).
+```
+Additional arguments are possible but should provide default values (see `IndexOverflow` for an example).
 The throw directive for each exception should be of the form
-{{{
-#!cpp
+```cpp
 throw AnyException(__FILE__, __LINE__);
-}}}
-to simplify debugging. FILE and LINE are preprocessor macros filled in by the compiler. GeneralException 
-provides two methods (getFile and getLine) that allow the localization of the exception’s cause.
+```
+to simplify debugging. `FILE` and `LINE` are preprocessor macros filled in by the compiler. `GeneralException` 
+provides two methods (`getFile` and `getLine`) that allow the localization of the exception’s cause.
 
 ### 6.3 Catching Exceptions
 Exceptions can be caught in 3 ways in C++:
@@ -312,8 +316,7 @@ In some (rare) cases catching an exception by value is necessary. Please leave a
 Please: _never_ catch an exception by pointer unless you really really need to. Pointer tend to do more harm than good with
 exception handling.
 Summing up, catching an exception in BALL looks like this:
-{{{
-#!cpp
+```cpp
 try {
 ...
 } catch(Exception1& e) { //Catch an exception and call it e
@@ -323,7 +326,7 @@ try {
 } catch(...) { //Catch any exception
 ...
 }
-}}}
+```
 
 ### 6.4 Which Exceptions to Catch
 Often exceptions are members of a whole exception hierarchy, with a single "mother exception" at the root.
@@ -338,10 +341,9 @@ these undesired effects.
 ### 6.5 The throw Specifier
 Every function that can *guarantee* that within its context only certain exceptions can be thrown should explicitly specify 
 them using the *throw* specifier in the function declaration:
-{{{
-#!cpp
+```cpp
 void foo() throw(AnyException, FurtherException);
-}}}
+```
 
 Usually however using the throw specifier can be considered harmful for the following reasons:
     1. No compile time checks of the thrown exceptions are conducted, however code for runtime checks is added
