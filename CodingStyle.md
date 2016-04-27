@@ -302,7 +302,7 @@ The throw directive for each exception should be of the form
 ```cpp
 throw AnyException(__FILE__, __LINE__);
 ```
-to simplify debugging. `FILE` and `LINE` are preprocessor macros filled in by the compiler. `GeneralException` 
+to simplify debugging. `__FILE__` and `__LINE__` are preprocessor macros filled in by the compiler. `GeneralException` 
 provides two methods (`getFile` and `getLine`) that allow the localization of the exception’s cause.
 
 ### 6.3 Catching Exceptions
@@ -313,8 +313,7 @@ Exceptions can be caught in 3 ways in C++:
 
 In general an exception should be caught *by reference*, as this avoids the thrown exception to be copied.
 In some (rare) cases catching an exception by value is necessary. Please leave a short comment why this is the case.
-Please: _never_ catch an exception by pointer unless you really really need to. Pointer tend to do more harm than good with
-exception handling.
+Please: _never_ catch an exception by pointer unless you really really need to. Pointer tend to do more harm than good with exception handling.
 Summing up, catching an exception in BALL looks like this:
 ```cpp
 try {
@@ -349,9 +348,9 @@ Usually however using the throw specifier can be considered harmful for the foll
     1. No compile time checks of the thrown exceptions are conducted, however code for runtime checks is added
        to the compiled program. Thus one does not get any additional type safety, but only an increased overhead
        of the exception handling.
-    2. If another exception than the expected ones is thrown an instance of std::bad_exception is rethrown, which obfuscates
+    2. If another exception than the expected ones is thrown an instance of `std::bad_exception` is rethrown, which obfuscates
        the original exception. This can confuse custom exception handlers and generally makes debugging harder.
 
 Thus: If no absolute guarantee on the thrown exceptions can be made or if runtime is critical omit the throws specifier. This even
-holds for the empty throw specifier: _throw()_. Adding doxygen comments about the explicitly thrown exceptions is still required though.
+holds for the empty throw specifier: `throw()`. Adding doxygen comments about the explicitly thrown exceptions is still required though.
 
