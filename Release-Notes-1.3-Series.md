@@ -1,4 +1,5 @@
-## 05.02.2010 BALL 1.3.2 (Changes since BALL 1.3.1)
+## BALL 1.3.2 
+**Changes since BALL 1.3.1**
  - Buildsystem:
    * Fix some issues with CMake
  - Core:
@@ -7,7 +8,8 @@
  - Python:
    * Fix compilation with Sip 4.10
 
-## 15.01.2010 BALL 1.3.1 (Changes since BALL 1.3)
+## BALL 1.3.1 
+**Changes since BALL 1.3**
  - Buildsystem:
    * Added a CMake based buildsystem
    * Fixed autoconf to work with newer distros.
@@ -20,7 +22,8 @@
  - BALLView:
    * Minor fixes all over the place
 
-## 18.09.2009 BALL 1.3.0 (Changes since BALL 1.3 RC 1)
+## BALL 1.3.0 
+**Changes since BALL 1.3 RC 1**
  - Core:
    * Replaced gSoap with an own implementation due to licensing issues
    * Removed MD5Hash in favour of Qt's implementation
@@ -30,7 +33,8 @@
    * Prevent a crash in ResidueRotamer set
    * Fix POVRay export
    
-## 05.08.2009 BALL 1.3 RC 1 (Changes since BALL 1.3 beta 1)
+## BALL 1.3 RC 1 
+**Changes since BALL 1.3 beta 1**
  - Core:
    * Add a warning to the RNG::setup() routine if invalid seeds were specified
    * Better algorithm for determining fragment names (Now DNA bonds are reconstructed correctly in BALLView)
@@ -51,7 +55,8 @@
    * Small fixes to the Python bindings
    * Make the Python module compatible with SIP 4.8
 
-## 26.06.2009 BALL 1.3 beta 2 (Changes since BALL 1.3 beta 1)
+## BALL 1.3 beta 2 
+**Changes since BALL 1.3 beta 1**
  - Core:
    * Removed calls to exit()
    * Improvements to the plugin system
@@ -76,8 +81,8 @@
    * Much improved MacOS support
    * Improved the documentation (which is now available under: http://ball-docs.bioinf.uni-sb.de/V1.3-beta2/)
 
-## 09.04.2009 BALL 1.3 beta 1 (Changes since BALL 1.2)
-
+## BALL 1.3 beta 1 
+**Changes since BALL 1.2**
 This is the first public release of BALL 1.3. It offers several significant new features, many bugfixes and optimizations as well
 as code cleanup. Most notable changes include (not necessarily complete):
 
