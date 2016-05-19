@@ -1,5 +1,3 @@
-# Release Notes for BALL 1.4
-
 ## BALL 1.4.2 (Changes since BALL 1.4.1)
  - Buildsystem:
   * Fixed debug builds
