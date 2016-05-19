@@ -37,6 +37,7 @@
   * Python bindings for SDGenerator and SmilesParser
   * Fix the interfaces of MOL2File and XYZFile
   * Fix SIP warnings about deprecated annotations
+
 ## BALL 1.4.1
 **Changes since BALL 1.4.0**
  - Buildsystem:
