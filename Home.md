@@ -3,7 +3,7 @@ Furthermore developers can discuss and collect their ideas as well as look up in
 
 ## Get BALL
  * Download a [release](http://www.ball-project.org/Download)
- * Use the current [development code](https://github.com/BALL-Project/ball)
+ * Check out the [source code](https://github.com/BALL-Project/ball)
  * [Release Notes](Release Notes) for the BALL versions >= 1.3
 
 ## Documentation
