@@ -34,7 +34,7 @@
    * Fix POVRay export
    
 ## BALL 1.3 RC 1 
-**Changes since BALL 1.3 beta 1**
+**Changes since BALL 1.3 beta 2**
  - Core:
    * Add a warning to the RNG::setup() routine if invalid seeds were specified
    * Better algorithm for determining fragment names (Now DNA bonds are reconstructed correctly in BALLView)
