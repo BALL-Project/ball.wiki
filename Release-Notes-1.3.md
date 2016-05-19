@@ -1,5 +1,3 @@
-# Release Notes for BALL 1.3
-
 ## 05.02.2010 BALL 1.3.2 (Changes since BALL 1.3.1)
  - Buildsystem:
    * Fix some issues with CMake
