@@ -1,4 +1,5 @@
-## BALL 1.4.2 (Changes since BALL 1.4.1)
+## BALL 1.4.2
+**Changes since BALL 1.4.1**
  - Buildsystem:
   * Fixed debug builds
   * Bundle a python installer for Windows
@@ -36,7 +37,8 @@
   * Python bindings for SDGenerator and SmilesParser
   * Fix the interfaces of MOL2File and XYZFile
   * Fix SIP warnings about deprecated annotations
-## BALL 1.4.1 (Changes since BALL 1.4.0)
+## BALL 1.4.1
+**Changes since BALL 1.4.0**
  - Buildsystem:
   * Better detection of installed libsvm and ASIO
   * Improved Windows installer generation
@@ -79,7 +81,8 @@
   * Fixed orthographic projection mode not working on application startup
   * Updated PubChem downloader (work in progress)
 
-## BALL 1.4 (Changes since BALL 1.3.2)
+## BALL 1.4
+**Changes since BALL 1.3.2**
  - Buildsystem:
    * Removed the old autotools based build system
    * Many fixes to the new CMake based build system
