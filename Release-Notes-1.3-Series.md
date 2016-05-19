@@ -9,7 +9,7 @@
    * Fix compilation with Sip 4.10
 
 ## BALL 1.3.1 
-**Changes since BALL 1.3**
+**Changes since BALL 1.3.0**
  - Buildsystem:
    * Added a CMake based buildsystem
    * Fixed autoconf to work with newer distros.
