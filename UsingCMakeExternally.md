@@ -26,7 +26,7 @@ FIND_PACKAGE(BALL REQUIRED)
 INCLUDE_DIRECTORIES(${BALL_INCLUDE_DIRS})
 
 # Add required BALL compiler flags and definitions
-SET(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS}" "${BALL_CXX_FLAGS}")
+SET(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} ${BALL_CXX_FLAGS}")
 ADD_DEFINITIONS("${BALL_COMPILE_DEFINITIONS}")
 
 # Tell cmake to generate an executable called example that depends
