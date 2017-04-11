@@ -1,15 +1,19 @@
-# Using CMake for external programs
+# Using BALL in external CMake projects
 
-Recent versions of BALL (> 1.3.2) use the CMake build system. When BALL is compiled, it generates files telling CMake how to link against it.
-If you also want your external programs to use CMake this guide is for you.
+BALL uses the CMake build system and creates required project configuration files. 
+Thus, you can a BALL in other CMake based projects. An example is shown here, 
+which creates an executable _example_ from example.cpp and links against BALL.
 
-1.First of all you need to create a file CMakeLists.txt with the following content:
+
+1. Create a CMakeLists.txt project file in the location where your source file(s) are located with the following content:
+
+
 ``` cmake
 #The name of the project to build
 PROJECT(BALL_EXAMPLE)
 
-# We currently require at least version 2.6 of cmake
-CMAKE_MINIMUM_REQUIRED(VERSION 2.6)
+# We currently require at least version 3.1 of CMake
+CMAKE_MINIMUM_REQUIRED(VERSION 3.1)
 
 # The path to the BALLConfig.cmake file. Usually located
 # in the build directory of your BALL installation
@@ -20,7 +24,7 @@ FIND_PACKAGE(BALL REQUIRED)
 
 # Set BALL specific includes and compilerflags
 INCLUDE_DIRECTORIES(${BALL_INCLUDE_DIRS})
-ADD_DEFINITIONS(${BALL_ADDCXX_FLAGS} ${BALL_DEFINITIONS})
+ADD_DEFINITIONS(${BALL_ADDCXX_FLAGS})
 
 # Tell cmake to generate an executable called example that depends
 # on the file example.cpp
@@ -29,11 +33,18 @@ ADD_EXECUTABLE(example example.cpp)
 # Link example against BALL
 TARGET_LINK_LIBRARIES(example BALL)
 ```
- and place it in the directory where your project sources (e.g. example.cpp) are located.
 
-1.Create a directory named _build_
-1.Change to this directory and type
+2. Create a directory named _build_
+3. Change to this directory
+4. Configure the project (if you use the ball_contrib package you have to specify the path to its installation directory):
+
 ```
-cmake .. && make
+$ cmake .. -DCMAKE_PREFIX_PATH=<ball_contrib_build_dir>/install
 ```
-1.You are done ;-)
+
+5. Build the project
+```
+$ make 
+```
+
+You are done ;-)
