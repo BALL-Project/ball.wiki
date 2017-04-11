@@ -24,7 +24,8 @@ FIND_PACKAGE(BALL REQUIRED)
 
 # Set BALL specific includes and compilerflags
 INCLUDE_DIRECTORIES(${BALL_INCLUDE_DIRS})
-ADD_DEFINITIONS(${BALL_ADDCXX_FLAGS})
+SET(CMAKE_CXX_FLAGS ${CMAKE_CXX_FLAGS} ${BALL_CXX_FLAGS})
+ADD_DEFINITIONS(${BALL_COMPILE_DEFINITIONS})
 
 # Tell cmake to generate an executable called example that depends
 # on the file example.cpp
