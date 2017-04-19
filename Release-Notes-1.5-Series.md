@@ -20,5 +20,11 @@
   * **Moved from Qt4 to Qt5**. Minimum required version 5.6
   * Moved from Qt WebKit to WebEngine
 
+- BALL Packages:
+  * Drag'n'Drop installer for macOS
+
 - BALLaxy:
   * CMake based build and configuration of BALLaxy
+
+- Removed Components
+  * QuEASY
