@@ -32,7 +32,7 @@
   * BALLaxy (https://doi.org/10.1093/bioinformatics/btu574)
   * 2D fingerprint similarity methods (https://doi.org/10.1021/ci500150t) 
 
-- BALL Packages:
+- Packaging:
   * Drag'n'Drop installer for macOS
 
 - Removed Components
