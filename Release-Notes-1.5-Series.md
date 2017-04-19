@@ -24,7 +24,8 @@
   * Moved from Qt WebKit to WebEngine
   * Various fixes in Plugin handling
   * Feature: 2D fingerprint similarity methods
-
+  * Feature: support for common tool description (CTD) command-line tools
+ 
 - BALL Packages:
   * Drag'n'Drop installer for macOS
 
