@@ -15,13 +15,13 @@
   * Raised minimum required CMake version to 3.1.x
   * Cleanup of unused and outdated CMake code
   * Switch to modern CMake approaches, e.g. auto-generated BALL package configuration files
+  * CMake option to switch from LGPL to GPL
 
 - Core:
   * **Moved from Qt4 to Qt5**. Minimum required version 5.6
   * Moved from Qt WebKit to WebEngine
 
 - BALL Packages:
-  * CMake option to switch from LGPL to GPL
   * Drag'n'Drop installer for macOS
 
 - BALLaxy:
