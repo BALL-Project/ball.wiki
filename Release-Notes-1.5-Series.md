@@ -23,6 +23,7 @@
   * **Moved from Qt4 to Qt5**. Minimum required version 5.6
   * Moved from Qt WebKit to WebEngine
   * Various fixes in Plugin handling
+  * XML3D support
 
 - Features: 
   * CADDSuite and support for common tool description (CTD) command-line tools (https://dx.doi.org/10.1186%2F1758-2946-4-S1-O2)
