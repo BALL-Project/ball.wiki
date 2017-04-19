@@ -21,6 +21,7 @@
   * Moved from Qt WebKit to WebEngine
 
 - BALL Packages:
+  * CMake option to switch from LGPL to GPL
   * Drag'n'Drop installer for macOS
 
 - BALLaxy:
