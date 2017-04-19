@@ -17,7 +17,7 @@
   * Switch to modern CMake approaches, e.g. auto-generated BALL package configuration files
 
 - Core:
-  * Moved from Qt4 to Qt5. Minimum required version 5.6
+  * **Moved from Qt4 to Qt5**. Minimum required version 5.6
   * Moved from Qt WebKit to WebEngine
 
 - BALLaxy:
