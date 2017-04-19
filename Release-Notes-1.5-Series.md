@@ -2,11 +2,23 @@
 **Changes since BALL 1.4.2**
 - Infrastructure:
   * New source code repositories for BALL and ball_contrib at GitHub: https://www.github.com/BALL-Project
-  * TRAC Bug tracker moved to GitHub Issues
-  * TRAC Wiki moved to GitHub wiki 
-  * New BALL website: http://www.ball-project.org
-- Contrib (ball_contrib):
-  * New ball_contrib entirely based on CMake
-  * A single contrib for all platforms 
+  * Bug tracker moved to GitHub Issues
+  * Wiki moved to GitHub wiki 
+  * BALL website major update: http://www.ball-project.org
+  * Build archive and Jenkins CI server: https://abibuilder.informatik.uni-tuebingen.de
+
+- BALL contrib:
+  * Major update moving to CMake external project: https://www.github.com/BALL-Project/ball_contrib
+  * Thus, a single contrib for all platforms 
+
 - Buildsystem:
-  * todo
+  * Raised minimum required CMake version to 3.1.x
+  * Cleanup of unused and outdated CMake code
+  * Switch to modern CMake approaches, e.g. auto-generated BALL package configuration files
+
+- Core:
+  * Moved from Qt4 to Qt5. Minimum required version 5.6
+  * Moved from Qt WebKit to WebEngine
+
+- BALLaxy:
+  * CMake based build and configuration of BALLaxy
