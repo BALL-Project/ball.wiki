@@ -23,10 +23,12 @@
   * **Moved from Qt4 to Qt5**. Minimum required version 5.6
   * Moved from Qt WebKit to WebEngine
   * Various fixes in Plugin handling
-  * Feature: CADDSuite and support for common tool description (CTD) command-line tools (https://dx.doi.org/10.1186%2F1758-2946-4-S1-O2)
-  * Feature: PresentaBALL (https://doi.org/10.1109/BioVis.2013.6664344)
-  * Feature: BALLaxy (https://doi.org/10.1093/bioinformatics/btu574)
-  * Feature: 2D fingerprint similarity methods (https://doi.org/10.1021/ci500150t) 
+
+- Features: 
+  * CADDSuite and support for common tool description (CTD) command-line tools (https://dx.doi.org/10.1186%2F1758-2946-4-S1-O2)
+  * PresentaBALL (https://doi.org/10.1109/BioVis.2013.6664344)
+  * BALLaxy (https://doi.org/10.1093/bioinformatics/btu574)
+  * 2D fingerprint similarity methods (https://doi.org/10.1021/ci500150t) 
 
 - BALL Packages:
   * Drag'n'Drop installer for macOS
