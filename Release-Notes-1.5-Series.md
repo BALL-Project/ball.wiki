@@ -16,6 +16,8 @@
   * Cleanup of unused and outdated CMake code
   * Switch to modern CMake approaches, e.g. auto-generated BALL package configuration files
   * CMake option to switch from LGPL to GPL
+  * Removed redundant CMake modules shipped with BALL
+  * Removed redundant files from the build system
 
 - Core:
   * **Moved from Qt4 to Qt5**. Minimum required version 5.6
