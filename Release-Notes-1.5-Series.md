@@ -28,3 +28,5 @@
 
 - Removed Components
   * QuEASY
+  * PyBALL
+  * DB support
