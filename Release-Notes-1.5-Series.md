@@ -24,6 +24,7 @@
   * Moved from Qt WebKit to WebEngine
   * Various fixes in Plugin handling
   * XML3D support
+  * MOPAC initial file format support
 
 - Features: 
   * CADDSuite and support for common tool description (CTD) command-line tools (https://dx.doi.org/10.1186%2F1758-2946-4-S1-O2)
