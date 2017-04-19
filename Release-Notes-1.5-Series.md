@@ -20,6 +20,7 @@
 - Core:
   * **Moved from Qt4 to Qt5**. Minimum required version 5.6
   * Moved from Qt WebKit to WebEngine
+  * Various fixes in Plugin handling
 
 - BALL Packages:
   * Drag'n'Drop installer for macOS
