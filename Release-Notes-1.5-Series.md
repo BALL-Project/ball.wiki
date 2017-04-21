@@ -31,6 +31,7 @@
   * PresentaBALL (https://doi.org/10.1109/BioVis.2013.6664344)
   * BALLaxy (https://doi.org/10.1093/bioinformatics/btu574)
   * 2D fingerprint similarity methods (https://doi.org/10.1021/ci500150t) 
+  * RTFact real time ray tracing available for Windows
 
 - Packaging:
   * Drag'n'Drop installer for macOS
