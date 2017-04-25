@@ -17,7 +17,7 @@ for (; +resit ; ++resit)
 }
 ```
 
-*Note* that `+resit`  equals  `resit != S.endAtom()` !
+*Note* that `+resit`  equals  `resit != S.endResidue()` !
 
 ## python
 ```python
