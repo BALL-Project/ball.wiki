@@ -16,7 +16,7 @@ for (; +ch_it; ++ch_it)
 ```
 
 
-*Note*, that `+ch_it` equals  `ch_it != S.endAtom()` !
+*Note*, that `+ch_it` equals  `ch_it != S.endChain()` !
 
 *Note also*: Never try to add or remove atoms or chains from the System while iterating over it! Your program will crash!
 
