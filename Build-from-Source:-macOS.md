@@ -35,9 +35,18 @@ Currently, the following tests may fail. _Please don't report this in our issue 
  * AmberFF_test
  * AssigneBondOrderProcessor_test2 
 
-## Troubleshooting
- * CMake cannot find dependencies like boost, eigen3, qt5, fftw, sip, tbb, or openbabel?
+---
+# Troubleshooting
+
+## CMake problems
+ * CMake cannot find dependencies like flex, bison, boost, eigen3, qt5, fftw, sip, tbb, or openbabel?
      1. _Make sure your ball_contrib build was successful_.
      2. _Make sure you have specified the CMake command line variable BALL_CONTRIB_PATH correctly_.
+
+## Build problems
  * BALL build breaks with linker errors concerning boost
      1. _Check if you have conflicting boost versions installed_.
+
+## Runtime problems
+ * Dynamic libraries not found?
+    1. _Make sure you set the environment variables correctly._
