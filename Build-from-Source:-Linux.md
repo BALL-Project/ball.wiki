@@ -40,9 +40,9 @@ Currently, the following tests may fail. _Please don't report this in our issue 
 
 ## BALL_contrib problems
  * If CMake or the build fails have a look at official packages we install on our Linux build servers.
-    * _Ubuntu 14.04: [link](https://abibuilder.informatik.uni-tuebingen.de/archive/contrib/os_support/ubuntu_1604/dependencies_ball.sh)_
-    * _Ubuntu 14.04: [link](https://abibuilder.informatik.uni-tuebingen.de/archive/contrib/os_support/ubuntu_1404/dependencies_ball.sh)_
-    * _Centos 7: [link](https://abibuilder.informatik.uni-tuebingen.de/archive/contrib/os_support/centos_7/dependencies_ball.sh)_
+    * _Ubuntu 14.04: [dependencies_ball.sh](https://abibuilder.informatik.uni-tuebingen.de/archive/contrib/os_support/ubuntu_1604/dependencies_ball.sh)_
+    * _Ubuntu 14.04: [dependencies_ball.sh](https://abibuilder.informatik.uni-tuebingen.de/archive/contrib/os_support/ubuntu_1404/dependencies_ball.sh)_
+    * _Centos 7: [dependencies_ball.sh](https://abibuilder.informatik.uni-tuebingen.de/archive/contrib/os_support/centos_7/dependencies_ball.sh)_
 
 ## CMake problems
  * CMake cannot find dependencies like boost, eigen3, qt5, fftw, sip, tbb, or openbabel?
