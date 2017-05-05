@@ -1,4 +1,4 @@
-# Navigation
+## Navigation
 
 ### Getting Started
 * [Get BALL](https://github.com/BALL-Project/ball/wiki/Getting-Started)
