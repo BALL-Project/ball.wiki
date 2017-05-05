@@ -14,7 +14,7 @@ Furthermore developers can discuss and collect their ideas as well as look up in
  * Learn about the [python interface](https://github.com/BALL-Project/ball/wiki/BALLPythonScripting)
  * Learn more about BALL tools [ballaxy](https://github.com/BALL-Project/ball/wiki/ballaxy) and [CADDSuite](https://github.com/BALL-Project/ball/wiki/CADDSuite)
  * Common issues and questions can be found in the [[FAQ]]
- * [BALL API documentation](https://ball-project.github.io/doc/nightly/)
+ * [BALL API documentation](https://abibuilder.informatik.uni-tuebingen.de/archive/ball/doc)
  * [Release Notes](Release-Notes) for the BALL versions >= 1.3
 
 ## For Developers
