@@ -9,6 +9,10 @@
  * _BALL build breaks with linker errors concerning boost._
      * Check if you have conflicting boost versions installed.
 
+### Runtime problems
+ * _Dynamic libraries not found?_
+    * Make sure you set the environment variables correctly.
+
 # Linux
 
 ### BALL_contrib problems
@@ -17,16 +21,8 @@
     * Ubuntu 14.04: [dependencies_ball.sh](https://abibuilder.informatik.uni-tuebingen.de/archive/contrib/os_support/ubuntu_1404/dependencies_ball.sh)
     * Centos 7: [dependencies_ball.sh](https://abibuilder.informatik.uni-tuebingen.de/archive/contrib/os_support/centos_7/dependencies_ball.sh)
 
-### Runtime problems
- * _Dynamic libraries not found?_
-    * Make sure you set the environment variables correctly.
-
 
 # macOS
-
-### Runtime problems
- * _Dynamic libraries not found?_
-     * Make sure you set the environment variables correctly ([link](https://github.com/BALL-Project/ball/wiki/Build-from-Source:-macOS#setup-environment)).
 
 
 # Windows
