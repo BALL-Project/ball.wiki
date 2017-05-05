@@ -22,6 +22,10 @@ Furthermore developers can discuss and collect their ideas as well as look up in
  * [Release Notes](Release-Notes) for the BALL versions >= 1.3
 
 ## Build from Source
+Here you can find detailed instructions on how to clone, configure, build, and use ball_contrib and BALL.  
+You will also find a subsection **Troubleshooting** where we collect relevant issues that are not specific
+to BALL.
+
   * Linux: [link](https://github.com/BALL-Project/ball/wiki/Build-from-Source:-Linux)
   * macOS: [link](https://github.com/BALL-Project/ball/wiki/Build-from-Source:-macOS)
   * Windows: [link](https://github.com/BALL-Project/ball/wiki/Build-from-Source:-Windows)
