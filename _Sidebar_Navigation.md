@@ -1,6 +1,6 @@
 ### Getting Started
 * [Get BALL](https://github.com/BALL-Project/ball/wiki/Getting-Started)
-* [Build Instructions]
+* [[Build Instructions]]
 * [How to Cite](https://github.com/BALL-Project/ball/wiki/FAQ#how-to-cite-ball)
 
 ### Help
