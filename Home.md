@@ -20,10 +20,10 @@ Furthermore developers can discuss and collect their ideas as well as look up in
  * [Release Notes](Release-Notes) for the BALL versions >= 1.3
 
 ## For Developers
- * [Coding Style](CodingStyle)
- * [The current state of the Python bindings](PythonBindingState)
- * [Discussion Pages](DiscussionPages)
- * [BALL third-party dependencies](DependentPackagesPackages)
- * [Setting up a development environment](DevelopmentEnvironment)
- * [BALL Hacking Guide](BALLHackingGuide)
- * [Reporting bugs](BugReporting)
+ * [Coding Style](BALL-Coding-Style)
+ * [The current state of the Python bindings](Python-Binding-State)
+ * [Discussion Pages](Discussion-Pages)
+ * [Third-party dependencies](Third-Party-Dependencies)
+ * [Setting up a development environment](BALL-Development-Environment)
+ * [Hacking Guide](BALL-Hacking-Guide)
+ * [Reporting bugs](Bug-Reporting)
