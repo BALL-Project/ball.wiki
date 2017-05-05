@@ -8,8 +8,11 @@ Furthermore developers can discuss and collect their ideas as well as look up in
    If you are a developer and want to build ball from source this is your link.
 
 ## Contact and Support
+Do you have questions about BALL, BALLView, the contrib, or plan to participate actively?  
  * Mailing list for **end-users**: [link](https://groups.google.com/forum/#!forum/ball-user-list)
+   General purpose mailing list for discussions and general questions.
  * Mailing list for **developers**: [link](https://groups.google.com/forum/#!forum/ball-developer-list)
+  If you plan to participate in BALL development this is your mailing list.
 
 ## Documentation
  * Get help on how to [get started](https://github.com/BALL-Project/ball/wiki/GettingStarted)
@@ -36,12 +39,3 @@ to BALL.
  * [Coding Style](CodingStyle)
  * [The current state of the Python bindings](PythonBindingState)
  * The new [ballaxy web server](https://ballaxy.bioinf.uni-sb.de/)
-
-## Mailing Lists
-Do you have questions about BALL? Have you written patches that fix bugs or add new features? Then the right place for
-you are the mailing lists:
-
- * [BALL Discussion](https://groups.google.com/forum/#!forum/ball-user-list)     
-   A general purpose mailing list for discussions and general questions for all BALL/BALLView users.
- * [BALL Developer](https://groups.google.com/forum/#!forum/ball-developer-list)     
-   Use this list if you want to submit patches or plan to participate in the development of BALL.
