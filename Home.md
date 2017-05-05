@@ -22,7 +22,7 @@ Furthermore developers can discuss and collect their ideas as well as look up in
  * [Release Notes](Release-Notes) for the BALL versions >= 1.3
 
 ## Build from Source
-  * Linux: [link](Build-from-Source:-Linux)
+  * Linux: [link](https://github.com/BALL-Project/ball/wiki/Build-from-Source:-Linux)
   * macOS: [link](build_macos)
   * Windows: [link](build_win)
 
