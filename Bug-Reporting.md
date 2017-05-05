@@ -1,5 +1,3 @@
-### Reporting Bugs
-
 The impossible happend: You found a defect in BALL.
 As you want to help the BALL developers or simply want to get this damn thing fixed you decide to report this issue.
 
