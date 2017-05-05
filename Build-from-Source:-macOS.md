@@ -38,6 +38,10 @@ Currently, the following tests may fail. _Please don't report this in our issue 
 ---
 # Troubleshooting
 
+## BALL_contrib problems
+ * If CMake or the build fails.
+    * Check for XCode or another compatible compiler.
+
 ## CMake problems
  * CMake cannot find dependencies like boost, eigen3, qt5, fftw, sip, tbb, or openbabel?
      1. _Make sure your ball_contrib build was successful_.
