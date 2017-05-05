@@ -6,6 +6,8 @@
 * Visual Studio >= 2013
 
 ## Build ball_contrib
+For more detailed information please also look [here](https://github.com/BALL-Project/ball_contrib).  
+
     git clone https://github.com/BALL-Project/ball_contrib.git
     cd ball_contrib
     md build
