@@ -1,6 +1,5 @@
 Build instructions for BALL from source code including the ball_contrib package.
 
-
 ## Prerequisites
 * Git
 * CMake >= 3.1.x
