@@ -25,7 +25,7 @@ Do you have questions about BALL, BALLView, the contrib, or plan to participate 
  * [Release Notes](Release-Notes) for the BALL versions >= 1.3
 
 ## Build from Source
-Here you can find detailed instructions on how to clone, configure, build, and use ball_contrib and BALL.  
+Here you can find detailed instructions on how to clone, configure, build, and use ball_contrib and BALL.
 You will also find a subsection **Troubleshooting** where we collect relevant issues that are not specific
 to BALL.
 
