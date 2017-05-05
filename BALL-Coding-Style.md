@@ -1,5 +1,3 @@
-# BALL Coding Style
-
 ## 1 General
 
 ### 1.1 Formatting
