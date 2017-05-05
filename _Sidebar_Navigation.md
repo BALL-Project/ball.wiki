@@ -3,6 +3,7 @@
 * Cite [BALLView](https://github.com/BALL-Project/ball/wiki/FAQ#how-to-cite-ballview)
 ### Help
 * [[Tutorials]]
+* [Contact and Support](https://github.com/BALL-Project/ball/wiki/Contact-and-Support)
 * [[FAQ]]
 ### Build Instructions
 * [Linux](https://github.com/BALL-Project/ball/wiki/Build-from-Source:-Linux)
