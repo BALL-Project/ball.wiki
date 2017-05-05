@@ -10,6 +10,7 @@
     cd build
     cmake ..
     make  
+
     // Get a coffee and be patient, this can take hours ...
 
 ## Build BALL
@@ -21,12 +22,12 @@
     make
 
 ## Setup Environment
-    export BALL_DATA_PATH=<path_to_ball_dir>/data
+    export BALL_DATA_PATH=<path_to_ball>/data
     export DYLD_LIBRARY_PATH =<path_to_ball_contrib>/build/install/lib:$DYLD_LIBRARY_PATH
     export PYTHONPATH=<path_to_ball>/build/lib:$PYTHONPATH
 
 ## Optional: Build and Run Unit Tests
-    cd <path_to_ball_build>
+    cd <path_to_ball>/build
     make build_tests
     ctest
 
