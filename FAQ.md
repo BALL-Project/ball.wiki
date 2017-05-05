@@ -1,6 +1,6 @@
 ## Content
 * General
-  * [Does BALL compile on platform X/with compiler Y?](#11-platforms)
+  * [Does BALL compile on platform X with compiler Y?](#11-platforms)
   * [My BALL program crashes with the error: "File XYZ not found!"](#12-environmentvariables)
 * BALL Library
   * [How to cite BALL?](#21-citing-ball)
@@ -31,13 +31,14 @@
 ## Questions and Answers
 
 ### 1.1. Platforms
-_Does BALL compile on platform X/with compiler Y?_
+_Does BALL compile on platform X with compiler Y?_
 
-BALL 1.4 has been successfully built and tested on the following platforms: 
- * Linux/x86_64 2.x using g++ 4.6/4.7 and clang 3.1
- * Microsoft Windows Vista and Server 2008 using Microsoft Visual Studio .NET 2010
- * MacOS 10.6/10.7
-It should run on a number of additional platforms without too many problems, although these platforms have not been tested by us.
+BALL 1.5 has been successfully built and tested on the following platforms: 
+ * Linux/x86_64 2.x using g++ >= 4.8
+ * Microsoft Windows 10 Microsoft Visual Studio >= 2013
+ * MacOS >= 10.11 using XCode 8.x
+ * It should run on a number of additional platforms without too many problems,  
+   although these platforms have not been tested by us.
 
 ### 1.2. EnvironmentVariables
 _My BALL program crashes with the error: "File XYZ not found!"_
