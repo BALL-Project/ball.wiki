@@ -21,3 +21,5 @@ Build instructions for BALL from source code including the ball_contrib package.
     cd build
     cmake .. -DBALL_CONTRIB_PATH=<path_to_ball_contrib>/build/install
     make
+    // Optional: build unit tests
+    make build_tests
