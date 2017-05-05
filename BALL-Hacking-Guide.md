@@ -1,4 +1,3 @@
-# The BALL Hacking Guide
 BALL is a huge library, that has its own rules, tricks, quirks, and oddities. This page tries to give some pointers on how to add new features into BALL.
 
 ## Directory Structure
