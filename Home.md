@@ -18,14 +18,6 @@ Furthermore developers can discuss and collect their ideas as well as look up in
  * BALL API documentation: [link](https://abibuilder.informatik.uni-tuebingen.de/archive/ball/doc)
  * [Release Notes](Release-Notes) for the BALL versions >= 1.3
 
-## Build from Source
-Here you can find detailed instructions for major operating systems on how to clone, configure, build, and use ball_contrib and BALL. You will also find a subsection **Troubleshooting** where we collect relevant issues that are not specific
-to BALL.
-
-  * [Linux](https://github.com/BALL-Project/ball/wiki/Build-from-Source:-Linux)
-  * [macOS](https://github.com/BALL-Project/ball/wiki/Build-from-Source:-macOS)
-  * [Windows](https://github.com/BALL-Project/ball/wiki/Build-from-Source:-Windows)
-
 ## For Developers
  * [Discussion Pages](DiscussionPages)
  * [Report an issue](https://github.com/BALL-Project/ball/issues)
