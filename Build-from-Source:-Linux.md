@@ -13,3 +13,11 @@ Build instructions for BALL from source code including the ball_contrib package.
     cmake ..
     make
     // get a coffee and be patient, this can take hours ...
+
+## Build BALL
+    git clone https://github.com/BALL-Project/ball.git
+    cd ball
+    mkdir build
+    cd build
+    cmake .. -DBALL_CONTRIB_PATH=<path_to_ball_contrib>/build/install
+    make
