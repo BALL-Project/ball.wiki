@@ -19,8 +19,7 @@ Furthermore developers can discuss and collect their ideas as well as look up in
  * [Release Notes](Release-Notes) for the BALL versions >= 1.3
 
 ## For Developers
- * [Discussion Pages](DiscussionPages)
- * [Report an issue](https://github.com/BALL-Project/ball/issues)
  * [Coding Style](CodingStyle)
  * [The current state of the Python bindings](PythonBindingState)
+ * [Discussion Pages](DiscussionPages)
  * The new [ballaxy web server](https://ballaxy.bioinf.uni-sb.de/)
