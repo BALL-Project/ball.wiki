@@ -23,8 +23,8 @@ Furthermore developers can discuss and collect their ideas as well as look up in
 
 ## Build from Source
   * Linux: [link](https://github.com/BALL-Project/ball/wiki/Build-from-Source:-Linux)
-  * macOS: [link](build_macos)
-  * Windows: [link](build_win)
+  * macOS: [link](https://github.com/BALL-Project/ball/wiki/Build-from-Source:-macOS)
+  * Windows: [link](https://github.com/BALL-Project/ball/wiki/Build-from-Source:-Windows)
 
 ## For Developers
  * [Discussion Pages](DiscussionPages)
