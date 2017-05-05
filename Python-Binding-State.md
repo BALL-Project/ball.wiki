@@ -1,5 +1,3 @@
-# State of the Python bindings
-
 This page collects issues of the Python bindings, like untranslated functions, classes, etc.
 
 ## Untranslated Functions and Classes
