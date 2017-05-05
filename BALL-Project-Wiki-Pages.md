@@ -4,7 +4,6 @@ Furthermore developers can discuss and collect their ideas as well as look up in
 ## Get BALL
  * Download a [release](http://www.ball-project.org/Download)
  * Check out the [source code](https://github.com/BALL-Project/ball)
- * [Release Notes](Release-Notes) for the BALL versions >= 1.3
 
 ## Documentation
  * Get help on how to [get started](https://github.com/BALL-Project/ball/wiki/GettingStarted)
@@ -14,6 +13,7 @@ Furthermore developers can discuss and collect their ideas as well as look up in
  * Learn more about BALL tools [ballaxy](https://github.com/BALL-Project/ball/wiki/ballaxy) and [CADDSuite](https://github.com/BALL-Project/ball/wiki/CADDSuite)
  * Common issues and questions can be found in the [[FAQ]]
  * [BALL API documentation](https://ball-project.github.io/doc/nightly/)
+ * [Release Notes](Release-Notes) for the BALL versions >= 1.3
 
 ## For Developers
  * [Discussion Pages](DiscussionPages)
