@@ -11,7 +11,6 @@ Furthermore developers can discuss and collect their ideas as well as look up in
  * Mailing list for **end-users**: [link](https://groups.google.com/forum/#!forum/ball-user-list)
  * Mailing list for **developers**: [link](https://groups.google.com/forum/#!forum/ball-developer-list)
 
-
 ## Documentation
  * Get help on how to [get started](https://github.com/BALL-Project/ball/wiki/GettingStarted)
  * Seek advice in the [[Tutorials]] (BALL coding, BALLView, python coding)
@@ -21,6 +20,11 @@ Furthermore developers can discuss and collect their ideas as well as look up in
  * Common issues and questions can be found in the [[FAQ]]
  * BALL API documentation: [link](https://abibuilder.informatik.uni-tuebingen.de/archive/ball/doc)
  * [Release Notes](Release-Notes) for the BALL versions >= 1.3
+
+## Build from Source
+  * Linux: [link](build_linux)
+  * macOS: [link](build_macos)
+  * Windows: [link](build_win)
 
 ## For Developers
  * [Discussion Pages](DiscussionPages)
