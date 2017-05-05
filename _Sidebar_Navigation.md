@@ -4,6 +4,7 @@
 
 ### Help
 * [[Tutorials]]
+* [[Documentation]]
 * [Contact and Support](https://github.com/BALL-Project/ball/wiki/Contact-and-Support)
 * [[FAQ]]
 
