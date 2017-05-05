@@ -2,6 +2,7 @@
 * Cite [BALL](https://github.com/BALL-Project/ball/wiki/FAQ#how-to-cite-ball)
 * Cite [BALLView](https://github.com/BALL-Project/ball/wiki/FAQ#how-to-cite-ballview)
 ### Help
+* [[Tutorials]]
 * [[FAQ]]
 ### Build Instructions
 * [Linux](https://github.com/BALL-Project/ball/wiki/Build-from-Source:-Linux)
