@@ -2,10 +2,10 @@ Welcome to the BALL Wiki! This site offers tutorials and explanations centered a
 Furthermore developers can discuss and collect their ideas as well as look up information on coding practices and interfaces.
 
 ## Get BALL
- * Release archive: [link](https://abibuilder.informatik.uni-tuebingen.de/archive/ball/BALL/stable)  
-   If you are an end-user searching for binary packages this is your link.
- * Source code:     [link](https://github.com/BALL-Project/ball)  
-   If you are a developer and want to build ball from source this is your link.
+ * **Release archive**  
+   If you are an end-user searching for binary packages this is your [link](https://abibuilder.informatik.uni-tuebingen.de/archive/ball/BALL/stable)  .
+ * **Source code**  
+   If you are a developer and want to build ball from source this is your [link](https://github.com/BALL-Project/ball) .
 
 ## Contact and Support
 Do you have questions about BALL, BALLView, the contrib, or plan to participate actively?
