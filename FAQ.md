@@ -41,12 +41,10 @@ BALL 1.5 has been successfully built and tested on the following platforms:
    although these platforms have not been tested by us.
 
 ### 1.2. EnvironmentVariables
-_My BALL program crashes with the error: "File XYZ not found!"_
-Most likely the environment variable BALL_DATA_PATH is not set correctly. The data path is where auxiliary files such as force field
-parameters are stored. Under Unix/Bash you can specify the variable as follows:
-{{{
-   export BALL_DATA_PATH=/path/to/BALL/data
-}}}
+_My BALL program crashes with the error: "File XYZ not found!"_  
+
+Most likely the environment variable BALL_DATA_PATH is not set correctly.  
+Under Unix/Bash you can specify the variable as follows: ```export BALL_DATA_PATH=/path/to/BALL/data```  
 Under Windows you must edit the environment variables under the System Properties.
 
 ### 2.1. Citing BALL
