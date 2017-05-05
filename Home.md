@@ -9,13 +9,6 @@ Furthermore developers can discuss and collect their ideas as well as look up in
  * **Source code**  
    If you are a developer and want to build ball from source this is your [link](https://github.com/BALL-Project/ball) .
 
-## Contact and Support
-Do you have questions about BALL, BALLView, the contrib, or plan to participate actively?
- * Mailing list for **end users**: [link](https://groups.google.com/forum/#!forum/ball-user-list)  
-   General purpose mailing list for discussions and general questions.
- * Mailing list for **developers**: [link](https://groups.google.com/forum/#!forum/ball-developer-list)  
-  If you plan to participate in BALL development this is your mailing list.
- * Or have a look in our [[FAQ]]s
 ## Documentation
  * Get help on how to [get started](https://github.com/BALL-Project/ball/wiki/GettingStarted)
  * Seek advice in the [[Tutorials]] (BALL coding, BALLView, python coding)
