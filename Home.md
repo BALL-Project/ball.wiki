@@ -6,6 +6,7 @@ We provide information on:
 * How to get BALL
 * How to install BALL
 * How to build BALL from source
+* How to use BALL
 * How to get started developing (with) BALL
 * Links to online documentation
 * Helpful tutorials
