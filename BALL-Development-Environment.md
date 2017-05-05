@@ -1,5 +1,3 @@
-# Setting up a Development Environment
-
 **Note: As of version 1.3.1 BALL features a [CMake](http://cmake.org) based build system. For building older versions under a Unix like system refer to
 DevelopmentEnvironmentAutotools.**
 
