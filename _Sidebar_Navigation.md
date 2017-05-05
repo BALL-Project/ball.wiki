@@ -11,5 +11,5 @@
 * [[FAQ]]
 
 ### For Developers
-* [[Getting Started]]
+* [Getting Started](https://github.com/BALL-Project/ball/wiki/Developer-Getting-Started)
 * [[Conventions]]
