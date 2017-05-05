@@ -13,6 +13,7 @@ Furthermore developers can discuss and collect their ideas as well as look up in
  * Get help on how to [get started](https://github.com/BALL-Project/ball/wiki/GettingStarted)
  * Seek advice in the [[Tutorials]] (BALL coding, BALLView, python coding)
  * Browse the [Code Library](CodeLibrary) (C++ and python)
+ * The new [ballaxy web server](https://ballaxy.bioinf.uni-sb.de/)
  * Learn about the [python interface](https://github.com/BALL-Project/ball/wiki/BALLPythonScripting)
  * Learn more about BALL tools [ballaxy](https://github.com/BALL-Project/ball/wiki/ballaxy) and [CADDSuite](https://github.com/BALL-Project/ball/wiki/CADDSuite)
  * BALL API documentation: [link](https://abibuilder.informatik.uni-tuebingen.de/archive/ball/doc)
@@ -22,4 +23,3 @@ Furthermore developers can discuss and collect their ideas as well as look up in
  * [Coding Style](CodingStyle)
  * [The current state of the Python bindings](PythonBindingState)
  * [Discussion Pages](DiscussionPages)
- * The new [ballaxy web server](https://ballaxy.bioinf.uni-sb.de/)
