@@ -8,7 +8,7 @@ We provide information on:
 * How to install BALL
 * How to build BALL
 * How to use BALL
-* How to cite BALL ;)
+* How to cite BALL ; )
 * How to get started developing (with) BALL
 * Links to online documentation
 * Helpful tutorials
