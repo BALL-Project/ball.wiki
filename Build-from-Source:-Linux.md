@@ -1,7 +1,6 @@
 ## Prerequisites
 In order to build the all third-party dependencies with our ball_contrib package from scratch  
-you might need to install further official dependencies first. Please have a look in the following  
-files for the setup we use on our Linux CI build servers:
+you might need to install further official dependencies first. Please have a look in the following files for the setup we use on our Linux CI build servers:
 
 * Ubuntu 14.04: [dependencies_ball.sh](https://abibuilder.informatik.uni-tuebingen.de/archive/contrib/os_support/ubuntu_1604/dependencies_ball.sh)
 * Ubuntu 14.04: [dependencies_ball.sh](https://abibuilder.informatik.uni-tuebingen.de/archive/contrib/os_support/ubuntu_1404/dependencies_ball.sh)
