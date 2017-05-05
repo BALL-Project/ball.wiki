@@ -1,6 +1,8 @@
 ### Giving Credits
 * Cite [BALL](https://github.com/BALL-Project/ball/wiki/FAQ#how-to-cite-ball)
 * Cite [BALLView](https://github.com/BALL-Project/ball/wiki/FAQ#how-to-cite-ballview)
+### Help
+* [[FAQ]]
 ### Build Instructions
 * [Linux](https://github.com/BALL-Project/ball/wiki/Build-from-Source:-Linux)
 * [macOS](https://github.com/BALL-Project/ball/wiki/Build-from-Source:-macOS)
