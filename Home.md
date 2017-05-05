@@ -10,7 +10,6 @@ Furthermore developers can discuss and collect their ideas as well as look up in
    If you are a developer and want to build ball from source this is your [link](https://github.com/BALL-Project/ball) .
 
 ## Documentation
- * Get help on how to [get started](https://github.com/BALL-Project/ball/wiki/GettingStarted)
  * Seek advice in the [[Tutorials]] (BALL coding, BALLView, python coding)
  * Browse the [Code Library](CodeLibrary) (C++ and python)
  * The new [ballaxy web server](https://ballaxy.bioinf.uni-sb.de/)
