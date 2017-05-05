@@ -3,12 +3,6 @@
 This site is the central resource for information around being productive using BALL and BALLView. A general project overview accompanied with nice figures can be found on our [project website](http://www.ball-project.org).
 Furthermore developers can discuss and collect their ideas as well as look up information on coding practices and interfaces.
 
-## Get BALL
- * **Release archive**  
-   If you are an end-user searching for binary packages this is your [link](https://abibuilder.informatik.uni-tuebingen.de/archive/ball/BALL/stable)  .
- * **Source code**  
-   If you are a developer and want to build ball from source this is your [link](https://github.com/BALL-Project/ball) .
-
 ## Documentation
  * Seek advice in the [[Tutorials]] (BALL coding, BALLView, python coding)
  * BALL documentation [online](https://abibuilder.informatik.uni-tuebingen.de/archive/ball/doc)
