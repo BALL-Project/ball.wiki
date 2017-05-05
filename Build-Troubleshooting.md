@@ -16,10 +16,8 @@
 # Linux
 
 ### BALL_contrib problems
- * _If CMake or the build fails have a look at official packages we install on our Linux build servers._
-    * Ubuntu 14.04: [dependencies_ball.sh](https://abibuilder.informatik.uni-tuebingen.de/archive/contrib/os_support/ubuntu_1604/dependencies_ball.sh)
-    * Ubuntu 14.04: [dependencies_ball.sh](https://abibuilder.informatik.uni-tuebingen.de/archive/contrib/os_support/ubuntu_1404/dependencies_ball.sh)
-    * Centos 7: [dependencies_ball.sh](https://abibuilder.informatik.uni-tuebingen.de/archive/contrib/os_support/centos_7/dependencies_ball.sh)
+ * _If CMake or the build fail._
+    * [Have a look at official packages we install on our Linux build servers](https://github.com/BALL-Project/ball/wiki/Build-from-Source:-Linux#prerequisites).
 
 
 # macOS
