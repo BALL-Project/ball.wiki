@@ -7,6 +7,11 @@ Furthermore developers can discuss and collect their ideas as well as look up in
  * Source code:     [link](https://github.com/BALL-Project/ball)  
    If you are a developer and want to build ball from source this is your link.
 
+## Contact and Support
+ * Mailing list for **end-users**: [link](https://groups.google.com/forum/#!forum/ball-user-list)
+ * Mailing list for **developers**: [link](https://groups.google.com/forum/#!forum/ball-developer-list)
+
+
 ## Documentation
  * Get help on how to [get started](https://github.com/BALL-Project/ball/wiki/GettingStarted)
  * Seek advice in the [[Tutorials]] (BALL coding, BALLView, python coding)
