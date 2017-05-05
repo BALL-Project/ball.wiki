@@ -11,8 +11,8 @@ Build instructions for BALL from source code including the ball_contrib package.
     mkdir build
     cd build
     cmake ..
-    make
-    // get a coffee and be patient, this can take hours ...
+    make  
+    // Get a coffee and be patient, this can take hours ...
 
 ## Build BALL
     git clone https://github.com/BALL-Project/ball.git
@@ -21,5 +21,24 @@ Build instructions for BALL from source code including the ball_contrib package.
     cd build
     cmake .. -DBALL_CONTRIB_PATH=<path_to_ball_contrib>/build/install
     make
-    // Optional: build unit tests
+
+## Setup Environment
+    export BALL_DATA_PATH=<path_to_ball_dir>/data
+    export LD_LIBRARY_PATH=<path_to_ball_contrib>/build/install/lib:$LD_LIBRARY_PATH
+    export PYTHONPATH=<path_to_ball>/build/lib:$PYTHONPATH
+
+## Optional: Build and Run Unit Tests
+    cd <path_to_ball_build>
     make build_tests
+    ctest
+
+Currently, the following tests may fail. _Please don't report this in our issue tracker_:
+ * AmberFF_test
+ * AssigneBondOrderProcessor_test2 
+
+## Troubleshooting
+ * CMake cannot find dependencies like boost, eigen3, qt5, fftw, sip, tbb, or openbabel?
+     1. _Make sure your ball_contrib build was successful_.
+     2. _Make sure you have specified the CMake command line variable BALL_CONTRIB_PATH correctly_.
+ * BALL build breaks with linker errors concerning boost
+     1. _Check if you have conflicting boost versions installed_.
