@@ -39,7 +39,7 @@ Currently, the following tests may fail. _Please don't report this in our issue 
 # Troubleshooting
 
 ## CMake problems
- * CMake cannot find dependencies like flex, bison, boost, eigen3, qt5, fftw, sip, tbb, or openbabel?
+ * CMake cannot find dependencies like boost, eigen3, qt5, fftw, sip, tbb, or openbabel?
      1. _Make sure your ball_contrib build was successful_.
      2. _Make sure you have specified the CMake command line variable BALL_CONTRIB_PATH correctly_.
 
