@@ -26,7 +26,7 @@
 
 ### Runtime problems
  * _Dynamic libraries not found?_
-     * Make sure you set the environment variables correctly.
+     * Make sure you set the environment variables correctly ([link](https://github.com/BALL-Project/ball/wiki/Build-from-Source:-macOS#setup-environment)).
 
 
 # Windows
