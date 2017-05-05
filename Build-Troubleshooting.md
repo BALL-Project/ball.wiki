@@ -11,7 +11,7 @@
 
 ### Runtime problems
  * _Dynamic libraries not found?_
-    * Make sure you set the environment variables correctly.
+    * Make sure you have set the environment variables correctly.
 
 # Linux
 
