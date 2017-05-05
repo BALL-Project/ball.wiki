@@ -1,5 +1,3 @@
-# Discussion Pages
-
 This page collects links to discussions and concepts of new features or future redesigns.
 If you are planning new interfaces etc. add you drafts here. Also if you have ideas on how to 
 improve an existing draft, add your comments (possibly with your username attached to them)
