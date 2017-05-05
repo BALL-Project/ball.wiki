@@ -27,7 +27,6 @@ Furthermore developers can discuss and collect their ideas as well as look up in
  * [Report an issue](https://github.com/BALL-Project/ball/issues)
  * [Coding Style](CodingStyle)
  * [The current state of the Python bindings](PythonBindingState)
- * [Developer Mailinglist](https://groups.google.com/forum/#!forum/ball-developer-list)
  * The new [ballaxy web server](https://ballaxy.bioinf.uni-sb.de/)
 
 ## Mailing Lists
