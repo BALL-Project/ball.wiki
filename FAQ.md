@@ -1,15 +1,15 @@
 ## Content
 * General
+  * [How to cite BALL?](#21-citing-ball)
+  * [How to cite BALLView?](#31-citing-ballview)
   * [Does BALL compile on platform X with compiler Y?](#11-platforms)
   * [My BALL program crashes with the error: "File XYZ not found!"](#12-environmentvariables)
 * BALL Library
-  * [How to cite BALL?](#21-citing-ball)
   * [Why do my .hin files contain one molecule per atom?](#22-single-atoms)
   * [Are the RMSDs calculated by StructureMapper ok?](#23-structuremapper-rmsd-values)
   * [How to fix BALL applications crashing with "problem converting '1.33' to a number"?](#24-problem-converting-133-to-a-number)
   * [Why does my python script crash?](#25-python-script-crashes)
 * BALLView
-  * [How to cite BALLView?](#31-citing-ballview)
   * [Why is the Editing/Picking mode so slow?](#32-pickingediting-mode-is-slow)
   * [Where is my newly computed Secondary Structure?](#33-newly-computed-secondary-structures-not-shown)
   * [How can I show hydrogen bonds in BALLView?](#351-show-hydrogen-bonds)
@@ -30,6 +30,16 @@
 
 ## Questions and Answers
 
+### How to cite BALL?
+
+For all results that were obtained using BALL please cite:
+* Hildebrandt A. et al., 2010, BMC Bioinformatics, 11:531 ([link](https://doi.org/10.1186/1471-2105-11-531))
+
+### How to Cite BALLView?
+For all results that were obtained using BALLView please cite:  
+* Moll A. et al., 2006, Bioinformatics, 22(3):365-366 ([link](https://doi.org/10.1093/bioinformatics/bti818))
+* Moll A. et al., 2005, Journal of Computer-Aided Molecular Design, 19(11):791-800 ([link](https://doi.org/10.1007/s10822-005-9027-x))
+
 ### 1.1. Platforms
 _Does BALL compile on platform X with compiler Y?_
 
@@ -46,44 +56,6 @@ _My BALL program crashes with the error: "File XYZ not found!"_
 Most likely the environment variable BALL_DATA_PATH is not set correctly.  
 Under Unix/Bash you can specify the variable as follows: ```export BALL_DATA_PATH=/path/to/BALL/data```  
 Under Windows you must edit the environment variables under the System Properties.
-
-### 2.1. Citing BALL
-_How should I refer to BALL in papers or theses?_
-
-Please cite the following [publication](http://www.biomedcentral.com/1471-2105/11/531/abstract) 
-for all results that were obtained using BALL:
-```
-Andreas Hildebrandt, Anna Katharina Dehof, Alexander Rurainski, Andreas Bertsch, Marcel Schumann, 
-Nora C Toussaint, Andreas Moll, Daniel Stockel, Stefan Nickels, Sabine C Mueller, Hans-Peter Lenhof, 
-Oliver Kohlbacher: "BALL - Biochemical Algorithms Library 1.3", 2010, BMC Bioinformatics, 11:531
-```
-
-Or, as BibTeX:
-
-```
-@Article{HildebrandtEtAl2010,
-AUTHOR = {Hildebrandt, Andreas and Dehof, Anna Katharina and Rurainski, Alexander and Bertsch, Andreas and Schumann, Marcel and Toussaint, Nora and Moll, Andreas and Stockel, Daniel and Nickels, Stefan and Mueller, Sabine and Lenhof, Hans-Peter and Kohlbacher, Oliver},
-TITLE = {BALL - Biochemical Algorithms Library 1.3},
-JOURNAL = {BMC Bioinformatics},
-VOLUME = {11},
-YEAR = {2010},
-NUMBER = {1},
-PAGES = {531},
-URL = {http://www.biomedcentral.com/1471-2105/11/531},
-DOI = {10.1186/1471-2105-11-531},
-PubMedID = {20973958},
-ISSN = {1471-2105},
-ABSTRACT = {BACKGROUND:The Biochemical Algorithms Library (BALL) is a comprehensive rapid application development framework for structural bioinformatics. It provides an extensive C++ class library of data structures and algorithms for molecular modeling and structural bioinformatics. Using BALL as a programming
-toolbox does not only allow to greatly reduce application development times but also helps in ensuring stability and
-correctness by avoiding the error-prone reimplementation of complex algorithms and replacing them with calls into the
-library that has been well-tested by a large number of developers.
-In the ten years since its original publication, BALL has seen a substantial increase in functionality and numerous other improvements.RESULTS:Here, we discuss BALL's current functionality and highlight the key additions and improvements: support for additional file formats, molecular edit-functionality,
-new molecular mechanics force fields, novel energy minimization techniques, docking algorithms, and support for cheminformatics.% and QSAR studies.CONCLUSIONS:BALL is available for all major operating systems, including Linux, Windows, and MacOS X.
-It is available free of charge under the Lesser GNU Public License (LPGP). Parts of the code are distributed under
-the GNU Public License (GPL). BALL is available as source code and binary packages from the project web site at \texttt{http://www.ball-project.org}. Recently, it has been accepted into the debian project; integration into further distributions is currently pursued.
-},
-}
-```
 
 ### 2.2. Single atoms
 _When I write the contents of PDB files as HIN files, the resulting file contains loads of molecules each containing just one atom. What's going on?_
@@ -154,23 +126,6 @@ When running python scripts interactively like in BALLView, users have to accoun
 #!python
 import BALL
 ```
-
-### 3.1. Citing BALLView
-_How should I refer to BALLView in papers or theses?_
-
-Please cite the following [publication](http://www.ncbi.nlm.nih.gov/pubmed/16332707) 
-for all results that were obtained using BALLView:
-```
-Moll, Andreas, Hildebrandt, Andreas, Lenhof, Hans-Peter, and Kohlbacher, Oliver
-BALLView: A tool for research and education in molecular modeling  Bioinformatics (2006), 22(3):365-366 
-```
-[http://www.ncbi.nlm.nih.gov/pubmed/16332707]
-and
-```
-Moll, Andreas, Hildebrandt, Andreas, Lenhof, Hans-Peter, and Kohlbacher, Oliver
-BALLView: An object-oriented molecular visualization and modeling framework Journal of Computer-Aided Molecular Design(2005), 19(11):791-800 
-```
-[http://www.ncbi.nlm.nih.gov/pubmed/16470421]
 
 ### 3.2. Picking/Editing mode is slow
 _Users may experience several second long lags in the editing / picking mode when an atom gets selected._
