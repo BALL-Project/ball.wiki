@@ -38,7 +38,7 @@ export LD_LIBRARY_PATH=<PATH to BALL libs>:<PATH to QT libs>:<PATH to sip libs>:
 
 # Windows
 set PYTHONPATH=<PATH to BALL libs>;<PATH to sip libs>;%PYTHONPATH%
-set PATH=<PATH to BALL libs>;<PATH to QT libs>;<PATH to sip libs>;%LD_LIBRARY_PATH%
+set PATH=<PATH to BALL libs>;<PATH to QT libs>;<PATH to sip libs>;%PATH%
 ```
 
 ## Scripting with Python
