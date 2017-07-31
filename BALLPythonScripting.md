@@ -3,7 +3,7 @@
 ## Important pages
 
 [Python Code examples in the Code Library](CodeLibrary#scripting-with-python)     
-[State of the Python Bindings](PythonBindingState)     
+[State of the Python Bindings](Python-Binding-State)     
 [How to create a Python binding](CreatePythonBinding)     
 
 ## Introduction
