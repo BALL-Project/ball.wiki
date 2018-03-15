@@ -21,10 +21,18 @@
 
 - Core:
   * **Moved from Qt4 to Qt5**. Minimum required version 5.6
-  * Moved from Qt WebKit to WebEngine
   * Various fixes in Plugin handling
   * XML3D support
   * MOPAC initial file format support
+  * Deprecated most `BALL_*` macros
+  * Reworked PyInterpreter
+  * Introduced PyServer
+
+- VIEW:
+  * **Moved from Qt4 to Qt5**. Minimum required version 5.6
+  * Moved from Qt WebKit to WebEngine
+  * Deprecated PyWidget (removed from BALLView)
+  * Deprecated HelpViewer (removed from BALLView)
 
 - Features: 
   * CADDSuite and support for common tool description (CTD) command-line tools (https://dx.doi.org/10.1186%2F1758-2946-4-S1-O2)
@@ -32,6 +40,8 @@
   * BALLaxy (https://doi.org/10.1093/bioinformatics/btu574)
   * 2D fingerprint similarity methods (https://doi.org/10.1021/ci500150t) 
   * RTfact real-time ray tracing available for Windows
+  * Jupyter plugin
+  * PyBall kernel for Jupyter
 
 - Packaging:
   * Drag'n'Drop installer for macOS
