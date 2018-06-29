@@ -21,7 +21,9 @@
 
 
 # macOS
-
+### Build problems
+ * Quaternion class fails to build with **error: no matching function for call to 'conditional_aligned_malloc'**
+   * This is a bug in eigen3 before version 3.3. Make sure to update the BALL_contrib or install a newer version of eigen3
 
 # Windows
 
