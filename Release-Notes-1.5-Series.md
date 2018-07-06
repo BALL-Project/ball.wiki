@@ -27,6 +27,7 @@
   * Deprecated most `BALL_*` macros
   * Reworked PyInterpreter
   * Introduced PyServer
+  * `Quaternion` class is now based on `Eigen::Quaternion` (was: `boost::math::quaternion`)
 
 - VIEW:
   * **Moved from Qt4 to Qt5**. Minimum required version 5.6
