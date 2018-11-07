@@ -35,7 +35,7 @@ For more detailed information please also look [here](https://github.com/BALL-Pr
 
 ## Setup Environment
     export BALL_DATA_PATH=<path_to_ball>/data
-    export LD_LIBRARY_PATH=<path_to_ball_contrib>/build/install/lib:$LD_LIBRARY_PATH
+    export LD_LIBRARY_PATH=<path_to_ball_contrib>/build/install/lib:<path_to_ball_contrib>/build/install/lib64:$LD_LIBRARY_PATH
     export PYTHONPATH=<path_to_ball>/build/lib:$PYTHONPATH
 
 ## Optional: Build and Run Unit Tests
