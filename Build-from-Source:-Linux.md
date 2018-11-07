@@ -2,6 +2,7 @@
 In order to build the all third-party dependencies with our ball_contrib package from scratch  
 you might need to install further official dependencies first. Please have a look in the following files for the setup we use on our Linux CI build servers:
 
+* Ubuntu 18.04: [dependencies_ball.sh](https://abibuilder.informatik.uni-tuebingen.de/archive/contrib/os_support/ubuntu_1804/dependencies_ball.sh)
 * Ubuntu 16.04: [dependencies_ball.sh](https://abibuilder.informatik.uni-tuebingen.de/archive/contrib/os_support/ubuntu_1604/dependencies_ball.sh)
 * Ubuntu 14.04: [dependencies_ball.sh](https://abibuilder.informatik.uni-tuebingen.de/archive/contrib/os_support/ubuntu_1404/dependencies_ball.sh)
 * Centos 7: [dependencies_ball.sh](https://abibuilder.informatik.uni-tuebingen.de/archive/contrib/os_support/centos_7/dependencies_ball.sh)  
